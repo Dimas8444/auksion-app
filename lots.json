@@ -1610,31 +1610,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27094863,
-  "lot_number": "27094863",
-  "cat": "avto",
-  "sub": null,
-  "title": "Neksiya",
-  "year": "2012",
-  "mileage": "543952",
-  "region": "Қорақалпоғистон Республикаси",
-  "price_orig": 17878040.0,
-  "price_final": 17878040.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/d9b92d6479e7214dd163c4c14aa6d2da_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d9b92d6479e7214dd163c4c14aa6d2da_L.jpg",
-   "https://media.e-auksion.uz/i/f410cb476486ce62a88e694306cf9ac5_L.jpg",
-   "https://media.e-auksion.uz/i/209503f01246364ac6aea6b0435bd414_L.jpg",
-   "https://media.e-auksion.uz/i/a2d2e65c02bdeec7840a98d55c5f00a6_L.jpg",
-   "https://media.e-auksion.uz/i/b92dc58ff019043e0895a3f45663202e_L.jpg"
-  ],
-  "fav": 21,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27071479,
   "lot_number": "27071479",
   "cat": "avto",
@@ -1660,6 +1635,31 @@
    "https://media.e-auksion.uz/i/f11c3aab2fb7ade34778c918e9aa2e02_L.jpeg",
    "https://media.e-auksion.uz/i/4176e300642ab70fa101d3272541264d_L.jpeg",
    "https://media.e-auksion.uz/i/93a5fc416ad47e121a03e3f7d0589794_L.jpeg"
+  ],
+  "fav": 21,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27094863,
+  "lot_number": "27094863",
+  "cat": "avto",
+  "sub": null,
+  "title": "Neksiya",
+  "year": "2012",
+  "mileage": "543952",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 17878040.0,
+  "price_final": 17878040.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157382",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/d9b92d6479e7214dd163c4c14aa6d2da_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d9b92d6479e7214dd163c4c14aa6d2da_L.jpg",
+   "https://media.e-auksion.uz/i/f410cb476486ce62a88e694306cf9ac5_L.jpg",
+   "https://media.e-auksion.uz/i/209503f01246364ac6aea6b0435bd414_L.jpg",
+   "https://media.e-auksion.uz/i/a2d2e65c02bdeec7840a98d55c5f00a6_L.jpg",
+   "https://media.e-auksion.uz/i/b92dc58ff019043e0895a3f45663202e_L.jpg"
   ],
   "fav": 21,
   "order_end": "03.12.2026 09:00"
