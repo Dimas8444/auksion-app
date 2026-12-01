@@ -22,7 +22,7 @@
    "https://media.e-auksion.uz/i/0aaf2b7ee8fd4c46352a2aef8a9d8bae_L.jpg",
    "https://media.e-auksion.uz/i/dfa81956ba92c4be8099a3f048c5fdc9_L.jpg"
   ],
-  "fav": 41,
+  "fav": 43,
   "order_end": "02.12.2026 09:00"
  },
  {
@@ -47,7 +47,7 @@
    "https://media.e-auksion.uz/i/b8290d143f3495a89806e3c44e2cd37b_L.jpg",
    "https://media.e-auksion.uz/i/552565d5b2846a634be67e15b8a60cef_L.jpg"
   ],
-  "fav": 32,
+  "fav": 33,
   "order_end": "02.12.2026 09:00"
  },
  {
@@ -102,7 +102,7 @@
    "https://media.e-auksion.uz/i/aa67e1a87feddba22d3bc3202fbd6f8b_L.jpg",
    "https://media.e-auksion.uz/i/61e90c810d7d22f1ee85575273980fcc_L.jpg"
   ],
-  "fav": 22,
+  "fav": 23,
   "order_end": "02.12.2026 09:00"
  },
  {
@@ -157,30 +157,6 @@
   "order_end": "02.12.2026 09:00"
  },
  {
-  "id": 27203581,
-  "lot_number": "27203581",
-  "cat": "avto",
-  "sub": null,
-  "title": "DAMAS",
-  "year": "2010",
-  "mileage": "324222",
-  "region": "Тошкент ш.",
-  "price_orig": 18873900.0,
-  "price_final": 18873900.0,
-  "date": "02.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/ac5affe7c2d36b51d8fb38e3ffb7a005_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/ac5affe7c2d36b51d8fb38e3ffb7a005_L.jpg",
-   "https://media.e-auksion.uz/i/1e4c24dcd674ff7e2c4888bdbe9d29f6_L.jpg",
-   "https://media.e-auksion.uz/i/0dcb4b6328576fd12e59080e5043bda0_L.jpg",
-   "https://media.e-auksion.uz/i/29d3872ce1ecf10c430a498a1dea13d2_L.jpg"
-  ],
-  "fav": 15,
-  "order_end": "02.12.2026 09:00"
- },
- {
   "id": 27203642,
   "lot_number": "27203642",
   "cat": "avto",
@@ -206,6 +182,55 @@
    "https://media.e-auksion.uz/i/a72096ec7b37c3399c8c00e6c2c65e8b_L.jpg",
    "https://media.e-auksion.uz/i/e07c8fac7fabe69415071fb3f0365684_L.jpg",
    "https://media.e-auksion.uz/i/5788e6062ee8600787f3f18514db8a80_L.jpg"
+  ],
+  "fav": 15,
+  "order_end": "02.12.2026 09:00"
+ },
+ {
+  "id": 27203581,
+  "lot_number": "27203581",
+  "cat": "avto",
+  "sub": null,
+  "title": "DAMAS",
+  "year": "2010",
+  "mileage": "324222",
+  "region": "Тошкент ш.",
+  "price_orig": 18873900.0,
+  "price_final": 18873900.0,
+  "date": "02.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/ac5affe7c2d36b51d8fb38e3ffb7a005_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ac5affe7c2d36b51d8fb38e3ffb7a005_L.jpg",
+   "https://media.e-auksion.uz/i/1e4c24dcd674ff7e2c4888bdbe9d29f6_L.jpg",
+   "https://media.e-auksion.uz/i/0dcb4b6328576fd12e59080e5043bda0_L.jpg",
+   "https://media.e-auksion.uz/i/29d3872ce1ecf10c430a498a1dea13d2_L.jpg"
+  ],
+  "fav": 15,
+  "order_end": "02.12.2026 09:00"
+ },
+ {
+  "id": 27203625,
+  "lot_number": "27203625",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA3",
+  "year": "2017",
+  "mileage": "293900",
+  "region": "Фарғона вилояти",
+  "price_orig": 51893100.0,
+  "price_final": 51893100.0,
+  "date": "02.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/844a9e8ee753b6840bd43ef1a3c15aaf_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/844a9e8ee753b6840bd43ef1a3c15aaf_L.jpg",
+   "https://media.e-auksion.uz/i/526b0ab47fe08f16dd2ee81953f8abe2_L.jpg",
+   "https://media.e-auksion.uz/i/24cb77553150b86504f9053907af9868_L.jpg",
+   "https://media.e-auksion.uz/i/11b8c33556fac31e25535ee4f6679cce_L.jpg",
+   "https://media.e-auksion.uz/i/2e92f639a61d3eb874e429defc8aa4fc_L.jpg"
   ],
   "fav": 14,
   "order_end": "02.12.2026 09:00"
@@ -237,31 +262,6 @@
   "fav": 13,
   "order_end": "02.12.2026 09:00",
   "term": "60 ой"
- },
- {
-  "id": 27203625,
-  "lot_number": "27203625",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA3",
-  "year": "2017",
-  "mileage": "293900",
-  "region": "Фарғона вилояти",
-  "price_orig": 51893100.0,
-  "price_final": 51893100.0,
-  "date": "02.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/844a9e8ee753b6840bd43ef1a3c15aaf_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/844a9e8ee753b6840bd43ef1a3c15aaf_L.jpg",
-   "https://media.e-auksion.uz/i/526b0ab47fe08f16dd2ee81953f8abe2_L.jpg",
-   "https://media.e-auksion.uz/i/24cb77553150b86504f9053907af9868_L.jpg",
-   "https://media.e-auksion.uz/i/11b8c33556fac31e25535ee4f6679cce_L.jpg",
-   "https://media.e-auksion.uz/i/2e92f639a61d3eb874e429defc8aa4fc_L.jpg"
-  ],
-  "fav": 13,
-  "order_end": "02.12.2026 09:00"
  },
  {
   "id": 27203720,
@@ -343,6 +343,31 @@
   "order_end": "02.12.2026 09:00"
  },
  {
+  "id": 27203627,
+  "lot_number": "27203627",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA 3",
+  "year": "2017",
+  "mileage": "194815",
+  "region": "Фарғона вилояти",
+  "price_orig": 56494800.0,
+  "price_final": 56494800.0,
+  "date": "02.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/10babcbb9d3d8e86d689696feb7c062a_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/10babcbb9d3d8e86d689696feb7c062a_L.jpg",
+   "https://media.e-auksion.uz/i/a8772feb4f1674a5ecc8ad483352f64f_L.jpg",
+   "https://media.e-auksion.uz/i/aebc28fa301565057b6878f2cb91d611_L.jpg",
+   "https://media.e-auksion.uz/i/f0503229a5cad32bcdce5c7f6b70b813_L.jpg",
+   "https://media.e-auksion.uz/i/c154d3fd4e69b70dafd3466a5b0da9c2_L.jpg"
+  ],
+  "fav": 11,
+  "order_end": "02.12.2026 09:00"
+ },
+ {
   "id": 27203619,
   "lot_number": "27203619",
   "cat": "avto",
@@ -373,31 +398,6 @@
   "order_end": "02.12.2026 09:00"
  },
  {
-  "id": 27203627,
-  "lot_number": "27203627",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA 3",
-  "year": "2017",
-  "mileage": "194815",
-  "region": "Фарғона вилояти",
-  "price_orig": 56494800.0,
-  "price_final": 56494800.0,
-  "date": "02.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/10babcbb9d3d8e86d689696feb7c062a_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/10babcbb9d3d8e86d689696feb7c062a_L.jpg",
-   "https://media.e-auksion.uz/i/a8772feb4f1674a5ecc8ad483352f64f_L.jpg",
-   "https://media.e-auksion.uz/i/aebc28fa301565057b6878f2cb91d611_L.jpg",
-   "https://media.e-auksion.uz/i/f0503229a5cad32bcdce5c7f6b70b813_L.jpg",
-   "https://media.e-auksion.uz/i/c154d3fd4e69b70dafd3466a5b0da9c2_L.jpg"
-  ],
-  "fav": 10,
-  "order_end": "02.12.2026 09:00"
- },
- {
   "id": 26608042,
   "lot_number": "26608042",
   "cat": "avto",
@@ -422,7 +422,7 @@
    "https://media.e-auksion.uz/i/fd0c6e5ecfa2df72a605dcaa4c86b91f_L.jpg",
    "https://media.e-auksion.uz/i/4ed30eaccf16b167007fd93c296457e7_L.jpg"
   ],
-  "fav": 419,
+  "fav": 421,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -478,7 +478,7 @@
    "https://media.e-auksion.uz/i/4098793d5f97ed1d8caef297bfa5b4d5_L.jpeg",
    "https://media.e-auksion.uz/i/935a62d69cce1354396eab99f942a0c3_L.jpeg"
   ],
-  "fav": 165,
+  "fav": 166,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -660,29 +660,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 26998816,
-  "lot_number": "26998816",
-  "cat": "avto",
-  "sub": null,
-  "title": "MATIZ",
-  "year": "2012",
-  "mileage": "",
-  "region": "Самарқанд вилояти",
-  "price_orig": 11145000.0,
-  "price_final": 11145000.0,
-  "date": "03.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157103",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/51d331d5f732de1791e6a8eed0e94044_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/51d331d5f732de1791e6a8eed0e94044_L.jpg",
-   "https://media.e-auksion.uz/i/c9b030c7415fc21d1927409237ff5ad5_L.jpg",
-   "https://media.e-auksion.uz/i/f78df5d1e601efa25aad69fe9533e75d_L.jpg"
-  ],
-  "fav": 84,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 26620213,
   "lot_number": "26620213",
   "cat": "avto",
@@ -709,7 +686,30 @@
    "https://media.e-auksion.uz/i/1a27f53a53c3c148cb0a4ef84a867d55_L.jpg",
    "https://media.e-auksion.uz/i/abcedda511bade85e6bec1caebe9fc44_L.jpg"
   ],
-  "fav": 83,
+  "fav": 84,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 26998816,
+  "lot_number": "26998816",
+  "cat": "avto",
+  "sub": null,
+  "title": "MATIZ",
+  "year": "2012",
+  "mileage": "",
+  "region": "Самарқанд вилояти",
+  "price_orig": 11145000.0,
+  "price_final": 11145000.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157103",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/51d331d5f732de1791e6a8eed0e94044_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/51d331d5f732de1791e6a8eed0e94044_L.jpg",
+   "https://media.e-auksion.uz/i/c9b030c7415fc21d1927409237ff5ad5_L.jpg",
+   "https://media.e-auksion.uz/i/f78df5d1e601efa25aad69fe9533e75d_L.jpg"
+  ],
+  "fav": 84,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -739,7 +739,7 @@
    "https://media.e-auksion.uz/i/c7308df92f79ca52e62639133a22120f_L.jpeg",
    "https://media.e-auksion.uz/i/aa829297eb7d20a8ac3bafc05527bacb_L.jpeg"
   ],
-  "fav": 73,
+  "fav": 74,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -769,7 +769,7 @@
    "https://media.e-auksion.uz/i/933a77af005151345ef9c56b15729985_L.jpeg",
    "https://media.e-auksion.uz/i/1280422bb2e90ebb7d6d7fac81e99b13_L.jpeg"
   ],
-  "fav": 65,
+  "fav": 66,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -798,6 +798,30 @@
    "https://media.e-auksion.uz/i/7345e8c199dca83d53d98378f1e6c831_L.jpg"
   ],
   "fav": 64,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27009225,
+  "lot_number": "27009225",
+  "cat": "avto",
+  "sub": null,
+  "title": "damas ",
+  "year": "2015",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 19010699.0,
+  "price_final": 19010699.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157148",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/e657dd3044c666e56cc6e6c45c4797c2_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/e657dd3044c666e56cc6e6c45c4797c2_L.jpg",
+   "https://media.e-auksion.uz/i/d9352f1cb5f22dc8a417e5b7deb99cf6_L.jpg",
+   "https://media.e-auksion.uz/i/c6f0f20db55d724b1c3f2cb4f3537fde_L.jpg",
+   "https://media.e-auksion.uz/i/6d9ebda81c72f12ab10883950a1d730c_L.jpg"
+  ],
+  "fav": 62,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -831,30 +855,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27009225,
-  "lot_number": "27009225",
-  "cat": "avto",
-  "sub": null,
-  "title": "damas ",
-  "year": "2015",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 19010699.0,
-  "price_final": 19010699.0,
-  "date": "03.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157148",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/e657dd3044c666e56cc6e6c45c4797c2_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/e657dd3044c666e56cc6e6c45c4797c2_L.jpg",
-   "https://media.e-auksion.uz/i/d9352f1cb5f22dc8a417e5b7deb99cf6_L.jpg",
-   "https://media.e-auksion.uz/i/c6f0f20db55d724b1c3f2cb4f3537fde_L.jpg",
-   "https://media.e-auksion.uz/i/6d9ebda81c72f12ab10883950a1d730c_L.jpg"
-  ],
-  "fav": 61,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27071337,
   "lot_number": "27071337",
   "cat": "avto",
@@ -881,7 +881,7 @@
    "https://media.e-auksion.uz/i/2cb3804bdee7485010cf41190af63443_L.jpeg",
    "https://media.e-auksion.uz/i/c4338e8bb829c62dc624b3316d2d1230_L.jpeg"
   ],
-  "fav": 55,
+  "fav": 56,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -1083,6 +1083,32 @@
   "order_end": "03.12.2026 09:00"
  },
  {
+  "id": 27009981,
+  "lot_number": "27009981",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA 3",
+  "year": "2019",
+  "mileage": "200971",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 52752000.0,
+  "price_final": 52752000.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157374",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/a439fd3a65149ca06fc3556a73a90a40_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/a439fd3a65149ca06fc3556a73a90a40_L.jpg",
+   "https://media.e-auksion.uz/i/58f04597e8a88f9912736eeb56407b67_L.jpg",
+   "https://media.e-auksion.uz/i/5cd3be5af9ce5b9a3ad6ac6376a85576_L.jpg",
+   "https://media.e-auksion.uz/i/3321ad64c23838d2660d6d785e77419c_L.jpg",
+   "https://media.e-auksion.uz/i/575fb9c008e7dcd0e2ebc522e0ca5460_L.jpg",
+   "https://media.e-auksion.uz/i/dc715c1d8c165fee692584b7cb122c48_L.jpg"
+  ],
+  "fav": 39,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
   "id": 27071366,
   "lot_number": "27071366",
   "cat": "avto",
@@ -1134,32 +1160,6 @@
    "https://media.e-auksion.uz/i/29c7653bf0fc386cec1948460be1734a_L.jpeg",
    "https://media.e-auksion.uz/i/a04024f7afecb66e42ad734e2f01ff35_L.jpeg",
    "https://media.e-auksion.uz/i/087fe45feb090403c2e7dc2d16f0db86_L.jpeg"
-  ],
-  "fav": 38,
-  "order_end": "03.12.2026 09:00"
- },
- {
-  "id": 27009981,
-  "lot_number": "27009981",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA 3",
-  "year": "2019",
-  "mileage": "200971",
-  "region": "Қашқадарё вилояти",
-  "price_orig": 52752000.0,
-  "price_final": 52752000.0,
-  "date": "03.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157374",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/a439fd3a65149ca06fc3556a73a90a40_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/a439fd3a65149ca06fc3556a73a90a40_L.jpg",
-   "https://media.e-auksion.uz/i/58f04597e8a88f9912736eeb56407b67_L.jpg",
-   "https://media.e-auksion.uz/i/5cd3be5af9ce5b9a3ad6ac6376a85576_L.jpg",
-   "https://media.e-auksion.uz/i/3321ad64c23838d2660d6d785e77419c_L.jpg",
-   "https://media.e-auksion.uz/i/575fb9c008e7dcd0e2ebc522e0ca5460_L.jpg",
-   "https://media.e-auksion.uz/i/dc715c1d8c165fee692584b7cb122c48_L.jpg"
   ],
   "fav": 38,
   "order_end": "03.12.2026 09:00"
@@ -1451,6 +1451,36 @@
   "order_end": "03.12.2026 09:00"
  },
  {
+  "id": 27071322,
+  "lot_number": "27071322",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA 3",
+  "year": "2020",
+  "mileage": "",
+  "region": "Сурхондарё вилояти",
+  "price_orig": 78138200.0,
+  "price_final": 62510560.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157384",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/7d6678d1144997ae54187935e4c01cbb_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/7d6678d1144997ae54187935e4c01cbb_L.jpeg",
+   "https://media.e-auksion.uz/i/be161e36006a6d07b59d78193f600aeb_L.jpeg",
+   "https://media.e-auksion.uz/i/2ab5eb0e6d33e61a626995e69e441c59_L.jpeg",
+   "https://media.e-auksion.uz/i/c0ad0392212cb55b2b6f4a71842cf5b2_L.jpeg",
+   "https://media.e-auksion.uz/i/8dd74a06aac280d3ca09b693d87dff37_L.jpeg",
+   "https://media.e-auksion.uz/i/df4b3202634770b1682d8297f1af6b6a_L.jpeg",
+   "https://media.e-auksion.uz/i/e0d46537f8b57ec7349106d7b5ac92aa_L.jpeg",
+   "https://media.e-auksion.uz/i/93e81b59b0b15b70dff60d8038f975b6_L.jpeg",
+   "https://media.e-auksion.uz/i/32c63fd267225e392d103b1db3519a54_L.jpeg",
+   "https://media.e-auksion.uz/i/9293fcf526bf1853ab19a68fa704322b_L.jpeg"
+  ],
+  "fav": 27,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
   "id": 27071532,
   "lot_number": "27071532",
   "cat": "avto",
@@ -1506,36 +1536,6 @@
    "https://media.e-auksion.uz/i/5d147ca3e012b7f46e711d25e4fb8816_L.jpeg",
    "https://media.e-auksion.uz/i/ff7fb91655878f74a4e11fdf5da7d7d8_L.jpeg",
    "https://media.e-auksion.uz/i/8d3b04227da7a52bf31c198dcceaeab4_L.jpeg"
-  ],
-  "fav": 26,
-  "order_end": "03.12.2026 09:00"
- },
- {
-  "id": 27071322,
-  "lot_number": "27071322",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA 3",
-  "year": "2020",
-  "mileage": "",
-  "region": "Сурхондарё вилояти",
-  "price_orig": 78138200.0,
-  "price_final": 62510560.0,
-  "date": "03.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157384",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/7d6678d1144997ae54187935e4c01cbb_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/7d6678d1144997ae54187935e4c01cbb_L.jpeg",
-   "https://media.e-auksion.uz/i/be161e36006a6d07b59d78193f600aeb_L.jpeg",
-   "https://media.e-auksion.uz/i/2ab5eb0e6d33e61a626995e69e441c59_L.jpeg",
-   "https://media.e-auksion.uz/i/c0ad0392212cb55b2b6f4a71842cf5b2_L.jpeg",
-   "https://media.e-auksion.uz/i/8dd74a06aac280d3ca09b693d87dff37_L.jpeg",
-   "https://media.e-auksion.uz/i/df4b3202634770b1682d8297f1af6b6a_L.jpeg",
-   "https://media.e-auksion.uz/i/e0d46537f8b57ec7349106d7b5ac92aa_L.jpeg",
-   "https://media.e-auksion.uz/i/93e81b59b0b15b70dff60d8038f975b6_L.jpeg",
-   "https://media.e-auksion.uz/i/32c63fd267225e392d103b1db3519a54_L.jpeg",
-   "https://media.e-auksion.uz/i/9293fcf526bf1853ab19a68fa704322b_L.jpeg"
   ],
   "fav": 26,
   "order_end": "03.12.2026 09:00"
@@ -1796,6 +1796,34 @@
   "order_end": "03.12.2026 09:00"
  },
  {
+  "id": 27071348,
+  "lot_number": "27071348",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI",
+  "year": "2009",
+  "mileage": "558407",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 43750000.0,
+  "price_final": 35000000.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157418",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
+   "https://media.e-auksion.uz/i/6938a619461f21d07b2225ed7a460f9c_L.jpeg",
+   "https://media.e-auksion.uz/i/43578fbb05f1e64db5459bc7868c3284_L.jpeg",
+   "https://media.e-auksion.uz/i/0a3f358619f30f3b234e0cde634d1360_L.jpeg",
+   "https://media.e-auksion.uz/i/f3bf3bec990804ec58b4953393a5451a_L.jpeg",
+   "https://media.e-auksion.uz/i/c229cba69ed76cd8defbce2cee432497_L.jpeg",
+   "https://media.e-auksion.uz/i/fc222048e37eb1b8992d7069521cb503_L.jpeg",
+   "https://media.e-auksion.uz/i/8e199ee45a671e677d3e88cc8712244e_L.jpeg"
+  ],
+  "fav": 22,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
   "id": 27009983,
   "lot_number": "27009983",
   "cat": "avto",
@@ -1847,34 +1875,6 @@
    "https://media.e-auksion.uz/i/f7b59cd480d76fc6eb9f2b395cb0cf73_L.jpeg",
    "https://media.e-auksion.uz/i/4bc5c1ba8cacd31d2c9d9452fdffb20a_L.jpeg",
    "https://media.e-auksion.uz/i/336c15044d450d90cb554c9dc78fcce3_L.jpeg"
-  ],
-  "fav": 21,
-  "order_end": "03.12.2026 09:00"
- },
- {
-  "id": 27071348,
-  "lot_number": "27071348",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI",
-  "year": "2009",
-  "mileage": "558407",
-  "region": "Қашқадарё вилояти",
-  "price_orig": 43750000.0,
-  "price_final": 35000000.0,
-  "date": "03.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157418",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
-   "https://media.e-auksion.uz/i/6938a619461f21d07b2225ed7a460f9c_L.jpeg",
-   "https://media.e-auksion.uz/i/43578fbb05f1e64db5459bc7868c3284_L.jpeg",
-   "https://media.e-auksion.uz/i/0a3f358619f30f3b234e0cde634d1360_L.jpeg",
-   "https://media.e-auksion.uz/i/f3bf3bec990804ec58b4953393a5451a_L.jpeg",
-   "https://media.e-auksion.uz/i/c229cba69ed76cd8defbce2cee432497_L.jpeg",
-   "https://media.e-auksion.uz/i/fc222048e37eb1b8992d7069521cb503_L.jpeg",
-   "https://media.e-auksion.uz/i/8e199ee45a671e677d3e88cc8712244e_L.jpeg"
   ],
   "fav": 21,
   "order_end": "03.12.2026 09:00"
@@ -2259,6 +2259,36 @@
   "order_end": "03.12.2026 09:00"
  },
  {
+  "id": 27071360,
+  "lot_number": "27071360",
+  "cat": "avto",
+  "sub": null,
+  "title": "HYUNDAI TUCSON",
+  "year": "2005",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 75053149.0,
+  "price_final": 60042519.2,
+  "date": "03.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/779160ecfa57d3d0a1e77df0f19bef22_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/779160ecfa57d3d0a1e77df0f19bef22_L.jpeg",
+   "https://media.e-auksion.uz/i/ab9256fd2f97d62b21b74ed244c02c7d_L.jpeg",
+   "https://media.e-auksion.uz/i/3e52fca121c09b61bcca34ec74e372b5_L.jpeg",
+   "https://media.e-auksion.uz/i/a4630caaacd3fa16639789fdc0bb9e0d_L.jpeg",
+   "https://media.e-auksion.uz/i/06037c9b4cd0cece0bd6fc5fbdf232a8_L.jpeg",
+   "https://media.e-auksion.uz/i/24d761e51a1f5da72165aa248904e06b_L.jpeg",
+   "https://media.e-auksion.uz/i/bfd21ade3084c8d18593b0b84b841ee3_L.jpeg",
+   "https://media.e-auksion.uz/i/ea84904b848ab1c1267b688b93fcb6c9_L.jpeg",
+   "https://media.e-auksion.uz/i/441de18188af2c89a5d2b2fb9436db83_L.jpeg",
+   "https://media.e-auksion.uz/i/ee56bec70a1626a6b8444a77a2fddf9d_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
   "id": 27071498,
   "lot_number": "27071498",
   "cat": "avto",
@@ -2395,6 +2425,31 @@
    "https://media.e-auksion.uz/i/61c625dc8821e760c1328fcbd1b7637c_L.jpg",
    "https://media.e-auksion.uz/i/9b01561251b219d5a563284d567aecd6_L.jpg",
    "https://media.e-auksion.uz/i/b697ec76d92dbc6223fac42876d22aa6_L.jpg"
+  ],
+  "fav": 16,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27009984,
+  "lot_number": "27009984",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI",
+  "year": "2005",
+  "mileage": "739410",
+  "region": "Тошкент ш.",
+  "price_orig": 36700000.0,
+  "price_final": 36700000.0,
+  "date": "03.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
+   "https://media.e-auksion.uz/i/49276988c52c67a3116c53431267878f_L.jpg",
+   "https://media.e-auksion.uz/i/c8de1db864df23452b7a8c6db754fb87_L.jpg",
+   "https://media.e-auksion.uz/i/750c265934def43411b0d6c1be1e9f31_L.jpg",
+   "https://media.e-auksion.uz/i/6fa97da54b9231b19b7936d60634d2ae_L.jpg"
   ],
   "fav": 16,
   "order_end": "03.12.2026 09:00"
@@ -2547,36 +2602,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27071360,
-  "lot_number": "27071360",
-  "cat": "avto",
-  "sub": null,
-  "title": "HYUNDAI TUCSON",
-  "year": "2005",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 75053149.0,
-  "price_final": 60042519.2,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/779160ecfa57d3d0a1e77df0f19bef22_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/779160ecfa57d3d0a1e77df0f19bef22_L.jpeg",
-   "https://media.e-auksion.uz/i/ab9256fd2f97d62b21b74ed244c02c7d_L.jpeg",
-   "https://media.e-auksion.uz/i/3e52fca121c09b61bcca34ec74e372b5_L.jpeg",
-   "https://media.e-auksion.uz/i/a4630caaacd3fa16639789fdc0bb9e0d_L.jpeg",
-   "https://media.e-auksion.uz/i/06037c9b4cd0cece0bd6fc5fbdf232a8_L.jpeg",
-   "https://media.e-auksion.uz/i/24d761e51a1f5da72165aa248904e06b_L.jpeg",
-   "https://media.e-auksion.uz/i/bfd21ade3084c8d18593b0b84b841ee3_L.jpeg",
-   "https://media.e-auksion.uz/i/ea84904b848ab1c1267b688b93fcb6c9_L.jpeg",
-   "https://media.e-auksion.uz/i/441de18188af2c89a5d2b2fb9436db83_L.jpeg",
-   "https://media.e-auksion.uz/i/ee56bec70a1626a6b8444a77a2fddf9d_L.jpeg"
-  ],
-  "fav": 15,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27105924,
   "lot_number": "27105924",
   "cat": "avto",
@@ -2684,31 +2709,6 @@
    "https://media.e-auksion.uz/i/29b5ae7de3fe49bb45351bfc279e83db_L.jpeg",
    "https://media.e-auksion.uz/i/ed86a33139e1db2f8f3eda8a404bbc92_L.jpeg",
    "https://media.e-auksion.uz/i/c457aa86116769f0f05bb4fb7e1a328a_L.jpeg"
-  ],
-  "fav": 15,
-  "order_end": "03.12.2026 09:00"
- },
- {
-  "id": 27009984,
-  "lot_number": "27009984",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI",
-  "year": "2005",
-  "mileage": "739410",
-  "region": "Тошкент ш.",
-  "price_orig": 36700000.0,
-  "price_final": 36700000.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
-   "https://media.e-auksion.uz/i/49276988c52c67a3116c53431267878f_L.jpg",
-   "https://media.e-auksion.uz/i/c8de1db864df23452b7a8c6db754fb87_L.jpg",
-   "https://media.e-auksion.uz/i/750c265934def43411b0d6c1be1e9f31_L.jpg",
-   "https://media.e-auksion.uz/i/6fa97da54b9231b19b7936d60634d2ae_L.jpg"
   ],
   "fav": 15,
   "order_end": "03.12.2026 09:00"
@@ -3010,6 +3010,36 @@
   "order_end": "03.12.2026 09:00"
  },
  {
+  "id": 26619678,
+  "lot_number": "26619678",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET MALIBU 2",
+  "year": "2020",
+  "mileage": "64872",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 265300000.0,
+  "price_final": 265300000.0,
+  "date": "03.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/48e7a0e016e905e6d17fd00845a72c6f_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/48e7a0e016e905e6d17fd00845a72c6f_L.jpeg",
+   "https://media.e-auksion.uz/i/b51780aa9d6cc90c2fb33ab9bf1e56a7_L.jpeg",
+   "https://media.e-auksion.uz/i/ff082112b13f29995787a1e82e25ff44_L.jpeg",
+   "https://media.e-auksion.uz/i/e978879db70516ca1c4f6c416b8824e5_L.jpeg",
+   "https://media.e-auksion.uz/i/7e00848ee87482cdab2b17b819d7f40d_L.jpeg",
+   "https://media.e-auksion.uz/i/761663346b3e241efa0a22fbf152e0d6_L.jpeg",
+   "https://media.e-auksion.uz/i/bc2370964156a7f7f55a8b3c218b3072_L.jpeg",
+   "https://media.e-auksion.uz/i/764210f2c6bfe3a45678bf1897602093_L.jpeg",
+   "https://media.e-auksion.uz/i/66f217552c22b876026765e78eb9496f_L.jpeg",
+   "https://media.e-auksion.uz/i/064c1902f747d6210f4b17cce6bb3375_L.jpeg"
+  ],
+  "fav": 12,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
   "id": 27094864,
   "lot_number": "27094864",
   "cat": "avto",
@@ -3117,36 +3147,6 @@
    "https://media.e-auksion.uz/i/e643ca2b6268987f7d21786cde0f53f8_L.jpeg"
   ],
   "fav": 12,
-  "order_end": "03.12.2026 09:00"
- },
- {
-  "id": 26619678,
-  "lot_number": "26619678",
-  "cat": "avto",
-  "sub": null,
-  "title": "CHEVROLET MALIBU 2",
-  "year": "2020",
-  "mileage": "64872",
-  "region": "Қашқадарё вилояти",
-  "price_orig": 265300000.0,
-  "price_final": 265300000.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/48e7a0e016e905e6d17fd00845a72c6f_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/48e7a0e016e905e6d17fd00845a72c6f_L.jpeg",
-   "https://media.e-auksion.uz/i/b51780aa9d6cc90c2fb33ab9bf1e56a7_L.jpeg",
-   "https://media.e-auksion.uz/i/ff082112b13f29995787a1e82e25ff44_L.jpeg",
-   "https://media.e-auksion.uz/i/e978879db70516ca1c4f6c416b8824e5_L.jpeg",
-   "https://media.e-auksion.uz/i/7e00848ee87482cdab2b17b819d7f40d_L.jpeg",
-   "https://media.e-auksion.uz/i/761663346b3e241efa0a22fbf152e0d6_L.jpeg",
-   "https://media.e-auksion.uz/i/bc2370964156a7f7f55a8b3c218b3072_L.jpeg",
-   "https://media.e-auksion.uz/i/764210f2c6bfe3a45678bf1897602093_L.jpeg",
-   "https://media.e-auksion.uz/i/66f217552c22b876026765e78eb9496f_L.jpeg",
-   "https://media.e-auksion.uz/i/064c1902f747d6210f4b17cce6bb3375_L.jpeg"
-  ],
-  "fav": 11,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -3685,7 +3685,7 @@
    "https://media.e-auksion.uz/i/b23e833ceb42974853816eb009add3ea_L.jpeg",
    "https://media.e-auksion.uz/i/1c13bcc02e10ee73f9766478fddd9627_L.jpeg"
   ],
-  "fav": 121,
+  "fav": 122,
   "order_end": "04.12.2026 09:00"
  },
  {
@@ -3764,7 +3764,7 @@
    "https://media.e-auksion.uz/i/6c938bf9abad7f564c97d0c76219e671_L.jpeg",
    "https://media.e-auksion.uz/i/66327af8892cd0d504fd71cbbdeaa971_L.jpeg"
   ],
-  "fav": 68,
+  "fav": 69,
   "order_end": "04.12.2026 09:00"
  },
  {
@@ -4196,7 +4196,7 @@
    "https://media.e-auksion.uz/i/9daeb3c55d5e7917859e81d2e7f3cdac_L.jpg",
    "https://media.e-auksion.uz/i/238b55ba4dfb5cc968b61c6c1831b0c7_L.jpg"
   ],
-  "fav": 13,
+  "fav": 14,
   "order_end": "04.12.2026 09:00"
  },
  {
@@ -4530,7 +4530,7 @@
    "https://media.e-auksion.uz/i/d7da5d2b12ccfbee2c7f5ad06cd79fa9_L.jpg",
    "https://media.e-auksion.uz/i/ae32300e9d0dd26b5a39cd073424213b_L.jpg"
   ],
-  "fav": 109,
+  "fav": 110,
   "order_end": "07.12.2026 09:00",
   "term": "48 ой"
  },
@@ -4557,7 +4557,7 @@
    "https://media.e-auksion.uz/i/3543555ab81ad31807f6df8b444b63da_L.jpeg",
    "https://media.e-auksion.uz/i/a20e2d27943c943c52ed31b2dd40bf58_L.jpeg"
   ],
-  "fav": 107,
+  "fav": 108,
   "order_end": "07.12.2026 09:00"
  },
  {
@@ -5200,6 +5200,34 @@
   "order_end": "07.12.2026 09:00"
  },
  {
+  "id": 27172505,
+  "lot_number": "27172505",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET EPICA",
+  "year": "2009",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 35000000.0,
+  "price_final": 28000000.0,
+  "date": "07.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157389",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/9358e44764d7e7dcd6e6b9f939d33dd5_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/9358e44764d7e7dcd6e6b9f939d33dd5_L.jpeg",
+   "https://media.e-auksion.uz/i/ec3fae284403e0722cc56c20a533ee23_L.jpeg",
+   "https://media.e-auksion.uz/i/0540c9d20252507b9e9618c702e7d547_L.jpeg",
+   "https://media.e-auksion.uz/i/82a2061ae89e2abe6a0b8b7999ffb873_L.jpeg",
+   "https://media.e-auksion.uz/i/a5cdf18e443941ce4692077fa18155ac_L.jpeg",
+   "https://media.e-auksion.uz/i/6019d59b672c98e92735d1db3c0a345a_L.jpeg",
+   "https://media.e-auksion.uz/i/8f1ccf9b9f9ce71c83fd3c13795bf19f_L.jpeg",
+   "https://media.e-auksion.uz/i/7edd032c586fb69561bce9108208e87f_L.jpeg"
+  ],
+  "fav": 32,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
   "id": 27229599,
   "lot_number": "27229599",
   "cat": "avto",
@@ -5224,34 +5252,6 @@
    "https://media.e-auksion.uz/i/bf0e5248b021510814a550c258187cc4_L.jpeg",
    "https://media.e-auksion.uz/i/b1b0918681687c5e300568ac9ba506c6_L.jpeg",
    "https://media.e-auksion.uz/i/1efe904d23e51a0611afaa8b16069b95_L.jpeg"
-  ],
-  "fav": 31,
-  "order_end": "07.12.2026 09:00"
- },
- {
-  "id": 27172505,
-  "lot_number": "27172505",
-  "cat": "avto",
-  "sub": null,
-  "title": "CHEVROLET EPICA",
-  "year": "2009",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 35000000.0,
-  "price_final": 28000000.0,
-  "date": "07.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157389",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/9358e44764d7e7dcd6e6b9f939d33dd5_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/9358e44764d7e7dcd6e6b9f939d33dd5_L.jpeg",
-   "https://media.e-auksion.uz/i/ec3fae284403e0722cc56c20a533ee23_L.jpeg",
-   "https://media.e-auksion.uz/i/0540c9d20252507b9e9618c702e7d547_L.jpeg",
-   "https://media.e-auksion.uz/i/82a2061ae89e2abe6a0b8b7999ffb873_L.jpeg",
-   "https://media.e-auksion.uz/i/a5cdf18e443941ce4692077fa18155ac_L.jpeg",
-   "https://media.e-auksion.uz/i/6019d59b672c98e92735d1db3c0a345a_L.jpeg",
-   "https://media.e-auksion.uz/i/8f1ccf9b9f9ce71c83fd3c13795bf19f_L.jpeg",
-   "https://media.e-auksion.uz/i/7edd032c586fb69561bce9108208e87f_L.jpeg"
   ],
   "fav": 31,
   "order_end": "07.12.2026 09:00"
@@ -5602,6 +5602,34 @@
   "term": "48 ой"
  },
  {
+  "id": 27205394,
+  "lot_number": "27205394",
+  "cat": "avto",
+  "sub": null,
+  "title": "Lasetti CDX B3",
+  "year": "2013",
+  "mileage": "559188",
+  "region": "Наманган вилояти",
+  "price_orig": 32940551.0,
+  "price_final": 32940551.0,
+  "date": "07.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/a039c1e5a912a8a6d2dc3b40c9eaf624_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/a039c1e5a912a8a6d2dc3b40c9eaf624_L.jpg",
+   "https://media.e-auksion.uz/i/feca9cd59eddba14bb023cdb3fd368de_L.jpg",
+   "https://media.e-auksion.uz/i/5fdf79fc1510834025d5b084fff58bee_L.jpg",
+   "https://media.e-auksion.uz/i/b6d0699e0cc3c5cd6584b23eee9fca51_L.jpg",
+   "https://media.e-auksion.uz/i/093928d8cffc034312cb7ab3cb316f55_L.jpg",
+   "https://media.e-auksion.uz/i/45f0d0b0a4d3d210aac43954b03c1805_L.jpg",
+   "https://media.e-auksion.uz/i/034560931880200ced338d748bbbfb39_L.jpg",
+   "https://media.e-auksion.uz/i/26c044f917551af8ab1ded91b759fe91_L.jpg"
+  ],
+  "fav": 21,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
   "id": 26685171,
   "lot_number": "26685171",
   "cat": "avto",
@@ -5662,34 +5690,6 @@
   "order_end": "07.12.2026 09:00"
  },
  {
-  "id": 27205394,
-  "lot_number": "27205394",
-  "cat": "avto",
-  "sub": null,
-  "title": "Lasetti CDX B3",
-  "year": "2013",
-  "mileage": "559188",
-  "region": "Наманган вилояти",
-  "price_orig": 32940551.0,
-  "price_final": 32940551.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/a039c1e5a912a8a6d2dc3b40c9eaf624_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/a039c1e5a912a8a6d2dc3b40c9eaf624_L.jpg",
-   "https://media.e-auksion.uz/i/feca9cd59eddba14bb023cdb3fd368de_L.jpg",
-   "https://media.e-auksion.uz/i/5fdf79fc1510834025d5b084fff58bee_L.jpg",
-   "https://media.e-auksion.uz/i/b6d0699e0cc3c5cd6584b23eee9fca51_L.jpg",
-   "https://media.e-auksion.uz/i/093928d8cffc034312cb7ab3cb316f55_L.jpg",
-   "https://media.e-auksion.uz/i/45f0d0b0a4d3d210aac43954b03c1805_L.jpg",
-   "https://media.e-auksion.uz/i/034560931880200ced338d748bbbfb39_L.jpg",
-   "https://media.e-auksion.uz/i/26c044f917551af8ab1ded91b759fe91_L.jpg"
-  ],
-  "fav": 20,
-  "order_end": "07.12.2026 09:00"
- },
- {
   "id": 27205908,
   "lot_number": "27205908",
   "cat": "avto",
@@ -5711,6 +5711,36 @@
    "https://media.e-auksion.uz/i/c13e4e7daa1b5dead957a823413a1636_L.jpg",
    "https://media.e-auksion.uz/i/d0c641edd46acc0c83647c418659d8fd_L.jpg",
    "https://media.e-auksion.uz/i/b4b6b9aae56f6d0b0fc040aac171c17d_L.jpg"
+  ],
+  "fav": 19,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
+  "id": 27205901,
+  "lot_number": "27205901",
+  "cat": "avto",
+  "sub": null,
+  "title": "CAPTIVA-2",
+  "year": "2018",
+  "mileage": "94914",
+  "region": "Хоразм вилояти",
+  "price_orig": 110000000.0,
+  "price_final": 110000000.0,
+  "date": "07.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/88b41a39cd0933c0821a703a7fee03e7_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/88b41a39cd0933c0821a703a7fee03e7_L.jpg",
+   "https://media.e-auksion.uz/i/9af4e87ee45ce6eb965af8a7ee352f85_L.jpg",
+   "https://media.e-auksion.uz/i/38d5e1a350e4bfbab15ae89e0038d2e0_L.jpg",
+   "https://media.e-auksion.uz/i/298578ece3216b9194eb0159f804633d_L.jpg",
+   "https://media.e-auksion.uz/i/d81fb89bb62dec87d6ba674471724a73_L.jpg",
+   "https://media.e-auksion.uz/i/da3ccb879a4656d65783d58379e0d0c8_L.jpg",
+   "https://media.e-auksion.uz/i/6a5ff17ca7850c5ea8a2bf1a7110b81d_L.jpg",
+   "https://media.e-auksion.uz/i/04cc8ff91c6215b81693a9c750318ac3_L.jpg",
+   "https://media.e-auksion.uz/i/e7e1473483976f42654a90b1c52c19b2_L.jpg",
+   "https://media.e-auksion.uz/i/7bd18ffbf2d11b34bc74cc6c2ff69ca6_L.jpg"
   ],
   "fav": 19,
   "order_end": "07.12.2026 09:00"
@@ -5769,36 +5799,6 @@
    "https://media.e-auksion.uz/i/eb001e27138a3003026f7521c0a6f284_L.jpeg",
    "https://media.e-auksion.uz/i/d7d89bd7969386968423d828adceb462_L.jpeg",
    "https://media.e-auksion.uz/i/a6dfa83c1a8f8c114823a91623149907_L.jpeg"
-  ],
-  "fav": 18,
-  "order_end": "07.12.2026 09:00"
- },
- {
-  "id": 27205901,
-  "lot_number": "27205901",
-  "cat": "avto",
-  "sub": null,
-  "title": "CAPTIVA-2",
-  "year": "2018",
-  "mileage": "94914",
-  "region": "Хоразм вилояти",
-  "price_orig": 110000000.0,
-  "price_final": 110000000.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/88b41a39cd0933c0821a703a7fee03e7_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/88b41a39cd0933c0821a703a7fee03e7_L.jpg",
-   "https://media.e-auksion.uz/i/9af4e87ee45ce6eb965af8a7ee352f85_L.jpg",
-   "https://media.e-auksion.uz/i/38d5e1a350e4bfbab15ae89e0038d2e0_L.jpg",
-   "https://media.e-auksion.uz/i/298578ece3216b9194eb0159f804633d_L.jpg",
-   "https://media.e-auksion.uz/i/d81fb89bb62dec87d6ba674471724a73_L.jpg",
-   "https://media.e-auksion.uz/i/da3ccb879a4656d65783d58379e0d0c8_L.jpg",
-   "https://media.e-auksion.uz/i/6a5ff17ca7850c5ea8a2bf1a7110b81d_L.jpg",
-   "https://media.e-auksion.uz/i/04cc8ff91c6215b81693a9c750318ac3_L.jpg",
-   "https://media.e-auksion.uz/i/e7e1473483976f42654a90b1c52c19b2_L.jpg",
-   "https://media.e-auksion.uz/i/7bd18ffbf2d11b34bc74cc6c2ff69ca6_L.jpg"
   ],
   "fav": 18,
   "order_end": "07.12.2026 09:00"
@@ -5943,6 +5943,36 @@
    "https://media.e-auksion.uz/i/b76f5da19551b7d2f68f27637c6bd3a1_L.jpeg",
    "https://media.e-auksion.uz/i/1c9fb639ccd6214ba463d91211ac6b26_L.jpeg",
    "https://media.e-auksion.uz/i/0a4ed9c44982bd3c546c94e8a372e6e4_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
+  "id": 27229573,
+  "lot_number": "27229573",
+  "cat": "avto",
+  "sub": null,
+  "title": "MALIBU 2",
+  "year": "2021",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 264800000.0,
+  "price_final": 211840000.0,
+  "date": "07.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/41f6ce463f8d56960d353fbdffe7a695_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/41f6ce463f8d56960d353fbdffe7a695_L.jpeg",
+   "https://media.e-auksion.uz/i/bd9120a525204f725fb15c3ca02dd8f7_L.jpeg",
+   "https://media.e-auksion.uz/i/527e01f03188e4f7810e43b74d9b85ae_L.jpeg",
+   "https://media.e-auksion.uz/i/21585cf9ebc2233d72d0468f0b23fc3b_L.jpeg",
+   "https://media.e-auksion.uz/i/963e92a07dfd1341236942301a431800_L.jpeg",
+   "https://media.e-auksion.uz/i/6c654dfbf8652a07c97cc9ff7d051322_L.jpeg",
+   "https://media.e-auksion.uz/i/4e79a6624fcb00df4deb491149ce22b1_L.jpeg",
+   "https://media.e-auksion.uz/i/1503b2b12c9fc964655913fec4ede753_L.jpeg",
+   "https://media.e-auksion.uz/i/96e574323d615813d1ece3118adb0c7c_L.jpeg",
+   "https://media.e-auksion.uz/i/26aa4634a9a3af9b7f285b0d4e499340_L.jpeg"
   ],
   "fav": 16,
   "order_end": "07.12.2026 09:00"
@@ -6108,36 +6138,6 @@
    "https://media.e-auksion.uz/i/63159a5176bc6339264ca6ed5f007e84_L.jpeg",
    "https://media.e-auksion.uz/i/577a7bf8b510c185c3548506d7b19a41_L.jpeg",
    "https://media.e-auksion.uz/i/76cd32b9258a2d467925e65f24bf4e9e_L.jpeg"
-  ],
-  "fav": 15,
-  "order_end": "07.12.2026 09:00"
- },
- {
-  "id": 27229573,
-  "lot_number": "27229573",
-  "cat": "avto",
-  "sub": null,
-  "title": "MALIBU 2",
-  "year": "2021",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "price_orig": 264800000.0,
-  "price_final": 211840000.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/41f6ce463f8d56960d353fbdffe7a695_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/41f6ce463f8d56960d353fbdffe7a695_L.jpeg",
-   "https://media.e-auksion.uz/i/bd9120a525204f725fb15c3ca02dd8f7_L.jpeg",
-   "https://media.e-auksion.uz/i/527e01f03188e4f7810e43b74d9b85ae_L.jpeg",
-   "https://media.e-auksion.uz/i/21585cf9ebc2233d72d0468f0b23fc3b_L.jpeg",
-   "https://media.e-auksion.uz/i/963e92a07dfd1341236942301a431800_L.jpeg",
-   "https://media.e-auksion.uz/i/6c654dfbf8652a07c97cc9ff7d051322_L.jpeg",
-   "https://media.e-auksion.uz/i/4e79a6624fcb00df4deb491149ce22b1_L.jpeg",
-   "https://media.e-auksion.uz/i/1503b2b12c9fc964655913fec4ede753_L.jpeg",
-   "https://media.e-auksion.uz/i/96e574323d615813d1ece3118adb0c7c_L.jpeg",
-   "https://media.e-auksion.uz/i/26aa4634a9a3af9b7f285b0d4e499340_L.jpeg"
   ],
   "fav": 15,
   "order_end": "07.12.2026 09:00"
@@ -6658,6 +6658,36 @@
   "order_end": "07.12.2026 09:00"
  },
  {
+  "id": 27172484,
+  "lot_number": "27172484",
+  "cat": "avto",
+  "sub": null,
+  "title": "COBALT",
+  "year": "2023",
+  "mileage": "",
+  "region": "Жиззах вилояти",
+  "price_orig": 106795500.0,
+  "price_final": 85436400.0,
+  "date": "07.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/ede8bc45d845fafcb147afaedbbef00d_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ede8bc45d845fafcb147afaedbbef00d_L.jpeg",
+   "https://media.e-auksion.uz/i/5320b80008e2e147b51015b1d82c430a_L.jpeg",
+   "https://media.e-auksion.uz/i/7b65dd404bcf8dfa5d957513d64d32d7_L.jpeg",
+   "https://media.e-auksion.uz/i/4e15037d3ad041ff4e51ec175865e7d8_L.jpeg",
+   "https://media.e-auksion.uz/i/d87e7183418dc966cf2de4960ae359fd_L.jpeg",
+   "https://media.e-auksion.uz/i/028fd35ea2d97751096898e9b1a9ae1f_L.jpeg",
+   "https://media.e-auksion.uz/i/99ee51d2ab9ead60d87e5268718dc7c8_L.jpeg",
+   "https://media.e-auksion.uz/i/9454b355d33b491b78fcb8104505daa1_L.jpeg",
+   "https://media.e-auksion.uz/i/9b2fe42951c3a7969b6f22c479b3fd6c_L.jpeg",
+   "https://media.e-auksion.uz/i/6ba8706fb615096b20dd11fe09e306b2_L.jpeg"
+  ],
+  "fav": 11,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
   "id": 27230176,
   "lot_number": "27230176",
   "cat": "avto",
@@ -6767,36 +6797,6 @@
    "https://media.e-auksion.uz/i/3aad2744a789b804606c2a756fbe03b2_L.jpeg",
    "https://media.e-auksion.uz/i/ed0f09ff23b012ac45c1ee1a29c19816_L.jpeg",
    "https://media.e-auksion.uz/i/b81ba6186c8741c5126cbc9bf3f1c1af_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "07.12.2026 09:00"
- },
- {
-  "id": 27172484,
-  "lot_number": "27172484",
-  "cat": "avto",
-  "sub": null,
-  "title": "COBALT",
-  "year": "2023",
-  "mileage": "",
-  "region": "Жиззах вилояти",
-  "price_orig": 106795500.0,
-  "price_final": 85436400.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/ede8bc45d845fafcb147afaedbbef00d_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/ede8bc45d845fafcb147afaedbbef00d_L.jpeg",
-   "https://media.e-auksion.uz/i/5320b80008e2e147b51015b1d82c430a_L.jpeg",
-   "https://media.e-auksion.uz/i/7b65dd404bcf8dfa5d957513d64d32d7_L.jpeg",
-   "https://media.e-auksion.uz/i/4e15037d3ad041ff4e51ec175865e7d8_L.jpeg",
-   "https://media.e-auksion.uz/i/d87e7183418dc966cf2de4960ae359fd_L.jpeg",
-   "https://media.e-auksion.uz/i/028fd35ea2d97751096898e9b1a9ae1f_L.jpeg",
-   "https://media.e-auksion.uz/i/99ee51d2ab9ead60d87e5268718dc7c8_L.jpeg",
-   "https://media.e-auksion.uz/i/9454b355d33b491b78fcb8104505daa1_L.jpeg",
-   "https://media.e-auksion.uz/i/9b2fe42951c3a7969b6f22c479b3fd6c_L.jpeg",
-   "https://media.e-auksion.uz/i/6ba8706fb615096b20dd11fe09e306b2_L.jpeg"
   ],
   "fav": 10,
   "order_end": "07.12.2026 09:00"
@@ -7082,7 +7082,7 @@
    "https://media.e-auksion.uz/i/93291e97cfc00192c6c99baec3f03a74_L.jpg",
    "https://media.e-auksion.uz/i/e70920ce6faf4e5b7522162e43dca9f3_L.jpg"
   ],
-  "fav": 138,
+  "fav": 139,
   "order_end": "09.12.2026 09:00",
   "term": "36 ой"
  },
@@ -7109,7 +7109,7 @@
    "https://media.e-auksion.uz/i/292ef1cc52aa2babc064ba4cffa1f467_L.jpg",
    "https://media.e-auksion.uz/i/e407af7976225507d13169c5d4966b29_L.jpg"
   ],
-  "fav": 95,
+  "fav": 96,
   "order_end": "09.12.2026 09:00"
  },
  {
@@ -7169,30 +7169,6 @@
   "order_end": "09.12.2026 09:00"
  },
  {
-  "id": 27103884,
-  "lot_number": "27103884",
-  "cat": "avto",
-  "sub": null,
-  "title": "lacetti ",
-  "year": "2023",
-  "mileage": "132144",
-  "region": "Тошкент вилояти",
-  "price_orig": 80109954.0,
-  "price_final": 80109954.0,
-  "date": "09.12.2026",
-  "post_url": "https://t.me/avto_auksion_uz/157394",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/14be8c7fe67faf4b8f4a976ec6abbb9d_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/14be8c7fe67faf4b8f4a976ec6abbb9d_L.jpg",
-   "https://media.e-auksion.uz/i/02420ff0429b6f21bcb8fe0a94bb16f1_L.jpg",
-   "https://media.e-auksion.uz/i/24c7610399510d70c7e78b8a6ef6317c_L.jpg",
-   "https://media.e-auksion.uz/i/da13be6117f470a3b8370adc976ba2d4_L.jpg"
-  ],
-  "fav": 28,
-  "order_end": "09.12.2026 09:00"
- },
- {
   "id": 27091133,
   "lot_number": "27091133",
   "cat": "avto",
@@ -7219,9 +7195,33 @@
    "https://media.e-auksion.uz/i/f81c15dae475af226c08867a3a363ad7_L.jpg",
    "https://media.e-auksion.uz/i/1d65d1354a34e1125aadf07739ae9af4_L.jpg"
   ],
-  "fav": 27,
+  "fav": 28,
   "order_end": "09.12.2026 09:00",
   "term": "36 ой"
+ },
+ {
+  "id": 27103884,
+  "lot_number": "27103884",
+  "cat": "avto",
+  "sub": null,
+  "title": "lacetti ",
+  "year": "2023",
+  "mileage": "132144",
+  "region": "Тошкент вилояти",
+  "price_orig": 80109954.0,
+  "price_final": 80109954.0,
+  "date": "09.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157394",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/14be8c7fe67faf4b8f4a976ec6abbb9d_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/14be8c7fe67faf4b8f4a976ec6abbb9d_L.jpg",
+   "https://media.e-auksion.uz/i/02420ff0429b6f21bcb8fe0a94bb16f1_L.jpg",
+   "https://media.e-auksion.uz/i/24c7610399510d70c7e78b8a6ef6317c_L.jpg",
+   "https://media.e-auksion.uz/i/da13be6117f470a3b8370adc976ba2d4_L.jpg"
+  ],
+  "fav": 28,
+  "order_end": "09.12.2026 09:00"
  },
  {
   "id": 27139976,
@@ -7246,7 +7246,7 @@
    "https://media.e-auksion.uz/i/4c2dbbfdd22566137586412f26599987_L.jpg",
    "https://media.e-auksion.uz/i/b5c8bcf1663a6a1050dc6156bc8bd4e9_L.jpg"
   ],
-  "fav": 25,
+  "fav": 26,
   "order_end": "09.12.2026 09:00"
  },
  {
@@ -7304,7 +7304,7 @@
    "https://media.e-auksion.uz/i/e78b5f0ce49f59c7df28d2393a47c47a_L.jpeg",
    "https://media.e-auksion.uz/i/eb2829bba0aac935ee2765b9d8a708fe_L.jpeg"
   ],
-  "fav": 238,
+  "fav": 239,
   "order_end": "10.12.2026 09:00"
  },
  {
@@ -7628,7 +7628,7 @@
    "https://media.e-auksion.uz/i/6d81319cd658b95e73efd7b191ba795a_L.jpeg",
    "https://media.e-auksion.uz/i/fb5498aab510dddb92b0ac292fdbd976_L.jpeg"
   ],
-  "fav": 18,
+  "fav": 19,
   "order_end": "10.12.2026 09:00"
  },
  {
@@ -7657,6 +7657,66 @@
    "https://media.e-auksion.uz/i/8ff5559c811b1f5868c23e7c99029b9d_L.jpeg",
    "https://media.e-auksion.uz/i/db438f342d35d13272b7abd09879f17b_L.jpeg",
    "https://media.e-auksion.uz/i/6f1d8c47183d6eea8580297ae6f5c9f8_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27251442,
+  "lot_number": "27251442",
+  "cat": "avto",
+  "sub": null,
+  "title": "TRACER TRKAT",
+  "year": "2019",
+  "mileage": "181639",
+  "region": "Наманган вилояти",
+  "price_orig": 97421000.0,
+  "price_final": 73065750.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/934ea0f7f8144c04ed14cc579e777225_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/934ea0f7f8144c04ed14cc579e777225_L.jpeg",
+   "https://media.e-auksion.uz/i/a97bd675983ad89354c613452da0e804_L.jpeg",
+   "https://media.e-auksion.uz/i/83c9c2ecc8516b45680e0a45e6f69a66_L.jpeg",
+   "https://media.e-auksion.uz/i/a817d97bdd346607f568964f778c4cdf_L.jpeg",
+   "https://media.e-auksion.uz/i/0f3a71d02d968fea9e65ce5eede16079_L.jpeg",
+   "https://media.e-auksion.uz/i/484e3a5d6cce7759b8375aecf0c557e8_L.jpeg",
+   "https://media.e-auksion.uz/i/1a4367b93a2d4497de0bd3aa3eb65ab2_L.jpeg",
+   "https://media.e-auksion.uz/i/80f5ff2a4dbc5cf64e4a3f235550a059_L.jpeg",
+   "https://media.e-auksion.uz/i/6e8212598117e89f7a3015697627dcf1_L.jpeg",
+   "https://media.e-auksion.uz/i/5b1b0210db70ffb41d20b315a00daa8c_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27251468,
+  "lot_number": "27251468",
+  "cat": "avto",
+  "sub": null,
+  "title": "SPARK M300M",
+  "year": "2018",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 38162000.0,
+  "price_final": 30529600.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/8a4e59647e130bb1f01588f746482198_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/8a4e59647e130bb1f01588f746482198_L.jpeg",
+   "https://media.e-auksion.uz/i/a3c256d87bfcdc41594b3747e11f9d73_L.jpeg",
+   "https://media.e-auksion.uz/i/a50d69390a1ad446dcace2452735041d_L.jpeg",
+   "https://media.e-auksion.uz/i/3e9d2fe4ef0853aa05a4185c74b424b6_L.jpeg",
+   "https://media.e-auksion.uz/i/938257ae318306822c3282ed1928a1df_L.jpeg",
+   "https://media.e-auksion.uz/i/ad8e272471aff6d1414cca04c43329ae_L.jpeg",
+   "https://media.e-auksion.uz/i/9120e9bb82bbe8595e036d7438a6ef14_L.jpeg",
+   "https://media.e-auksion.uz/i/6ae77ea0ca283c54770d156b32e36fe6_L.jpeg",
+   "https://media.e-auksion.uz/i/3e28e02fef2a08e996fbf0a87b0a0bb8_L.jpeg",
+   "https://media.e-auksion.uz/i/604f793e33a82edbbbbe708e66c6edbb_L.jpeg"
   ],
   "fav": 16,
   "order_end": "10.12.2026 09:00"
@@ -7692,36 +7752,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27251442,
-  "lot_number": "27251442",
-  "cat": "avto",
-  "sub": null,
-  "title": "TRACER TRKAT",
-  "year": "2019",
-  "mileage": "181639",
-  "region": "Наманган вилояти",
-  "price_orig": 97421000.0,
-  "price_final": 73065750.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/934ea0f7f8144c04ed14cc579e777225_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/934ea0f7f8144c04ed14cc579e777225_L.jpeg",
-   "https://media.e-auksion.uz/i/a97bd675983ad89354c613452da0e804_L.jpeg",
-   "https://media.e-auksion.uz/i/83c9c2ecc8516b45680e0a45e6f69a66_L.jpeg",
-   "https://media.e-auksion.uz/i/a817d97bdd346607f568964f778c4cdf_L.jpeg",
-   "https://media.e-auksion.uz/i/0f3a71d02d968fea9e65ce5eede16079_L.jpeg",
-   "https://media.e-auksion.uz/i/484e3a5d6cce7759b8375aecf0c557e8_L.jpeg",
-   "https://media.e-auksion.uz/i/1a4367b93a2d4497de0bd3aa3eb65ab2_L.jpeg",
-   "https://media.e-auksion.uz/i/80f5ff2a4dbc5cf64e4a3f235550a059_L.jpeg",
-   "https://media.e-auksion.uz/i/6e8212598117e89f7a3015697627dcf1_L.jpeg",
-   "https://media.e-auksion.uz/i/5b1b0210db70ffb41d20b315a00daa8c_L.jpeg"
-  ],
-  "fav": 15,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 27251590,
   "lot_number": "27251590",
   "cat": "avto",
@@ -7747,36 +7777,6 @@
    "https://media.e-auksion.uz/i/9c0c93280079a45d8134fe21dc54937b_L.jpeg",
    "https://media.e-auksion.uz/i/245245401835468a7ab8881664686288_L.jpeg",
    "https://media.e-auksion.uz/i/0d0862fcb7c0301e2fdcb0aff868c63f_L.jpeg"
-  ],
-  "fav": 15,
-  "order_end": "10.12.2026 09:00"
- },
- {
-  "id": 27251468,
-  "lot_number": "27251468",
-  "cat": "avto",
-  "sub": null,
-  "title": "SPARK M300M",
-  "year": "2018",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "price_orig": 38162000.0,
-  "price_final": 30529600.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/8a4e59647e130bb1f01588f746482198_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/8a4e59647e130bb1f01588f746482198_L.jpeg",
-   "https://media.e-auksion.uz/i/a3c256d87bfcdc41594b3747e11f9d73_L.jpeg",
-   "https://media.e-auksion.uz/i/a50d69390a1ad446dcace2452735041d_L.jpeg",
-   "https://media.e-auksion.uz/i/3e9d2fe4ef0853aa05a4185c74b424b6_L.jpeg",
-   "https://media.e-auksion.uz/i/938257ae318306822c3282ed1928a1df_L.jpeg",
-   "https://media.e-auksion.uz/i/ad8e272471aff6d1414cca04c43329ae_L.jpeg",
-   "https://media.e-auksion.uz/i/9120e9bb82bbe8595e036d7438a6ef14_L.jpeg",
-   "https://media.e-auksion.uz/i/6ae77ea0ca283c54770d156b32e36fe6_L.jpeg",
-   "https://media.e-auksion.uz/i/3e28e02fef2a08e996fbf0a87b0a0bb8_L.jpeg",
-   "https://media.e-auksion.uz/i/604f793e33a82edbbbbe708e66c6edbb_L.jpeg"
   ],
   "fav": 15,
   "order_end": "10.12.2026 09:00"
@@ -7991,6 +7991,36 @@
   "order_end": "10.12.2026 09:00"
  },
  {
+  "id": 27251639,
+  "lot_number": "27251639",
+  "cat": "avto",
+  "sub": null,
+  "title": "COBALT",
+  "year": "2024",
+  "mileage": "88343",
+  "region": "Тошкент вилояти",
+  "price_orig": 110320000.0,
+  "price_final": 88256000.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/aa4a375ed7d88109c7167bb8b4942736_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/aa4a375ed7d88109c7167bb8b4942736_L.jpeg",
+   "https://media.e-auksion.uz/i/33b6f007764f64ab72d1f326ee5feeb6_L.jpeg",
+   "https://media.e-auksion.uz/i/d5e89ae5b878f9f2fa188128567d993d_L.jpeg",
+   "https://media.e-auksion.uz/i/fe68dfc97ddf6b7596bea7817cf99ea8_L.jpeg",
+   "https://media.e-auksion.uz/i/b54bc4f6e9b4ea1b1ca803dd466a05bd_L.jpeg",
+   "https://media.e-auksion.uz/i/d121ebb4e6daddca9b160a7bc34d27c1_L.jpeg",
+   "https://media.e-auksion.uz/i/a43292ef7887bc0cab678da7d32615b1_L.jpeg",
+   "https://media.e-auksion.uz/i/af9dee55a07eed9b9fe63ac2441ecbb3_L.jpeg",
+   "https://media.e-auksion.uz/i/510ce527615698d02e3618d949e1a77e_L.jpeg",
+   "https://media.e-auksion.uz/i/860e99557eab9d049d641978f9dfbd66_L.jpeg"
+  ],
+  "fav": 11,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
   "id": 26781546,
   "lot_number": "26781546",
   "cat": "avto",
@@ -8016,36 +8046,6 @@
    "https://media.e-auksion.uz/i/27cc0f8afeeec245bb6223da94672936_L.jpeg",
    "https://media.e-auksion.uz/i/1002a473b9db51943e899f1d0d002288_L.jpeg",
    "https://media.e-auksion.uz/i/6b8268d0ca03730baf92a18cf43a5254_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "10.12.2026 09:00"
- },
- {
-  "id": 26781524,
-  "lot_number": "26781524",
-  "cat": "avto",
-  "sub": null,
-  "title": "UZAUTOMOTORS DAMAS 2D 2",
-  "year": "2020",
-  "mileage": "",
-  "region": "Сирдарё вилояти",
-  "price_orig": 65545600.0,
-  "price_final": 45881920.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/ead50b3394fee7d4ec5d929b0dbaceff_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/ead50b3394fee7d4ec5d929b0dbaceff_L.jpeg",
-   "https://media.e-auksion.uz/i/76ade8e74d8732df5654620f82bd6c9f_L.jpeg",
-   "https://media.e-auksion.uz/i/02c086769cb43009f5d4dbaa0282cd2e_L.jpeg",
-   "https://media.e-auksion.uz/i/8defdf30b167be5627845be4245c85a0_L.jpeg",
-   "https://media.e-auksion.uz/i/db798baa86ef3472b23d03f3ead4cb45_L.jpeg",
-   "https://media.e-auksion.uz/i/06e994348cd30d77d50993862c42a6b8_L.jpeg",
-   "https://media.e-auksion.uz/i/d8c9cd615dbc8b603e669429ee52fd23_L.jpeg",
-   "https://media.e-auksion.uz/i/057f20b9a4f4fd9b4621bb70024ffc40_L.jpeg",
-   "https://media.e-auksion.uz/i/ef71684569dcc1ef97886f0ea9bc5d78_L.jpeg",
-   "https://media.e-auksion.uz/i/df93ddca6a8f25bcf1b2dd2199e944ff_L.jpeg"
   ],
   "fav": 10,
   "order_end": "10.12.2026 09:00"
@@ -8141,36 +8141,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27251639,
-  "lot_number": "27251639",
-  "cat": "avto",
-  "sub": null,
-  "title": "COBALT",
-  "year": "2024",
-  "mileage": "88343",
-  "region": "Тошкент вилояти",
-  "price_orig": 110320000.0,
-  "price_final": 88256000.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/aa4a375ed7d88109c7167bb8b4942736_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/aa4a375ed7d88109c7167bb8b4942736_L.jpeg",
-   "https://media.e-auksion.uz/i/33b6f007764f64ab72d1f326ee5feeb6_L.jpeg",
-   "https://media.e-auksion.uz/i/d5e89ae5b878f9f2fa188128567d993d_L.jpeg",
-   "https://media.e-auksion.uz/i/fe68dfc97ddf6b7596bea7817cf99ea8_L.jpeg",
-   "https://media.e-auksion.uz/i/b54bc4f6e9b4ea1b1ca803dd466a05bd_L.jpeg",
-   "https://media.e-auksion.uz/i/d121ebb4e6daddca9b160a7bc34d27c1_L.jpeg",
-   "https://media.e-auksion.uz/i/a43292ef7887bc0cab678da7d32615b1_L.jpeg",
-   "https://media.e-auksion.uz/i/af9dee55a07eed9b9fe63ac2441ecbb3_L.jpeg",
-   "https://media.e-auksion.uz/i/510ce527615698d02e3618d949e1a77e_L.jpeg",
-   "https://media.e-auksion.uz/i/860e99557eab9d049d641978f9dfbd66_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 26781533,
   "lot_number": "26781533",
   "cat": "avto",
@@ -8196,6 +8166,36 @@
    "https://media.e-auksion.uz/i/72c836084d915eb92f6a1f11fa93bb5e_L.jpeg",
    "https://media.e-auksion.uz/i/ac665aa3330e81687649b839070f9ed9_L.jpeg",
    "https://media.e-auksion.uz/i/ed7374509c3e22c30a7c348fac5f4f23_L.jpeg"
+  ],
+  "fav": 9,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 26781524,
+  "lot_number": "26781524",
+  "cat": "avto",
+  "sub": null,
+  "title": "UZAUTOMOTORS DAMAS 2D 2",
+  "year": "2020",
+  "mileage": "",
+  "region": "Сирдарё вилояти",
+  "price_orig": 65545600.0,
+  "price_final": 45881920.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/ead50b3394fee7d4ec5d929b0dbaceff_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ead50b3394fee7d4ec5d929b0dbaceff_L.jpeg",
+   "https://media.e-auksion.uz/i/76ade8e74d8732df5654620f82bd6c9f_L.jpeg",
+   "https://media.e-auksion.uz/i/02c086769cb43009f5d4dbaa0282cd2e_L.jpeg",
+   "https://media.e-auksion.uz/i/8defdf30b167be5627845be4245c85a0_L.jpeg",
+   "https://media.e-auksion.uz/i/db798baa86ef3472b23d03f3ead4cb45_L.jpeg",
+   "https://media.e-auksion.uz/i/06e994348cd30d77d50993862c42a6b8_L.jpeg",
+   "https://media.e-auksion.uz/i/d8c9cd615dbc8b603e669429ee52fd23_L.jpeg",
+   "https://media.e-auksion.uz/i/057f20b9a4f4fd9b4621bb70024ffc40_L.jpeg",
+   "https://media.e-auksion.uz/i/ef71684569dcc1ef97886f0ea9bc5d78_L.jpeg",
+   "https://media.e-auksion.uz/i/df93ddca6a8f25bcf1b2dd2199e944ff_L.jpeg"
   ],
   "fav": 9,
   "order_end": "10.12.2026 09:00"
@@ -8781,7 +8781,7 @@
    "https://media.e-auksion.uz/i/e9bb252952605ae61e911775cca3a231_L.jpeg",
    "https://media.e-auksion.uz/i/1f6523fe81d338c2165331b97ae9cf97_L.jpeg"
   ],
-  "fav": 37,
+  "fav": 38,
   "order_end": "14.12.2026 09:00"
  },
  {
@@ -10355,7 +10355,7 @@
    "https://media.e-auksion.uz/i/083222537cabba23048d9bb0c00b16c1_L.jpeg",
    "https://media.e-auksion.uz/i/d304c2d842bf52b9d5c557ad72df005c_L.jpeg"
   ],
-  "fav": 215,
+  "fav": 216,
   "order_end": "21.12.2026 09:00"
  },
  {
@@ -10588,7 +10588,7 @@
    "https://media.e-auksion.uz/i/84da844ddd47ae70ac8cc3bef093ff86_L.jpeg",
    "https://media.e-auksion.uz/i/707aee6d142180eca666060e5cc4a656_L.jpeg"
   ],
-  "fav": 58,
+  "fav": 59,
   "order_end": "21.12.2026 09:00"
  },
  {
@@ -11527,7 +11527,7 @@
    "https://media.e-auksion.uz/i/b0430ddd6218270b9849869c2ff14392_L.jpeg",
    "https://media.e-auksion.uz/i/708b23043ddb2c367e0818522387f75a_L.jpeg"
   ],
-  "fav": 69,
+  "fav": 70,
   "order_end": "24.12.2026 09:00"
  },
  {
@@ -11636,7 +11636,7 @@
    "https://media.e-auksion.uz/i/237cd2339559a0b83a3f2cb86f61fcd9_L.jpeg",
    "https://media.e-auksion.uz/i/2cb42f45c086e3f08e53f5435deb0b85_L.jpeg"
   ],
-  "fav": 21,
+  "fav": 22,
   "order_end": "24.12.2026 09:00"
  },
  {
@@ -11903,7 +11903,7 @@
    "https://media.e-auksion.uz/i/132195eef6205bd6c338e889a53047aa_L.jpeg",
    "https://media.e-auksion.uz/i/ea926e7041e186ec166ad944cb11183d_L.jpeg"
   ],
-  "fav": 118,
+  "fav": 119,
   "order_end": "25.12.2026 09:00"
  },
  {
@@ -12046,7 +12046,7 @@
    "https://media.e-auksion.uz/i/edd1cd29b433125c942134081fb474d9_L.jpeg",
    "https://media.e-auksion.uz/i/b7461a5fee393ef9c7a3fc5d85122b0e_L.jpeg"
   ],
-  "fav": 24,
+  "fav": 25,
   "order_end": "25.12.2026 09:00"
  },
  {
@@ -12425,7 +12425,7 @@
    "https://media.e-auksion.uz/i/59c3b3a587ea84fe0a98570cf2ce428e_L.jpg",
    "https://media.e-auksion.uz/i/1df8aad4ac7aee98343208e7e15136d0_L.jpg"
   ],
-  "fav": 233,
+  "fav": 234,
   "order_end": "28.12.2026 09:00",
   "term": "120 ой"
  },
@@ -12661,7 +12661,7 @@
    "https://media.e-auksion.uz/i/c119ec7464187c1d2165a8a59969d039_L.jpeg",
    "https://media.e-auksion.uz/i/b7cd96f8a8db605f311dd1eb338023ec_L.jpeg"
   ],
-  "fav": 47,
+  "fav": 46,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -12723,6 +12723,33 @@
   "order_end": "28.12.2026 09:00"
  },
  {
+  "id": 27230234,
+  "lot_number": "27230234",
+  "cat": "avto",
+  "sub": null,
+  "title": "COBALT GBASPG",
+  "year": "2015",
+  "mileage": "",
+  "region": "Сурхондарё вилояти",
+  "price_orig": 47500000.0,
+  "price_final": 47500000.0,
+  "date": "28.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/477db1d0e3844e5bc563e84f49dbae2a_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/477db1d0e3844e5bc563e84f49dbae2a_L.jpeg",
+   "https://media.e-auksion.uz/i/cebe0793dc7bb58b2871a5d47b76ed95_L.jpeg",
+   "https://media.e-auksion.uz/i/5d48a76d55b9861df888ecae5a35539a_L.jpeg",
+   "https://media.e-auksion.uz/i/fc161beecf8410bd543a1572e85fd1a4_L.jpeg",
+   "https://media.e-auksion.uz/i/2b95a38d1c99197177cac59a5d0aa5f2_L.jpeg",
+   "https://media.e-auksion.uz/i/1fabf4606d561bf1e16b870cbd07e660_L.jpeg",
+   "https://media.e-auksion.uz/i/b02b9b6e5e70082f87c19c0c4fe23862_L.jpeg"
+  ],
+  "fav": 38,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
   "id": 27230228,
   "lot_number": "27230228",
   "cat": "avto",
@@ -12750,33 +12777,6 @@
    "https://media.e-auksion.uz/i/437498bca136f44b01d2edd5f6d48cb7_L.jpeg"
   ],
   "fav": 38,
-  "order_end": "28.12.2026 09:00"
- },
- {
-  "id": 27230234,
-  "lot_number": "27230234",
-  "cat": "avto",
-  "sub": null,
-  "title": "COBALT GBASPG",
-  "year": "2015",
-  "mileage": "",
-  "region": "Сурхондарё вилояти",
-  "price_orig": 47500000.0,
-  "price_final": 47500000.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/477db1d0e3844e5bc563e84f49dbae2a_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/477db1d0e3844e5bc563e84f49dbae2a_L.jpeg",
-   "https://media.e-auksion.uz/i/cebe0793dc7bb58b2871a5d47b76ed95_L.jpeg",
-   "https://media.e-auksion.uz/i/5d48a76d55b9861df888ecae5a35539a_L.jpeg",
-   "https://media.e-auksion.uz/i/fc161beecf8410bd543a1572e85fd1a4_L.jpeg",
-   "https://media.e-auksion.uz/i/2b95a38d1c99197177cac59a5d0aa5f2_L.jpeg",
-   "https://media.e-auksion.uz/i/1fabf4606d561bf1e16b870cbd07e660_L.jpeg",
-   "https://media.e-auksion.uz/i/b02b9b6e5e70082f87c19c0c4fe23862_L.jpeg"
-  ],
-  "fav": 37,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -13046,32 +13046,6 @@
   "order_end": "28.12.2026 09:00"
  },
  {
-  "id": 27193282,
-  "lot_number": "27193282",
-  "cat": "avto",
-  "sub": null,
-  "title": "BYD SEAGULL FLY VERSION",
-  "year": "2023",
-  "mileage": "60116",
-  "region": "Тошкент ш.",
-  "price_orig": 156535692.0,
-  "price_final": 156535692.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
-   "https://media.e-auksion.uz/i/7a74fd82d6e919681e184818bc28bf0a_L.jpg",
-   "https://media.e-auksion.uz/i/a38009ece047cb88efbebb1ac639fef4_L.jpg",
-   "https://media.e-auksion.uz/i/0f49a12b4d3967433c5dddc12ddcf037_L.jpg",
-   "https://media.e-auksion.uz/i/b8b3c8c74e63bab3306db2012d33266b_L.jpg",
-   "https://media.e-auksion.uz/i/d3d356bb5f347e3de3b69c34b26f175d_L.jpg"
-  ],
-  "fav": 18,
-  "order_end": "28.12.2026 09:00"
- },
- {
   "id": 27171997,
   "lot_number": "27171997",
   "cat": "avto",
@@ -13098,7 +13072,59 @@
    "https://media.e-auksion.uz/i/6456a6407b1ccb6c2b23071b43f1ec84_L.jpg",
    "https://media.e-auksion.uz/i/1c7a4d272545613ac950c09a85344913_L.jpg"
   ],
-  "fav": 17,
+  "fav": 18,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
+  "id": 27193282,
+  "lot_number": "27193282",
+  "cat": "avto",
+  "sub": null,
+  "title": "BYD SEAGULL FLY VERSION",
+  "year": "2023",
+  "mileage": "60116",
+  "region": "Тошкент ш.",
+  "price_orig": 156535692.0,
+  "price_final": 156535692.0,
+  "date": "28.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
+   "https://media.e-auksion.uz/i/7a74fd82d6e919681e184818bc28bf0a_L.jpg",
+   "https://media.e-auksion.uz/i/a38009ece047cb88efbebb1ac639fef4_L.jpg",
+   "https://media.e-auksion.uz/i/0f49a12b4d3967433c5dddc12ddcf037_L.jpg",
+   "https://media.e-auksion.uz/i/b8b3c8c74e63bab3306db2012d33266b_L.jpg",
+   "https://media.e-auksion.uz/i/d3d356bb5f347e3de3b69c34b26f175d_L.jpg"
+  ],
+  "fav": 18,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
+  "id": 27171839,
+  "lot_number": "27171839",
+  "cat": "avto",
+  "sub": null,
+  "title": "LEAPMOTOR C11",
+  "year": "2022",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 262500000.0,
+  "price_final": 262500000.0,
+  "date": "28.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/db05433f7bd7cb7846ce654a15e00f17_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/db05433f7bd7cb7846ce654a15e00f17_L.jpeg",
+   "https://media.e-auksion.uz/i/23f24bf5ad81678a57a7d2e1136bb8ac_L.jpeg",
+   "https://media.e-auksion.uz/i/2bff94f176827d2584d9deeef6851568_L.jpeg",
+   "https://media.e-auksion.uz/i/2629ec3bbdf54253cd00925a389afe3d_L.jpeg",
+   "https://media.e-auksion.uz/i/242a9e2f4c2b0b86951a41ebf5b2a5cd_L.jpeg",
+   "https://media.e-auksion.uz/i/29cd2fcda39230776866716421dd293c_L.jpeg"
+  ],
+  "fav": 16,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -13156,32 +13182,6 @@
    "https://media.e-auksion.uz/i/d8e17ef72950feb920602d3f2618288a_L.jpg"
   ],
   "fav": 16,
-  "order_end": "28.12.2026 09:00"
- },
- {
-  "id": 27171839,
-  "lot_number": "27171839",
-  "cat": "avto",
-  "sub": null,
-  "title": "LEAPMOTOR C11",
-  "year": "2022",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "price_orig": 262500000.0,
-  "price_final": 262500000.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/db05433f7bd7cb7846ce654a15e00f17_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/db05433f7bd7cb7846ce654a15e00f17_L.jpeg",
-   "https://media.e-auksion.uz/i/23f24bf5ad81678a57a7d2e1136bb8ac_L.jpeg",
-   "https://media.e-auksion.uz/i/2bff94f176827d2584d9deeef6851568_L.jpeg",
-   "https://media.e-auksion.uz/i/2629ec3bbdf54253cd00925a389afe3d_L.jpeg",
-   "https://media.e-auksion.uz/i/242a9e2f4c2b0b86951a41ebf5b2a5cd_L.jpeg",
-   "https://media.e-auksion.uz/i/29cd2fcda39230776866716421dd293c_L.jpeg"
-  ],
-  "fav": 15,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -13442,32 +13442,6 @@
   "order_end": "28.12.2026 09:00"
  },
  {
-  "id": 27229994,
-  "lot_number": "27229994",
-  "cat": "avto",
-  "sub": null,
-  "title": "CHEVROLET MATIZ",
-  "year": "2018",
-  "mileage": "",
-  "region": "Навоий вилояти",
-  "price_orig": 27703332.0,
-  "price_final": 27703332.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/74b0b3e71ff79df1cbd60247af4670e0_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/74b0b3e71ff79df1cbd60247af4670e0_L.jpg",
-   "https://media.e-auksion.uz/i/3c00d024b4d330f9ca9ca861ebfe2ca7_L.jpg",
-   "https://media.e-auksion.uz/i/43b11ffb46eff66bbc5fa175aeb240c6_L.jpg",
-   "https://media.e-auksion.uz/i/2557a5ae2496578f3df45d867c59f6e0_L.jpg",
-   "https://media.e-auksion.uz/i/201b919d661d049876c942dd91e7fcbc_L.jpg",
-   "https://media.e-auksion.uz/i/f95883324c9aa93c8afca0b9f73c079f_L.jpg"
-  ],
-  "fav": 11,
-  "order_end": "28.12.2026 09:00"
- },
- {
   "id": 27230256,
   "lot_number": "27230256",
   "cat": "avto",
@@ -13498,6 +13472,32 @@
   "order_end": "28.12.2026 09:00"
  },
  {
+  "id": 27229994,
+  "lot_number": "27229994",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET MATIZ",
+  "year": "2018",
+  "mileage": "",
+  "region": "Навоий вилояти",
+  "price_orig": 27703332.0,
+  "price_final": 27703332.0,
+  "date": "28.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/74b0b3e71ff79df1cbd60247af4670e0_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/74b0b3e71ff79df1cbd60247af4670e0_L.jpg",
+   "https://media.e-auksion.uz/i/3c00d024b4d330f9ca9ca861ebfe2ca7_L.jpg",
+   "https://media.e-auksion.uz/i/43b11ffb46eff66bbc5fa175aeb240c6_L.jpg",
+   "https://media.e-auksion.uz/i/2557a5ae2496578f3df45d867c59f6e0_L.jpg",
+   "https://media.e-auksion.uz/i/201b919d661d049876c942dd91e7fcbc_L.jpg",
+   "https://media.e-auksion.uz/i/f95883324c9aa93c8afca0b9f73c079f_L.jpg"
+  ],
+  "fav": 10,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
   "id": 27270352,
   "lot_number": "27270352",
   "cat": "avto",
@@ -13522,7 +13522,65 @@
    "https://media.e-auksion.uz/i/33bea32adb6b963cdf88647cd65bd6dc_L.jpeg",
    "https://media.e-auksion.uz/i/0a3f9fcadef2c7ccaf5feca76ad9a172_L.jpeg"
   ],
-  "fav": 24,
+  "fav": 25,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27270357,
+  "lot_number": "27270357",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI ",
+  "year": "2011",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 30800000.0,
+  "price_final": 30800000.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/ca6afa32b2429e7bf2b64365b82b33d7_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ca6afa32b2429e7bf2b64365b82b33d7_L.jpeg",
+   "https://media.e-auksion.uz/i/40d46a413ebd6bc2ba9c06735b9fdc4a_L.jpeg",
+   "https://media.e-auksion.uz/i/e07a666216b83393ef2fe7d604b867f0_L.jpeg",
+   "https://media.e-auksion.uz/i/1e16021fa3c03052624161f54091d2bc_L.jpeg",
+   "https://media.e-auksion.uz/i/c9aa81f15ffaf107ca6e42f623f7db03_L.jpeg",
+   "https://media.e-auksion.uz/i/52291405c73797f8d7403ce36ad846bf_L.jpeg",
+   "https://media.e-auksion.uz/i/9306587f6479f7895f027fdde47af509_L.jpeg",
+   "https://media.e-auksion.uz/i/2b124a58c7607d463c78f73485a37990_L.jpeg"
+  ],
+  "fav": 23,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27270320,
+  "lot_number": "27270320",
+  "cat": "avto",
+  "sub": null,
+  "title": "MATIZ",
+  "year": "2005",
+  "mileage": "308873",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 10499197.0,
+  "price_final": 7349437.9,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/22ed50557ee2f57b6c4448d8fbd041d2_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/22ed50557ee2f57b6c4448d8fbd041d2_L.jpeg",
+   "https://media.e-auksion.uz/i/9947d4422376d9dc9dac05a7bf6ecc5a_L.jpeg",
+   "https://media.e-auksion.uz/i/e2f3bbd3ba9cd8824767014f80099afc_L.jpeg",
+   "https://media.e-auksion.uz/i/bb9f801161a18af1ef5b24f83a2e6660_L.jpeg",
+   "https://media.e-auksion.uz/i/2c9b7900de6817e66ee1045738900824_L.jpeg",
+   "https://media.e-auksion.uz/i/75f1fab6ca4bca79b69b5c25ac4d2dd7_L.jpeg",
+   "https://media.e-auksion.uz/i/11dca62d4fc224c124ffe75bd87d2fbd_L.jpeg",
+   "https://media.e-auksion.uz/i/54eebd8afe89b4fc4d455225d5448780_L.jpeg",
+   "https://media.e-auksion.uz/i/711d050a9ef2e0e937d1c56a87d5f7c7_L.jpeg",
+   "https://media.e-auksion.uz/i/c1dca9b7cf62d24306b11baab0622457_L.jpeg"
+  ],
+  "fav": 21,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -13554,64 +13612,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27270320,
-  "lot_number": "27270320",
-  "cat": "avto",
-  "sub": null,
-  "title": "MATIZ",
-  "year": "2005",
-  "mileage": "308873",
-  "region": "Қашқадарё вилояти",
-  "price_orig": 10499197.0,
-  "price_final": 7349437.9,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/22ed50557ee2f57b6c4448d8fbd041d2_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/22ed50557ee2f57b6c4448d8fbd041d2_L.jpeg",
-   "https://media.e-auksion.uz/i/9947d4422376d9dc9dac05a7bf6ecc5a_L.jpeg",
-   "https://media.e-auksion.uz/i/e2f3bbd3ba9cd8824767014f80099afc_L.jpeg",
-   "https://media.e-auksion.uz/i/bb9f801161a18af1ef5b24f83a2e6660_L.jpeg",
-   "https://media.e-auksion.uz/i/2c9b7900de6817e66ee1045738900824_L.jpeg",
-   "https://media.e-auksion.uz/i/75f1fab6ca4bca79b69b5c25ac4d2dd7_L.jpeg",
-   "https://media.e-auksion.uz/i/11dca62d4fc224c124ffe75bd87d2fbd_L.jpeg",
-   "https://media.e-auksion.uz/i/54eebd8afe89b4fc4d455225d5448780_L.jpeg",
-   "https://media.e-auksion.uz/i/711d050a9ef2e0e937d1c56a87d5f7c7_L.jpeg",
-   "https://media.e-auksion.uz/i/c1dca9b7cf62d24306b11baab0622457_L.jpeg"
-  ],
-  "fav": 20,
-  "order_end": "04.01.2027 09:00"
- },
- {
-  "id": 27270357,
-  "lot_number": "27270357",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI ",
-  "year": "2011",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 30800000.0,
-  "price_final": 30800000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/ca6afa32b2429e7bf2b64365b82b33d7_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/ca6afa32b2429e7bf2b64365b82b33d7_L.jpeg",
-   "https://media.e-auksion.uz/i/40d46a413ebd6bc2ba9c06735b9fdc4a_L.jpeg",
-   "https://media.e-auksion.uz/i/e07a666216b83393ef2fe7d604b867f0_L.jpeg",
-   "https://media.e-auksion.uz/i/1e16021fa3c03052624161f54091d2bc_L.jpeg",
-   "https://media.e-auksion.uz/i/c9aa81f15ffaf107ca6e42f623f7db03_L.jpeg",
-   "https://media.e-auksion.uz/i/52291405c73797f8d7403ce36ad846bf_L.jpeg",
-   "https://media.e-auksion.uz/i/9306587f6479f7895f027fdde47af509_L.jpeg",
-   "https://media.e-auksion.uz/i/2b124a58c7607d463c78f73485a37990_L.jpeg"
-  ],
-  "fav": 20,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27270367,
   "lot_number": "27270367",
   "cat": "avto",
@@ -13638,7 +13638,7 @@
    "https://media.e-auksion.uz/i/8b6795509e29a13b58aa1f6abcb4539d_L.jpeg",
    "https://media.e-auksion.uz/i/808b2ac53a1398e435530f0b1be32e1a_L.jpeg"
   ],
-  "fav": 18,
+  "fav": 20,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -13667,7 +13667,37 @@
    "https://media.e-auksion.uz/i/ec1e4e5a78eaf8bb0f416c00dc9d94fe_L.jpeg",
    "https://media.e-auksion.uz/i/fa83c09217d8223f5add20fb6ea1c964_L.jpeg"
   ],
-  "fav": 16,
+  "fav": 19,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27270318,
+  "lot_number": "27270318",
+  "cat": "avto",
+  "sub": null,
+  "title": "FAW CAR MODEL BESTUNE T99 AT HO",
+  "year": "2023",
+  "mileage": "64837",
+  "region": "Тошкент ш.",
+  "price_orig": 170000000.0,
+  "price_final": 170000000.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/57483e7ae31caca3568bc9ce2923a778_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/57483e7ae31caca3568bc9ce2923a778_L.jpeg",
+   "https://media.e-auksion.uz/i/04dab2113a083d581074568efc2b9956_L.jpeg",
+   "https://media.e-auksion.uz/i/661a2b338b03b9e8a0aca72400da585b_L.jpeg",
+   "https://media.e-auksion.uz/i/9f0d2400fe1c0061c1adccec826f3b49_L.jpeg",
+   "https://media.e-auksion.uz/i/8c5671fa8fd1211cf557d2a5fb78b4f8_L.jpeg",
+   "https://media.e-auksion.uz/i/d10f6ee1020177432a7c53984c58002c_L.jpeg",
+   "https://media.e-auksion.uz/i/94f1ece576b6e9c6a8be986b84504be6_L.jpeg",
+   "https://media.e-auksion.uz/i/4f653253fb2474e6147ade98dc347834_L.jpeg",
+   "https://media.e-auksion.uz/i/020e532d77e666062eafa52ae4b236a6_L.jpeg",
+   "https://media.e-auksion.uz/i/5a438845a44b8b8c1d9a6a48cfaa69e0_L.jpeg"
+  ],
+  "fav": 15,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -13722,36 +13752,6 @@
    "https://media.e-auksion.uz/i/89266d7adda29454631551759bdb44c7_L.jpeg"
   ],
   "fav": 15,
-  "order_end": "04.01.2027 09:00"
- },
- {
-  "id": 27270318,
-  "lot_number": "27270318",
-  "cat": "avto",
-  "sub": null,
-  "title": "FAW CAR MODEL BESTUNE T99 AT HO",
-  "year": "2023",
-  "mileage": "64837",
-  "region": "Тошкент ш.",
-  "price_orig": 170000000.0,
-  "price_final": 170000000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/57483e7ae31caca3568bc9ce2923a778_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/57483e7ae31caca3568bc9ce2923a778_L.jpeg",
-   "https://media.e-auksion.uz/i/04dab2113a083d581074568efc2b9956_L.jpeg",
-   "https://media.e-auksion.uz/i/661a2b338b03b9e8a0aca72400da585b_L.jpeg",
-   "https://media.e-auksion.uz/i/9f0d2400fe1c0061c1adccec826f3b49_L.jpeg",
-   "https://media.e-auksion.uz/i/8c5671fa8fd1211cf557d2a5fb78b4f8_L.jpeg",
-   "https://media.e-auksion.uz/i/d10f6ee1020177432a7c53984c58002c_L.jpeg",
-   "https://media.e-auksion.uz/i/94f1ece576b6e9c6a8be986b84504be6_L.jpeg",
-   "https://media.e-auksion.uz/i/4f653253fb2474e6147ade98dc347834_L.jpeg",
-   "https://media.e-auksion.uz/i/020e532d77e666062eafa52ae4b236a6_L.jpeg",
-   "https://media.e-auksion.uz/i/5a438845a44b8b8c1d9a6a48cfaa69e0_L.jpeg"
-  ],
-  "fav": 13,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -35334,7 +35334,7 @@
    "https://media.e-auksion.uz/i/fa77adbc0922d8d83d8007bf5529cc23_L.jpg",
    "https://media.e-auksion.uz/i/a79af413a64b4b9502e78186d5b0b3ad_L.jpg"
   ],
-  "fav": 98,
+  "fav": 99,
   "order_end": "07.12.2026 09:00"
  },
  {
@@ -35672,6 +35672,28 @@
   "order_end": "07.12.2026 09:00"
  },
  {
+  "id": 27067349,
+  "lot_number": "27067349",
+  "cat": "yuk",
+  "sub": "maxsus",
+  "title": "ГООДСЕНСЕ CPCD50-RXG24",
+  "year": "2009",
+  "mileage": "",
+  "region": "Фарғона вилояти",
+  "price_orig": 27272000.0,
+  "price_final": 27272000.0,
+  "date": "07.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/8ef184a055f72afa64dde14e0d554d9e_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/8ef184a055f72afa64dde14e0d554d9e_L.jpg",
+   "https://media.e-auksion.uz/i/8e3aa985039ab3a673f48e77f2b837db_L.jpg"
+  ],
+  "fav": 15,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
   "id": 26743356,
   "lot_number": "26743356",
   "cat": "yuk",
@@ -35696,28 +35718,6 @@
    "https://media.e-auksion.uz/i/00559bf6fe453a9c247ed110700a8c50_L.jpg",
    "https://media.e-auksion.uz/i/898a9dcf5ca737b22eac7919fc79f4cc_L.jpg",
    "https://media.e-auksion.uz/i/acdbb64e037110d1bddd9bfef83ede5a_L.jpg"
-  ],
-  "fav": 14,
-  "order_end": "07.12.2026 09:00"
- },
- {
-  "id": 27067349,
-  "lot_number": "27067349",
-  "cat": "yuk",
-  "sub": "maxsus",
-  "title": "ГООДСЕНСЕ CPCD50-RXG24",
-  "year": "2009",
-  "mileage": "",
-  "region": "Фарғона вилояти",
-  "price_orig": 27272000.0,
-  "price_final": 27272000.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/8ef184a055f72afa64dde14e0d554d9e_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/8ef184a055f72afa64dde14e0d554d9e_L.jpg",
-   "https://media.e-auksion.uz/i/8e3aa985039ab3a673f48e77f2b837db_L.jpg"
   ],
   "fav": 14,
   "order_end": "07.12.2026 09:00"
@@ -36818,7 +36818,7 @@
    "https://media.e-auksion.uz/i/6b25a003bf1535bdfb8c256bd5ad77eb_L.jpg",
    "https://media.e-auksion.uz/i/9a54e6582f94a58cfe8f24711c1112c9_L.jpg"
   ],
-  "fav": 185,
+  "fav": 186,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -36922,7 +36922,7 @@
    "https://media.e-auksion.uz/i/2f0a83e8bdfc0b025d06db524cc6ea2e_L.jpg",
    "https://media.e-auksion.uz/i/0b87cf3c4455f6545a601c99dd305495_L.jpg"
   ],
-  "fav": 32,
+  "fav": 33,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -36950,7 +36950,7 @@
    "https://media.e-auksion.uz/i/66d67fb87537131d46d75dad7091baa4_L.jpeg",
    "https://media.e-auksion.uz/i/3c9ab962fd8ca97242bfd1e2da95feb7_L.jpeg"
   ],
-  "fav": 30,
+  "fav": 31,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -37113,7 +37113,7 @@
    "https://media.e-auksion.uz/i/b53b229fb40c9e7259bc8c8b9b440b40_L.jpeg",
    "https://media.e-auksion.uz/i/9d965075a6884a352aa3baaf04595c09_L.jpeg"
   ],
-  "fav": 10,
+  "fav": 9,
   "order_end": "03.12.2026 09:00"
  },
  {
@@ -37228,7 +37228,7 @@
    "https://media.e-auksion.uz/i/61b4600dc493d93b0ee2a33d8f4d27cc_L.jpeg",
    "https://media.e-auksion.uz/i/3d3bcbe621fca01e848d48c1a7c4ec32_L.jpeg"
   ],
-  "fav": 126,
+  "fav": 127,
   "order_end": "07.12.2026 09:00"
  },
  {
@@ -37396,7 +37396,7 @@
    "https://media.e-auksion.uz/i/af9c3a4b268ed4abb8e10f00798d4ca7_L.jpeg",
    "https://media.e-auksion.uz/i/ba1c63d78684061c709d511ee36d70be_L.jpeg"
   ],
-  "fav": 73,
+  "fav": 74,
   "order_end": "07.12.2026 09:00"
  },
  {
@@ -38007,7 +38007,7 @@
    "https://media.e-auksion.uz/i/f5113b91171554b2e4b3a2ce206f00fd_L.jpg",
    "https://media.e-auksion.uz/i/956e96befbe688b68b96cd6cb85aa50d_L.jpg"
   ],
-  "fav": 30,
+  "fav": 31,
   "order_end": "09.12.2026 09:00"
  },
  {
@@ -38391,7 +38391,7 @@
    "https://media.e-auksion.uz/i/c86a1459d3bf1b5618094dcd64f14b05_L.jpeg",
    "https://media.e-auksion.uz/i/a83d00214d467ee1003d8a2d0bcb5517_L.jpeg"
   ],
-  "fav": 309,
+  "fav": 308,
   "order_end": "14.12.2026 09:00"
  },
  {
@@ -38538,6 +38538,32 @@
   "order_end": "14.12.2026 09:00"
  },
  {
+  "id": 26879326,
+  "lot_number": "26879326",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "SINOTRUCK HOWO",
+  "year": "2024",
+  "mileage": "",
+  "region": "Жиззах вилояти",
+  "price_orig": 1285782000.0,
+  "price_final": 1285782000.0,
+  "date": "14.12.2026",
+  "post_url": "https://t.me/gruzovoeavto/25047",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/81685aa7c1f4704f37fc81d2d4e5bbec_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/81685aa7c1f4704f37fc81d2d4e5bbec_L.jpg",
+   "https://media.e-auksion.uz/i/b14dea560b19ffbf9b20fadf5bed0a5c_L.jpg",
+   "https://media.e-auksion.uz/i/6685e6914f14361da50eac20127bd386_L.jpg",
+   "https://media.e-auksion.uz/i/842afdd709f8a521285e8874222bff0a_L.jpg",
+   "https://media.e-auksion.uz/i/0899b5b7fe314c5916b1308d36e2652c_L.jpg",
+   "https://media.e-auksion.uz/i/ff9b62c026993e06db370eaf04479ffd_L.jpg"
+  ],
+  "fav": 32,
+  "order_end": "14.12.2026 09:00"
+ },
+ {
   "id": 26880272,
   "lot_number": "26880272",
   "cat": "yuk",
@@ -38564,33 +38590,7 @@
    "https://media.e-auksion.uz/i/6bb126448e6b96c6784ef49feba9643f_L.jpeg",
    "https://media.e-auksion.uz/i/f9a4b420785dafae5b9b7fd6229eb8a4_L.jpeg"
   ],
-  "fav": 32,
-  "order_end": "14.12.2026 09:00"
- },
- {
-  "id": 26879326,
-  "lot_number": "26879326",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "SINOTRUCK HOWO",
-  "year": "2024",
-  "mileage": "",
-  "region": "Жиззах вилояти",
-  "price_orig": 1285782000.0,
-  "price_final": 1285782000.0,
-  "date": "14.12.2026",
-  "post_url": "https://t.me/gruzovoeavto/25047",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/81685aa7c1f4704f37fc81d2d4e5bbec_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/81685aa7c1f4704f37fc81d2d4e5bbec_L.jpg",
-   "https://media.e-auksion.uz/i/b14dea560b19ffbf9b20fadf5bed0a5c_L.jpg",
-   "https://media.e-auksion.uz/i/6685e6914f14361da50eac20127bd386_L.jpg",
-   "https://media.e-auksion.uz/i/842afdd709f8a521285e8874222bff0a_L.jpg",
-   "https://media.e-auksion.uz/i/0899b5b7fe314c5916b1308d36e2652c_L.jpg",
-   "https://media.e-auksion.uz/i/ff9b62c026993e06db370eaf04479ffd_L.jpg"
-  ],
-  "fav": 32,
+  "fav": 31,
   "order_end": "14.12.2026 09:00"
  },
  {
@@ -38995,7 +38995,7 @@
    "https://media.e-auksion.uz/i/799021fb6a4c4aad12c784ccde730429_L.jpg",
    "https://media.e-auksion.uz/i/72d937ec2250240617d37efdef3f03bb_L.jpg"
   ],
-  "fav": 264,
+  "fav": 265,
   "order_end": "21.12.2026 09:00"
  },
  {
@@ -39324,7 +39324,7 @@
    "https://media.e-auksion.uz/i/917b9527b90d6e973a98a68466e57857_L.jpeg",
    "https://media.e-auksion.uz/i/f8f6bb352c6437d09487984dfdd30a6e_L.jpeg"
   ],
-  "fav": 22,
+  "fav": 23,
   "order_end": "24.12.2026 09:00"
  },
  {
@@ -39440,7 +39440,7 @@
    "https://media.e-auksion.uz/i/568ca004d563fcfbbc2961dd63b1a989_L.jpeg",
    "https://media.e-auksion.uz/i/21eb52ffde3ffdaaa68cdff797f30d04_L.jpeg"
   ],
-  "fav": 115,
+  "fav": 114,
   "order_end": "25.12.2026 09:00"
  },
  {
@@ -39496,7 +39496,7 @@
    "https://media.e-auksion.uz/i/6f4196bff2bf30fc9622c9e7f2e95020_L.jpeg",
    "https://media.e-auksion.uz/i/15e874c2af97382042fa35bda9539cd1_L.jpeg"
   ],
-  "fav": 189,
+  "fav": 190,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -39526,7 +39526,7 @@
    "https://media.e-auksion.uz/i/7439a185da29240406c3550e4d49adab_L.png",
    "https://media.e-auksion.uz/i/711129c9e7f074397fca6846a501c5d9_L.png"
   ],
-  "fav": 123,
+  "fav": 124,
   "order_end": "28.12.2026 09:00"
  },
  {
@@ -39720,7 +39720,7 @@
    "https://media.e-auksion.uz/i/039bff48bc0fded0ea2b1f163b95ffce_L.jpeg",
    "https://media.e-auksion.uz/i/cafbf0e1bae5e2581a1c555c68bbf409_L.jpeg"
   ],
-  "fav": 48,
+  "fav": 49,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -39747,7 +39747,7 @@
    "https://media.e-auksion.uz/i/389faf4a9cb69db8fbf2acaa0b4c2c3d_L.jpg",
    "https://media.e-auksion.uz/i/73010d56634b446fcf4a8448238d9e22_L.jpg"
   ],
-  "fav": 35,
+  "fav": 36,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -39777,7 +39777,7 @@
    "https://media.e-auksion.uz/i/6269040799f21a7f8a6e6c64007820dd_L.jpeg",
    "https://media.e-auksion.uz/i/b975a1399b24621afc8af390989f2c6e_L.jpeg"
   ],
-  "fav": 26,
+  "fav": 27,
   "order_end": "04.01.2027 09:00"
  },
  {
