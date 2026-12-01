@@ -1827,34 +1827,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27071348,
-  "lot_number": "27071348",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI",
-  "year": "2009",
-  "mileage": "558407",
-  "region": "Қашқадарё вилояти",
-  "price_orig": 43750000.0,
-  "price_final": 35000000.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
-   "https://media.e-auksion.uz/i/6938a619461f21d07b2225ed7a460f9c_L.jpeg",
-   "https://media.e-auksion.uz/i/43578fbb05f1e64db5459bc7868c3284_L.jpeg",
-   "https://media.e-auksion.uz/i/0a3f358619f30f3b234e0cde634d1360_L.jpeg",
-   "https://media.e-auksion.uz/i/f3bf3bec990804ec58b4953393a5451a_L.jpeg",
-   "https://media.e-auksion.uz/i/c229cba69ed76cd8defbce2cee432497_L.jpeg",
-   "https://media.e-auksion.uz/i/fc222048e37eb1b8992d7069521cb503_L.jpeg",
-   "https://media.e-auksion.uz/i/8e199ee45a671e677d3e88cc8712244e_L.jpeg"
-  ],
-  "fav": 20,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27106454,
   "lot_number": "27106454",
   "cat": "avto",
@@ -1937,6 +1909,34 @@
    "https://media.e-auksion.uz/i/382f862cd1327b2f7ae6bf9ac73f35f1_L.jpg",
    "https://media.e-auksion.uz/i/f4cd6adc369a4cf0296cd617992905cd_L.jpg",
    "https://media.e-auksion.uz/i/47dc602557d47068640de98b001ac0e3_L.jpg"
+  ],
+  "fav": 20,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27071348,
+  "lot_number": "27071348",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI",
+  "year": "2009",
+  "mileage": "558407",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 43750000.0,
+  "price_final": 35000000.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157418",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/604866d43ff1c30fcb86f203ed7d59c1_L.jpeg",
+   "https://media.e-auksion.uz/i/6938a619461f21d07b2225ed7a460f9c_L.jpeg",
+   "https://media.e-auksion.uz/i/43578fbb05f1e64db5459bc7868c3284_L.jpeg",
+   "https://media.e-auksion.uz/i/0a3f358619f30f3b234e0cde634d1360_L.jpeg",
+   "https://media.e-auksion.uz/i/f3bf3bec990804ec58b4953393a5451a_L.jpeg",
+   "https://media.e-auksion.uz/i/c229cba69ed76cd8defbce2cee432497_L.jpeg",
+   "https://media.e-auksion.uz/i/fc222048e37eb1b8992d7069521cb503_L.jpeg",
+   "https://media.e-auksion.uz/i/8e199ee45a671e677d3e88cc8712244e_L.jpeg"
   ],
   "fav": 20,
   "order_end": "03.12.2026 09:00"
