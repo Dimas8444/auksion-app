@@ -1571,33 +1571,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27009269,
-  "lot_number": "27009269",
-  "cat": "avto",
-  "sub": null,
-  "title": "DAMAS 2",
-  "year": "2017",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 24460262.0,
-  "price_final": 24460262.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/e84f3fba7ebd074897885df459f2c016_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/e84f3fba7ebd074897885df459f2c016_L.jpg",
-   "https://media.e-auksion.uz/i/c8ba01b6a3b8858bafc39791fbc0c3bb_L.jpg",
-   "https://media.e-auksion.uz/i/77ff3855b2fe8e68e2bb7d361bbf7f5a_L.jpg",
-   "https://media.e-auksion.uz/i/8d3d0f5d1a5e1cf616a733ae7fa5a86c_L.jpg",
-   "https://media.e-auksion.uz/i/7ea205ad8527270e738b0741a397f045_L.jpg",
-   "https://media.e-auksion.uz/i/6e877e624138fc68f0ddc59cc707cdf3_L.jpg",
-   "https://media.e-auksion.uz/i/8ba4b854a68c1e66ecf73694d100b303_L.jpg"
-  ],
-  "fav": 22,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27071293,
   "lot_number": "27071293",
   "cat": "avto",
@@ -1706,6 +1679,33 @@
    "https://media.e-auksion.uz/i/dc80213308ac705991a3632deb0f9e42_L.jpg",
    "https://media.e-auksion.uz/i/f62a8cf7509c6822dac77b1c516a1168_L.jpg",
    "https://media.e-auksion.uz/i/3ba062a10d504d3b06411e6828a4204f_L.jpg"
+  ],
+  "fav": 22,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27009269,
+  "lot_number": "27009269",
+  "cat": "avto",
+  "sub": null,
+  "title": "DAMAS 2",
+  "year": "2017",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 24460262.0,
+  "price_final": 24460262.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157407",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/e84f3fba7ebd074897885df459f2c016_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/e84f3fba7ebd074897885df459f2c016_L.jpg",
+   "https://media.e-auksion.uz/i/c8ba01b6a3b8858bafc39791fbc0c3bb_L.jpg",
+   "https://media.e-auksion.uz/i/77ff3855b2fe8e68e2bb7d361bbf7f5a_L.jpg",
+   "https://media.e-auksion.uz/i/8d3d0f5d1a5e1cf616a733ae7fa5a86c_L.jpg",
+   "https://media.e-auksion.uz/i/7ea205ad8527270e738b0741a397f045_L.jpg",
+   "https://media.e-auksion.uz/i/6e877e624138fc68f0ddc59cc707cdf3_L.jpg",
+   "https://media.e-auksion.uz/i/8ba4b854a68c1e66ecf73694d100b303_L.jpg"
   ],
   "fav": 22,
   "order_end": "03.12.2026 09:00"
