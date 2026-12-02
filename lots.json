@@ -5329,35 +5329,6 @@
   "order_end": "07.12.2026 09:00"
  },
  {
-  "id": 27172488,
-  "lot_number": "27172488",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA SOHC",
-  "year": "2001",
-  "mileage": "119574",
-  "region": "Тошкент вилояти",
-  "price_orig": 18200000.0,
-  "price_final": 14560000.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/fe0dd62fec2d6b135460c62ccfe748b8_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/fe0dd62fec2d6b135460c62ccfe748b8_L.jpeg",
-   "https://media.e-auksion.uz/i/52b1dce80cc1f80360ef974d016d1e08_L.jpeg",
-   "https://media.e-auksion.uz/i/b98a1dcde36e77e5df159fa42d0322a7_L.jpeg",
-   "https://media.e-auksion.uz/i/f2167ed4813c56084508532c413ba522_L.jpeg",
-   "https://media.e-auksion.uz/i/c11cca635cc90273e5bc37dd3794e292_L.jpeg",
-   "https://media.e-auksion.uz/i/e9fd49d2065dae41e8b3e79a680977dd_L.jpeg",
-   "https://media.e-auksion.uz/i/d6ac0d5cd76884d55214191c8baeea87_L.jpeg",
-   "https://media.e-auksion.uz/i/dc1ac1112efdac4f3a3c4c192e07de7c_L.jpeg",
-   "https://media.e-auksion.uz/i/f1c75daa7f8c1b54865ce8d59b8c7a8b_L.jpeg"
-  ],
-  "fav": 25,
-  "order_end": "07.12.2026 09:00"
- },
- {
   "id": 27229552,
   "lot_number": "27229552",
   "cat": "avto",
@@ -5383,6 +5354,35 @@
    "https://media.e-auksion.uz/i/e60505444e360d124e591f89fae59abc_L.jpeg",
    "https://media.e-auksion.uz/i/eb5440671a3858d291140031723bf8c2_L.jpeg",
    "https://media.e-auksion.uz/i/c276da8fbb2f9540a4e2f26f73d2865e_L.jpeg"
+  ],
+  "fav": 25,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
+  "id": 27172488,
+  "lot_number": "27172488",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA SOHC",
+  "year": "2001",
+  "mileage": "119574",
+  "region": "Тошкент вилояти",
+  "price_orig": 18200000.0,
+  "price_final": 14560000.0,
+  "date": "07.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157454",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/fe0dd62fec2d6b135460c62ccfe748b8_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/fe0dd62fec2d6b135460c62ccfe748b8_L.jpeg",
+   "https://media.e-auksion.uz/i/52b1dce80cc1f80360ef974d016d1e08_L.jpeg",
+   "https://media.e-auksion.uz/i/b98a1dcde36e77e5df159fa42d0322a7_L.jpeg",
+   "https://media.e-auksion.uz/i/f2167ed4813c56084508532c413ba522_L.jpeg",
+   "https://media.e-auksion.uz/i/c11cca635cc90273e5bc37dd3794e292_L.jpeg",
+   "https://media.e-auksion.uz/i/e9fd49d2065dae41e8b3e79a680977dd_L.jpeg",
+   "https://media.e-auksion.uz/i/d6ac0d5cd76884d55214191c8baeea87_L.jpeg",
+   "https://media.e-auksion.uz/i/dc1ac1112efdac4f3a3c4c192e07de7c_L.jpeg",
+   "https://media.e-auksion.uz/i/f1c75daa7f8c1b54865ce8d59b8c7a8b_L.jpeg"
   ],
   "fav": 25,
   "order_end": "07.12.2026 09:00"
@@ -16493,6 +16493,38 @@
    "https://media.e-auksion.uz/i/dd7e00a7bd844cd1d7fbe8ec9bea5d73_L.jpg",
    "https://media.e-auksion.uz/i/2b00c4ca6092ad0d80d90c0339c1cdca_L.jpg",
    "https://media.e-auksion.uz/i/2797b2ea667b86f2f9807a1ffd7a44d6_L.jpg"
+  ],
+  "fav": 10,
+  "order_end": "10.12.2026 09:00",
+  "test": false
+ },
+ {
+  "id": 26776063,
+  "lot_number": "26776063",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Савдо дўкони, 1 675,7 м²",
+  "info": [
+   "Нотурар-жой обьектлари"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Қашқадарё вилояти",
+  "address": "Қашқадарё вилояти, Қарши шаҳри, Шоҳбекат МФЙ, \"Нақшаб дарвозаси\" озиқ-овқат деҳқон бозори, 9/10-уй",
+  "price_orig": 6700000000.0,
+  "price_final": 6700000000.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/ff32e33e3f756f74a3f645d474af789d_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ff32e33e3f756f74a3f645d474af789d_L.jpg",
+   "https://media.e-auksion.uz/i/f4cbe2b2e84eb72cdac8c9b4a5ca7d8e_L.png",
+   "https://media.e-auksion.uz/i/3d1583eeb91f1a39b721dd6fdc8d9fa6_L.png",
+   "https://media.e-auksion.uz/i/9b649ccf07193c6066e331b21edcca3d_L.jpg",
+   "https://media.e-auksion.uz/i/3c37c3d75bf07b1913e9f24f5c4d6dae_L.jpg",
+   "https://media.e-auksion.uz/i/590a3cfa0e3707240e13d0d1f652d3ee_L.jpg",
+   "https://media.e-auksion.uz/i/c7fd843f90b0465a09ab6045d0a4ff7e_L.jpg"
   ],
   "fav": 10,
   "order_end": "10.12.2026 09:00",
