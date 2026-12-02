@@ -1716,31 +1716,6 @@
   "order_end": "03.12.2026 09:00"
  },
  {
-  "id": 27009984,
-  "lot_number": "27009984",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI",
-  "year": "2005",
-  "mileage": "739410",
-  "region": "Тошкент ш.",
-  "price_orig": 36700000.0,
-  "price_final": 36700000.0,
-  "date": "03.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
-   "https://media.e-auksion.uz/i/49276988c52c67a3116c53431267878f_L.jpg",
-   "https://media.e-auksion.uz/i/c8de1db864df23452b7a8c6db754fb87_L.jpg",
-   "https://media.e-auksion.uz/i/750c265934def43411b0d6c1be1e9f31_L.jpg",
-   "https://media.e-auksion.uz/i/6fa97da54b9231b19b7936d60634d2ae_L.jpg"
-  ],
-  "fav": 20,
-  "order_end": "03.12.2026 09:00"
- },
- {
   "id": 27071383,
   "lot_number": "27071383",
   "cat": "avto",
@@ -1764,6 +1739,31 @@
    "https://media.e-auksion.uz/i/2b938207227597fdeb5bd262aa7b3998_L.jpeg",
    "https://media.e-auksion.uz/i/6d29e63de44b697651129acb68e86819_L.jpeg",
    "https://media.e-auksion.uz/i/5d18f3667be1c097c25d191128fe4b42_L.jpeg"
+  ],
+  "fav": 20,
+  "order_end": "03.12.2026 09:00"
+ },
+ {
+  "id": 27009984,
+  "lot_number": "27009984",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI",
+  "year": "2005",
+  "mileage": "739410",
+  "region": "Тошкент ш.",
+  "price_orig": 36700000.0,
+  "price_final": 36700000.0,
+  "date": "03.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157443",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/3233f3b86aba449abc81f26e1b85208b_L.jpg",
+   "https://media.e-auksion.uz/i/49276988c52c67a3116c53431267878f_L.jpg",
+   "https://media.e-auksion.uz/i/c8de1db864df23452b7a8c6db754fb87_L.jpg",
+   "https://media.e-auksion.uz/i/750c265934def43411b0d6c1be1e9f31_L.jpg",
+   "https://media.e-auksion.uz/i/6fa97da54b9231b19b7936d60634d2ae_L.jpg"
   ],
   "fav": 20,
   "order_end": "03.12.2026 09:00"
