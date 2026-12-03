@@ -10369,32 +10369,6 @@
   "order_end": "28.12.2026 09:00"
  },
  {
-  "id": 27193282,
-  "lot_number": "27193282",
-  "cat": "avto",
-  "sub": null,
-  "title": "BYD SEAGULL FLY VERSION",
-  "year": "2023",
-  "mileage": "60116",
-  "region": "Тошкент ш.",
-  "price_orig": 156535692.0,
-  "price_final": 156535692.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
-   "https://media.e-auksion.uz/i/7a74fd82d6e919681e184818bc28bf0a_L.jpg",
-   "https://media.e-auksion.uz/i/a38009ece047cb88efbebb1ac639fef4_L.jpg",
-   "https://media.e-auksion.uz/i/0f49a12b4d3967433c5dddc12ddcf037_L.jpg",
-   "https://media.e-auksion.uz/i/b8b3c8c74e63bab3306db2012d33266b_L.jpg",
-   "https://media.e-auksion.uz/i/d3d356bb5f347e3de3b69c34b26f175d_L.jpg"
-  ],
-  "fav": 26,
-  "order_end": "28.12.2026 09:00"
- },
- {
   "id": 27171805,
   "lot_number": "27171805",
   "cat": "avto",
@@ -10419,6 +10393,32 @@
    "https://media.e-auksion.uz/i/afc07971d9c3d1e8f0ad1db10b585bb1_L.jpeg",
    "https://media.e-auksion.uz/i/134d80d6dee371e06065f4d0913f9249_L.jpeg",
    "https://media.e-auksion.uz/i/0cc13692e38e67b3749bf95606aa4c22_L.jpeg"
+  ],
+  "fav": 26,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
+  "id": 27193282,
+  "lot_number": "27193282",
+  "cat": "avto",
+  "sub": null,
+  "title": "BYD SEAGULL FLY VERSION",
+  "year": "2023",
+  "mileage": "60116",
+  "region": "Тошкент ш.",
+  "price_orig": 156535692.0,
+  "price_final": 156535692.0,
+  "date": "28.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157501",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/cc3fcd2522f77c48b5d788c47511eee3_L.jpg",
+   "https://media.e-auksion.uz/i/7a74fd82d6e919681e184818bc28bf0a_L.jpg",
+   "https://media.e-auksion.uz/i/a38009ece047cb88efbebb1ac639fef4_L.jpg",
+   "https://media.e-auksion.uz/i/0f49a12b4d3967433c5dddc12ddcf037_L.jpg",
+   "https://media.e-auksion.uz/i/b8b3c8c74e63bab3306db2012d33266b_L.jpg",
+   "https://media.e-auksion.uz/i/d3d356bb5f347e3de3b69c34b26f175d_L.jpg"
   ],
   "fav": 26,
   "order_end": "28.12.2026 09:00"
