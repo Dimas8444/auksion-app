@@ -4377,36 +4377,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27251454,
-  "lot_number": "27251454",
-  "cat": "avto",
-  "sub": null,
-  "title": "SPARK",
-  "year": "2011",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 30000000.0,
-  "price_final": 24000000.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/d0adbb0df53993782b664618436595d1_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d0adbb0df53993782b664618436595d1_L.jpeg",
-   "https://media.e-auksion.uz/i/6f8c67c2219b67fe026a97fd869c3c30_L.jpeg",
-   "https://media.e-auksion.uz/i/8983ab24263dceb77be86996d65dac1b_L.jpeg",
-   "https://media.e-auksion.uz/i/6d2ef654214a02f96ba8e52d0f85d46d_L.jpeg",
-   "https://media.e-auksion.uz/i/2c3be63a15d8bbe9407097afe7c40198_L.jpeg",
-   "https://media.e-auksion.uz/i/02cee0a062b7c667ea27dc996e32395b_L.jpeg",
-   "https://media.e-auksion.uz/i/4c29257f731252cfc0848cf2570a6c30_L.jpeg",
-   "https://media.e-auksion.uz/i/a68071bd4ee6f6d1c2b203d668d3953a_L.jpeg",
-   "https://media.e-auksion.uz/i/923f055c87cbbc972768cda8abdd3cf6_L.jpeg",
-   "https://media.e-auksion.uz/i/f4c34cd2c243ab8a21abf4899a4ce904_L.jpeg"
-  ],
-  "fav": 21,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 27251607,
   "lot_number": "27251607",
   "cat": "avto",
@@ -4432,6 +4402,36 @@
    "https://media.e-auksion.uz/i/f396cc9d6751e5b0c8737a5add6fa375_L.jpeg",
    "https://media.e-auksion.uz/i/564aea9133c716a3fbf1f7e76e8bd568_L.jpeg",
    "https://media.e-auksion.uz/i/a4f470824a5295de595a31d1c913faba_L.jpeg"
+  ],
+  "fav": 21,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27251454,
+  "lot_number": "27251454",
+  "cat": "avto",
+  "sub": null,
+  "title": "SPARK",
+  "year": "2011",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 30000000.0,
+  "price_final": 24000000.0,
+  "date": "10.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157481",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/d0adbb0df53993782b664618436595d1_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d0adbb0df53993782b664618436595d1_L.jpeg",
+   "https://media.e-auksion.uz/i/6f8c67c2219b67fe026a97fd869c3c30_L.jpeg",
+   "https://media.e-auksion.uz/i/8983ab24263dceb77be86996d65dac1b_L.jpeg",
+   "https://media.e-auksion.uz/i/6d2ef654214a02f96ba8e52d0f85d46d_L.jpeg",
+   "https://media.e-auksion.uz/i/2c3be63a15d8bbe9407097afe7c40198_L.jpeg",
+   "https://media.e-auksion.uz/i/02cee0a062b7c667ea27dc996e32395b_L.jpeg",
+   "https://media.e-auksion.uz/i/4c29257f731252cfc0848cf2570a6c30_L.jpeg",
+   "https://media.e-auksion.uz/i/a68071bd4ee6f6d1c2b203d668d3953a_L.jpeg",
+   "https://media.e-auksion.uz/i/923f055c87cbbc972768cda8abdd3cf6_L.jpeg",
+   "https://media.e-auksion.uz/i/f4c34cd2c243ab8a21abf4899a4ce904_L.jpeg"
   ],
   "fav": 21,
   "order_end": "10.12.2026 09:00"
