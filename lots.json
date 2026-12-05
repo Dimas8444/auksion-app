@@ -1765,31 +1765,6 @@
   "order_end": "07.12.2026 09:00"
  },
  {
-  "id": 27068777,
-  "lot_number": "27068777",
-  "cat": "avto",
-  "sub": null,
-  "title": "MALIBU-2 LT-1",
-  "year": "2018",
-  "mileage": "192579",
-  "region": "Тошкент ш.",
-  "price_orig": 178288000.0,
-  "price_final": 178288000.0,
-  "date": "07.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/2f611c3b3f4b4795d7cd03791038a11a_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/2f611c3b3f4b4795d7cd03791038a11a_L.jpg",
-   "https://media.e-auksion.uz/i/f24c9766dc6f94949a6fd222ea7c998a_L.jpg",
-   "https://media.e-auksion.uz/i/509d5dff09184bcfda736765f337cd0b_L.jpg",
-   "https://media.e-auksion.uz/i/6c708517abff70be9aa69a71cde5cff4_L.jpg",
-   "https://media.e-auksion.uz/i/b1d6b23de82f2058ed8c62f2dd8b9276_L.jpg"
-  ],
-  "fav": 21,
-  "order_end": "07.12.2026 09:00"
- },
- {
   "id": 27230160,
   "lot_number": "27230160",
   "cat": "avto",
@@ -1844,6 +1819,31 @@
    "https://media.e-auksion.uz/i/0ad94b73ccc286f21f16e68a57fab76c_L.jpeg",
    "https://media.e-auksion.uz/i/366d09f75d0cffac1be95b4b9479792b_L.jpeg",
    "https://media.e-auksion.uz/i/5b7f55029dd965b5d5f4b32be1dbde67_L.jpeg"
+  ],
+  "fav": 21,
+  "order_end": "07.12.2026 09:00"
+ },
+ {
+  "id": 27068777,
+  "lot_number": "27068777",
+  "cat": "avto",
+  "sub": null,
+  "title": "MALIBU-2 LT-1",
+  "year": "2018",
+  "mileage": "192579",
+  "region": "Тошкент ш.",
+  "price_orig": 178288000.0,
+  "price_final": 178288000.0,
+  "date": "07.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157546",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/2f611c3b3f4b4795d7cd03791038a11a_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/2f611c3b3f4b4795d7cd03791038a11a_L.jpg",
+   "https://media.e-auksion.uz/i/f24c9766dc6f94949a6fd222ea7c998a_L.jpg",
+   "https://media.e-auksion.uz/i/509d5dff09184bcfda736765f337cd0b_L.jpg",
+   "https://media.e-auksion.uz/i/6c708517abff70be9aa69a71cde5cff4_L.jpg",
+   "https://media.e-auksion.uz/i/b1d6b23de82f2058ed8c62f2dd8b9276_L.jpg"
   ],
   "fav": 21,
   "order_end": "07.12.2026 09:00"
