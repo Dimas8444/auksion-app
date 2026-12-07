@@ -1205,32 +1205,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27251475,
-  "lot_number": "27251475",
-  "cat": "avto",
-  "sub": null,
-  "title": "Captiva 2",
-  "year": "2014",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "price_orig": 110000000.0,
-  "price_final": 88000000.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/d446b051f8a1248bd4a5d04a7cc795f4_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d446b051f8a1248bd4a5d04a7cc795f4_L.jpeg",
-   "https://media.e-auksion.uz/i/5fb055af4cc8f6ea09002d39d61ef4f9_L.jpeg",
-   "https://media.e-auksion.uz/i/37f4bcf79ba4dd334cb2020cda8a75d8_L.jpeg",
-   "https://media.e-auksion.uz/i/120b5c6a4cc9767d8afbf1aacc21c24c_L.jpeg",
-   "https://media.e-auksion.uz/i/20f2c81a6a5697aa5abee9835f02a04f_L.jpeg",
-   "https://media.e-auksion.uz/i/b2722bd4b50ff9a14778073827441adc_L.jpeg"
-  ],
-  "fav": 30,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 27251499,
   "lot_number": "27251499",
   "cat": "avto",
@@ -1316,6 +1290,32 @@
    "https://media.e-auksion.uz/i/3bd963a05e23766a5cd272182982392b_L.jpeg",
    "https://media.e-auksion.uz/i/c8fcd22861e6a69543335b261cb51c7b_L.jpeg",
    "https://media.e-auksion.uz/i/d8b33cceadb93e8707f688aee702b020_L.jpeg"
+  ],
+  "fav": 30,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27251475,
+  "lot_number": "27251475",
+  "cat": "avto",
+  "sub": null,
+  "title": "Captiva 2",
+  "year": "2014",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 110000000.0,
+  "price_final": 88000000.0,
+  "date": "10.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157589",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/d446b051f8a1248bd4a5d04a7cc795f4_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d446b051f8a1248bd4a5d04a7cc795f4_L.jpeg",
+   "https://media.e-auksion.uz/i/5fb055af4cc8f6ea09002d39d61ef4f9_L.jpeg",
+   "https://media.e-auksion.uz/i/37f4bcf79ba4dd334cb2020cda8a75d8_L.jpeg",
+   "https://media.e-auksion.uz/i/120b5c6a4cc9767d8afbf1aacc21c24c_L.jpeg",
+   "https://media.e-auksion.uz/i/20f2c81a6a5697aa5abee9835f02a04f_L.jpeg",
+   "https://media.e-auksion.uz/i/b2722bd4b50ff9a14778073827441adc_L.jpeg"
   ],
   "fav": 30,
   "order_end": "10.12.2026 09:00"
