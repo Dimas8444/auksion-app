@@ -12853,6 +12853,38 @@
   "test": false
  },
  {
+  "term": "бор",
+  "id": 27336074,
+  "lot_number": "27336074",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Ижарага, 166 м², 60 ой",
+  "info": [
+   "Ижара"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Фарғона вилояти",
+  "address": "Фарғона вилояти, Фарғона шаҳри, Мурувват МФЙ, Фарғона кўчаси, 86-уй",
+  "price_orig": 102235250.0,
+  "price_final": 102235250.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/c125e03471112d1a7a237662274c784e_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/c125e03471112d1a7a237662274c784e_L.jpg",
+   "https://media.e-auksion.uz/i/5f23262e5815a7f0600850ce9cd91e60_L.jpg",
+   "https://media.e-auksion.uz/i/20477d5aa530cf0c8bf09cb972b11754_L.jpg",
+   "https://media.e-auksion.uz/i/036535c8737779eac99835da0f6b5f55_L.jpg",
+   "https://media.e-auksion.uz/i/cd1394ef386a2181d370bd17c23a5e70_L.jpg",
+   "https://media.e-auksion.uz/i/092256bb6146908ffafe901b9883d3d9_L.jpeg"
+  ],
+  "fav": 11,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
   "id": 26978005,
   "lot_number": "26978005",
   "cat": "mulk",
@@ -12983,6 +13015,37 @@
    "https://media.e-auksion.uz/i/51f98e513e7fa46ec886676a60010ecc_L.jpeg",
    "https://media.e-auksion.uz/i/79493d1898ab8b553323209f9c10b6ad_L.jpeg",
    "https://media.e-auksion.uz/i/3d33d85b9e2dee72ce2ffc1d38b8bf7b_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "бор",
+  "id": 27369492,
+  "lot_number": "27369492",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Ижарага, 8 м², 60 ой",
+  "info": [
+   "Ижара"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Андижон вилояти",
+  "address": "Андижон вилояти, Андижон шаҳри, Гумбаз МФЙ, Шох кўчаси, 8-уй",
+  "price_orig": 1700400.0,
+  "price_final": 1700400.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/429d56d72ae122cf218e49a5ce8e8945_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/429d56d72ae122cf218e49a5ce8e8945_L.jpg",
+   "https://media.e-auksion.uz/i/e6d80248d5fd2c1c67a25b29dfa98abe_L.png",
+   "https://media.e-auksion.uz/i/500da5de90b456e66a68a7495de809a9_L.jpg",
+   "https://media.e-auksion.uz/i/21330f973d611319cdcf701eb60c7a44_L.jpg",
+   "https://media.e-auksion.uz/i/37d69ac45a2df215ed24f6408221bb64_L.jpg"
   ],
   "fav": 10,
   "order_end": "18.12.2026 09:00",
@@ -20015,6 +20078,130 @@
  },
  {
   "term": "60 ой",
+  "id": 27366952,
+  "lot_number": "27366952",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "noturar",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 2,96 сотих",
+  "info": [
+   "Тадбиркорлик ва шаҳарсозлик учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тошкент вилояти, Қибрай тумани, Май МФЙ",
+  "price_orig": 40410504.0,
+  "price_final": 40410504.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/d1891f1750465ec64da9661f666393f4_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d1891f1750465ec64da9661f666393f4_L.jpeg",
+   "https://media.e-auksion.uz/i/61eac4bd96e77cb095527bead71d57e8_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "60 ой",
+  "id": 27366951,
+  "lot_number": "27366951",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "noturar",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 3,68 сотих",
+  "info": [
+   "Тадбиркорлик ва шаҳарсозлик учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тошкент вилояти, Қибрай тумани, Май МФЙ",
+  "price_orig": 49036032.0,
+  "price_final": 49036032.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/98882b9abb9f0b3aa228b5dca59a44a5_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/98882b9abb9f0b3aa228b5dca59a44a5_L.jpeg",
+   "https://media.e-auksion.uz/i/586ef5dca772cee569a7bfaec5591496_L.jpeg"
+  ],
+  "fav": 15,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "60 ой",
+  "id": 27366950,
+  "lot_number": "27366950",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "noturar",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 5,47 сотих",
+  "info": [
+   "Тадбиркорлик ва шаҳарсозлик учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тошкент вилояти, Қибрай тумани, Май МФЙ",
+  "price_orig": 70480053.0,
+  "price_final": 70480053.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/0a8ca3948f8c6bf266b12ce453a2228d_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/0a8ca3948f8c6bf266b12ce453a2228d_L.jpeg",
+   "https://media.e-auksion.uz/i/d4ca2ea1d80480985e07c684e967e8b1_L.jpeg"
+  ],
+  "fav": 13,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "60 ой",
+  "id": 27366953,
+  "lot_number": "27366953",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "noturar",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 2,93 сотих",
+  "info": [
+   "Тадбиркорлик ва шаҳарсозлик учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тошкент вилояти, Қибрай тумани, Май МФЙ",
+  "price_orig": 40051107.0,
+  "price_final": 40051107.0,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/173ba42581d1f41e8d7b69a213ad9395_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/173ba42581d1f41e8d7b69a213ad9395_L.jpeg",
+   "https://media.e-auksion.uz/i/7da5d1fc0a20412c477fbd754a813dcb_L.jpeg"
+  ],
+  "fav": 12,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "60 ой",
   "id": 27366960,
   "lot_number": "27366960",
   "cat": "mulk",
@@ -20072,6 +20259,37 @@
    "https://media.e-auksion.uz/i/69684f95453a08763f691982a6bdd43c_L.jpeg",
    "https://media.e-auksion.uz/i/2bdafdab2f23d8ebfdbbbe697ef2b110_L.jpeg",
    "https://media.e-auksion.uz/i/a09803faef930089715060a02faf1498_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "18.12.2026 09:00",
+  "test": false
+ },
+ {
+  "term": "60 ой",
+  "id": 27366961,
+  "lot_number": "27366961",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "noturar",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 21,07 сотих",
+  "info": [
+   "Тадбиркорлик ва шаҳарсозлик учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тошкент вилояти, Қибрай тумани, Туркистон МФЙ",
+  "price_orig": 379120330.8,
+  "price_final": 379120330.8,
+  "date": "18.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/e998f4e1c699c874ea8e998cd5a8e6d6_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/e998f4e1c699c874ea8e998cd5a8e6d6_L.jpeg",
+   "https://media.e-auksion.uz/i/cba3c249f75ab4f9eaeccf0165e51779_L.jpeg"
   ],
   "fav": 10,
   "order_end": "18.12.2026 09:00",
