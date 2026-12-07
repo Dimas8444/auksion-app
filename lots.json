@@ -22807,7 +22807,7 @@
    "https://media.e-auksion.uz/i/7860d338b87ef3c2131d6c68ecf23a12_L.jpg",
    "https://media.e-auksion.uz/i/5a5c58abe495ded2e1be41ea7ecd37a3_L.jpg"
   ],
-  "fav": 101,
+  "fav": 102,
   "order_end": "10.12.2026 09:00"
  },
  {
@@ -22837,7 +22837,7 @@
    "https://media.e-auksion.uz/i/c123b64d7d8dcf4938c5c1acfed711cd_L.jpg",
    "https://media.e-auksion.uz/i/79740db9e96713c9429e86347459956b_L.jpg"
   ],
-  "fav": 31,
+  "fav": 32,
   "order_end": "10.12.2026 09:00"
  },
  {
@@ -23235,7 +23235,7 @@
    "https://media.e-auksion.uz/i/0ae97c9fb6898aa3aeeaf47e3437d5a2_L.jpg",
    "https://media.e-auksion.uz/i/6421e46e701370983b2a8a4dcf174774_L.jpg"
   ],
-  "fav": 12,
+  "fav": 13,
   "order_end": "17.12.2026 09:00"
  },
  {
@@ -23839,7 +23839,7 @@
    "https://media.e-auksion.uz/i/c83626fcc3c1eb1973d97e5d7b0a3171_L.jpeg",
    "https://media.e-auksion.uz/i/501c9091fb1af44881f2f490b146e355_L.jpeg"
   ],
-  "fav": 50,
+  "fav": 52,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -24303,7 +24303,7 @@
    "https://media.e-auksion.uz/i/33d4ebccee587735af5597e33aba9d0c_L.jpeg",
    "https://media.e-auksion.uz/i/98229ab04b29a3ecafacdf2204c3511e_L.jpeg"
   ],
-  "fav": 24,
+  "fav": 25,
   "order_end": "10.12.2026 09:00"
  },
  {
@@ -24361,35 +24361,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27159833,
-  "lot_number": "27159833",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "MERSEDES BENZ",
-  "year": "2002",
-  "mileage": "609522",
-  "region": "Қорақалпоғистон Республикаси",
-  "price_orig": 237109291.0,
-  "price_final": 237109291.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/53591e9d59152b3b95d4242efecb3cf9_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/53591e9d59152b3b95d4242efecb3cf9_L.jpeg",
-   "https://media.e-auksion.uz/i/a87efc882b0d7fae4ed6be2f41024e7b_L.jpeg",
-   "https://media.e-auksion.uz/i/92a03b348e871b268f0f4ee3d935d3f7_L.jpeg",
-   "https://media.e-auksion.uz/i/e905be6c7505b826c739eedcf708c97a_L.jpeg",
-   "https://media.e-auksion.uz/i/ef77c375342040e955b865e958970c12_L.jpg",
-   "https://media.e-auksion.uz/i/b8660da23451c82b103bfdc8c0688e05_L.jpg",
-   "https://media.e-auksion.uz/i/8bcc3e2172c50028afb6a03b8f127377_L.jpg",
-   "https://media.e-auksion.uz/i/1558d347e93724c2ac0b9796e9409d7b_L.jpg",
-   "https://media.e-auksion.uz/i/c2f130c779ac77645d9cd0c707dd04d5_L.jpg"
-  ],
-  "fav": 18,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 27251513,
   "lot_number": "27251513",
   "cat": "yuk",
@@ -24415,6 +24386,35 @@
    "https://media.e-auksion.uz/i/c4e4dd5dffc7186c8b689fac0b56fd03_L.jpeg",
    "https://media.e-auksion.uz/i/557dacfcdb4b9fbae491af5a4ffef5dc_L.jpeg",
    "https://media.e-auksion.uz/i/d31c4cd9ba8906c91d56f19cadcb6300_L.jpeg"
+  ],
+  "fav": 19,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27159833,
+  "lot_number": "27159833",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "MERSEDES BENZ",
+  "year": "2002",
+  "mileage": "609522",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 237109291.0,
+  "price_final": 237109291.0,
+  "date": "10.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/53591e9d59152b3b95d4242efecb3cf9_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/53591e9d59152b3b95d4242efecb3cf9_L.jpeg",
+   "https://media.e-auksion.uz/i/a87efc882b0d7fae4ed6be2f41024e7b_L.jpeg",
+   "https://media.e-auksion.uz/i/92a03b348e871b268f0f4ee3d935d3f7_L.jpeg",
+   "https://media.e-auksion.uz/i/e905be6c7505b826c739eedcf708c97a_L.jpeg",
+   "https://media.e-auksion.uz/i/ef77c375342040e955b865e958970c12_L.jpg",
+   "https://media.e-auksion.uz/i/b8660da23451c82b103bfdc8c0688e05_L.jpg",
+   "https://media.e-auksion.uz/i/8bcc3e2172c50028afb6a03b8f127377_L.jpg",
+   "https://media.e-auksion.uz/i/1558d347e93724c2ac0b9796e9409d7b_L.jpg",
+   "https://media.e-auksion.uz/i/c2f130c779ac77645d9cd0c707dd04d5_L.jpg"
   ],
   "fav": 18,
   "order_end": "10.12.2026 09:00"
@@ -24698,7 +24698,7 @@
    "https://media.e-auksion.uz/i/0074e50786ff6ac68845abdd6ada24c9_L.jpeg",
    "https://media.e-auksion.uz/i/07b9bbd3e8cca3271d3bbe82c1d00d9a_L.jpeg"
   ],
-  "fav": 242,
+  "fav": 243,
   "order_end": "14.12.2026 09:00"
  },
  {
@@ -25850,7 +25850,7 @@
    "https://media.e-auksion.uz/i/cf08883ca745d940a2a040924cd699d5_L.jpeg",
    "https://media.e-auksion.uz/i/d502229e6dcdea2662936f393697e877_L.jpeg"
   ],
-  "fav": 233,
+  "fav": 234,
   "order_end": "24.12.2026 09:00"
  },
  {
@@ -26400,7 +26400,7 @@
    "https://media.e-auksion.uz/i/25d8c26002fdddf0e87baaf2fdb8cec2_L.jpeg",
    "https://media.e-auksion.uz/i/97adf82a68187829c0b5d9d08dfadd36_L.jpeg"
   ],
-  "fav": 130,
+  "fav": 131,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -26457,7 +26457,7 @@
    "https://media.e-auksion.uz/i/6269040799f21a7f8a6e6c64007820dd_L.jpeg",
    "https://media.e-auksion.uz/i/b975a1399b24621afc8af390989f2c6e_L.jpeg"
   ],
-  "fav": 96,
+  "fav": 97,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -26654,7 +26654,7 @@
    "https://media.e-auksion.uz/i/2cd3115d22cfb7372c334572431d3a79_L.jpg",
    "https://media.e-auksion.uz/i/c50e1ca8e3eec25c8d2d237b02570a1c_L.jpg"
   ],
-  "fav": 34,
+  "fav": 35,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -26708,7 +26708,7 @@
    "https://media.e-auksion.uz/i/a5c469a07311ca2657f8deb2d04aae51_L.jpg",
    "https://media.e-auksion.uz/i/7b9465e6dc4258871fdb58136559d8c2_L.jpg"
   ],
-  "fav": 31,
+  "fav": 32,
   "order_end": "04.01.2027 09:00"
  },
  {
