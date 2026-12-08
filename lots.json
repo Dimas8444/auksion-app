@@ -5055,34 +5055,6 @@
   "order_end": "14.12.2026 09:00"
  },
  {
-  "id": 27371524,
-  "lot_number": "27371524",
-  "cat": "avto",
-  "sub": null,
-  "title": "MALIBU 2",
-  "year": "2020",
-  "mileage": "84516",
-  "region": "Тошкент ш.",
-  "price_orig": 221940000.0,
-  "price_final": 177552000.0,
-  "date": "14.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/fc851921935d3884685ac107d39a0bbe_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/fc851921935d3884685ac107d39a0bbe_L.jpeg",
-   "https://media.e-auksion.uz/i/73ddaaed9e23e71b426b38b5a24c74fb_L.jpeg",
-   "https://media.e-auksion.uz/i/c6b50d656016f9bcc1b6e7278b80ffcd_L.jpeg",
-   "https://media.e-auksion.uz/i/f954171effa1acedf1cd728204a140bf_L.jpeg",
-   "https://media.e-auksion.uz/i/1b13662e98d24893d2563901df66998f_L.jpeg",
-   "https://media.e-auksion.uz/i/037ae22cd367e599b04455fb02b70115_L.jpeg",
-   "https://media.e-auksion.uz/i/94615690c8936338dd8601406d7ef3f9_L.jpeg",
-   "https://media.e-auksion.uz/i/2c5ee91af79e575e7f2ba89d94143e50_L.jpeg"
-  ],
-  "fav": 42,
-  "order_end": "14.12.2026 09:00"
- },
- {
   "id": 27371568,
   "lot_number": "27371568",
   "cat": "avto",
@@ -5108,6 +5080,34 @@
    "https://media.e-auksion.uz/i/e2ad54ecb204a9cfcd3c74fa2e280226_L.jpeg",
    "https://media.e-auksion.uz/i/1d6b7ca5bfc9548dfd8968d2bbb89ac9_L.jpeg",
    "https://media.e-auksion.uz/i/f0905c01d14af5d51e5465e208bdf789_L.jpeg"
+  ],
+  "fav": 42,
+  "order_end": "14.12.2026 09:00"
+ },
+ {
+  "id": 27371524,
+  "lot_number": "27371524",
+  "cat": "avto",
+  "sub": null,
+  "title": "MALIBU 2",
+  "year": "2020",
+  "mileage": "84516",
+  "region": "Тошкент ш.",
+  "price_orig": 221940000.0,
+  "price_final": 177552000.0,
+  "date": "14.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157630",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/fc851921935d3884685ac107d39a0bbe_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/fc851921935d3884685ac107d39a0bbe_L.jpeg",
+   "https://media.e-auksion.uz/i/73ddaaed9e23e71b426b38b5a24c74fb_L.jpeg",
+   "https://media.e-auksion.uz/i/c6b50d656016f9bcc1b6e7278b80ffcd_L.jpeg",
+   "https://media.e-auksion.uz/i/f954171effa1acedf1cd728204a140bf_L.jpeg",
+   "https://media.e-auksion.uz/i/1b13662e98d24893d2563901df66998f_L.jpeg",
+   "https://media.e-auksion.uz/i/037ae22cd367e599b04455fb02b70115_L.jpeg",
+   "https://media.e-auksion.uz/i/94615690c8936338dd8601406d7ef3f9_L.jpeg",
+   "https://media.e-auksion.uz/i/2c5ee91af79e575e7f2ba89d94143e50_L.jpeg"
   ],
   "fav": 42,
   "order_end": "14.12.2026 09:00"
