@@ -2003,35 +2003,6 @@
   "order_end": "10.12.2026 09:00"
  },
  {
-  "id": 27251942,
-  "lot_number": "27251942",
-  "cat": "avto",
-  "sub": null,
-  "title": "NEXIA 3",
-  "year": "2018",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "price_orig": 61500000.0,
-  "price_final": 49200000.0,
-  "date": "10.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/0668d78ce542154d4cf7828e496aa14c_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/0668d78ce542154d4cf7828e496aa14c_L.jpeg",
-   "https://media.e-auksion.uz/i/1fa4c3fd29c31be160493106754d3b79_L.jpeg",
-   "https://media.e-auksion.uz/i/aa151197d04d68c64d2df7fe6670d9a0_L.jpeg",
-   "https://media.e-auksion.uz/i/f59535d352ca5f9cbdb249de43665c9a_L.jpeg",
-   "https://media.e-auksion.uz/i/524cf1110865ab58d8bc7e4631a00ab6_L.jpeg",
-   "https://media.e-auksion.uz/i/897565e85be741bb5b37e2da2a7eea95_L.jpeg",
-   "https://media.e-auksion.uz/i/9a790435c8130b3ad5fd3fcb4c8ca343_L.jpeg",
-   "https://media.e-auksion.uz/i/032c28956ed279d2741b738f9b8a8679_L.jpeg",
-   "https://media.e-auksion.uz/i/8e04a1bf8514f4e57249347b6d42e94f_L.jpeg"
-  ],
-  "fav": 23,
-  "order_end": "10.12.2026 09:00"
- },
- {
   "id": 27269327,
   "lot_number": "27269327",
   "cat": "avto",
@@ -2086,6 +2057,35 @@
    "https://media.e-auksion.uz/i/0c771d1ff716d2f9895f22c477b55a5f_L.jpeg",
    "https://media.e-auksion.uz/i/5e69aaecc2b8912b661a3bdaadc798bc_L.jpeg",
    "https://media.e-auksion.uz/i/7e058236b648275e0cd83d96dff09ee6_L.jpeg"
+  ],
+  "fav": 23,
+  "order_end": "10.12.2026 09:00"
+ },
+ {
+  "id": 27251942,
+  "lot_number": "27251942",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA 3",
+  "year": "2018",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 61500000.0,
+  "price_final": 49200000.0,
+  "date": "10.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157620",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/0668d78ce542154d4cf7828e496aa14c_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/0668d78ce542154d4cf7828e496aa14c_L.jpeg",
+   "https://media.e-auksion.uz/i/1fa4c3fd29c31be160493106754d3b79_L.jpeg",
+   "https://media.e-auksion.uz/i/aa151197d04d68c64d2df7fe6670d9a0_L.jpeg",
+   "https://media.e-auksion.uz/i/f59535d352ca5f9cbdb249de43665c9a_L.jpeg",
+   "https://media.e-auksion.uz/i/524cf1110865ab58d8bc7e4631a00ab6_L.jpeg",
+   "https://media.e-auksion.uz/i/897565e85be741bb5b37e2da2a7eea95_L.jpeg",
+   "https://media.e-auksion.uz/i/9a790435c8130b3ad5fd3fcb4c8ca343_L.jpeg",
+   "https://media.e-auksion.uz/i/032c28956ed279d2741b738f9b8a8679_L.jpeg",
+   "https://media.e-auksion.uz/i/8e04a1bf8514f4e57249347b6d42e94f_L.jpeg"
   ],
   "fav": 23,
   "order_end": "10.12.2026 09:00"
