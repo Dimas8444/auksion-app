@@ -355,30 +355,6 @@
   "order_end": "09.12.2026 09:00"
  },
  {
-  "id": 27368637,
-  "lot_number": "27368637",
-  "cat": "avto",
-  "sub": null,
-  "title": "MATIZ",
-  "year": "2007",
-  "mileage": "",
-  "region": "Бухоро вилояти",
-  "price_orig": 8827560.0,
-  "price_final": 8827560.0,
-  "date": "09.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/5b3c559d516c29c16f95269151fe441f_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/5b3c559d516c29c16f95269151fe441f_L.jpg",
-   "https://media.e-auksion.uz/i/dc80213308ac705991a3632deb0f9e42_L.jpg",
-   "https://media.e-auksion.uz/i/f62a8cf7509c6822dac77b1c516a1168_L.jpg",
-   "https://media.e-auksion.uz/i/3ba062a10d504d3b06411e6828a4204f_L.jpg"
-  ],
-  "fav": 20,
-  "order_end": "09.12.2026 09:00"
- },
- {
   "id": 27368790,
   "lot_number": "27368790",
   "cat": "avto",
@@ -431,6 +407,30 @@
    "https://media.e-auksion.uz/i/7c93f147972e6fe0d78638351e75b9cb_L.jpg",
    "https://media.e-auksion.uz/i/90824092673b26f2682b6220be02e4bc_L.jpg",
    "https://media.e-auksion.uz/i/248ffbe650233a9bda0a270e2327ec66_L.jpg"
+  ],
+  "fav": 20,
+  "order_end": "09.12.2026 09:00"
+ },
+ {
+  "id": 27368637,
+  "lot_number": "27368637",
+  "cat": "avto",
+  "sub": null,
+  "title": "MATIZ",
+  "year": "2007",
+  "mileage": "",
+  "region": "Бухоро вилояти",
+  "price_orig": 8827560.0,
+  "price_final": 8827560.0,
+  "date": "09.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/157616",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/5b3c559d516c29c16f95269151fe441f_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/5b3c559d516c29c16f95269151fe441f_L.jpg",
+   "https://media.e-auksion.uz/i/dc80213308ac705991a3632deb0f9e42_L.jpg",
+   "https://media.e-auksion.uz/i/f62a8cf7509c6822dac77b1c516a1168_L.jpg",
+   "https://media.e-auksion.uz/i/3ba062a10d504d3b06411e6828a4204f_L.jpg"
   ],
   "fav": 20,
   "order_end": "09.12.2026 09:00"
