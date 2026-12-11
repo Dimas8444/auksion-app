@@ -10461,32 +10461,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27369572,
-  "lot_number": "27369572",
-  "cat": "avto",
-  "sub": null,
-  "title": "Chevrolet Lacetti",
-  "year": "2017",
-  "mileage": "324621",
-  "region": "Тошкент вилояти",
-  "price_orig": 64956000.0,
-  "price_final": 64956000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/f83e12d8a6b461ead8df42e33db5decd_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/f83e12d8a6b461ead8df42e33db5decd_L.jpg",
-   "https://media.e-auksion.uz/i/5a506aaffe896a155b8d5ac9082c64ce_L.jpg",
-   "https://media.e-auksion.uz/i/0bf8e7b8c739bad97e828158d078c0ed_L.jpg",
-   "https://media.e-auksion.uz/i/12b308574d9ea5b2536f48d141993c30_L.jpg",
-   "https://media.e-auksion.uz/i/270be4ac3b0d87dcd5b89b8038b13734_L.jpg",
-   "https://media.e-auksion.uz/i/bc105b918e096044e1bba49ebfdb2f70_L.jpg"
-  ],
-  "fav": 30,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27369798,
   "lot_number": "27369798",
   "cat": "avto",
@@ -10568,6 +10542,32 @@
   "fav": 30,
   "order_end": "04.01.2027 09:00",
   "term": "36 ой"
+ },
+ {
+  "id": 27369572,
+  "lot_number": "27369572",
+  "cat": "avto",
+  "sub": null,
+  "title": "Chevrolet Lacetti",
+  "year": "2017",
+  "mileage": "324621",
+  "region": "Тошкент вилояти",
+  "price_orig": 64956000.0,
+  "price_final": 64956000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/157708",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/f83e12d8a6b461ead8df42e33db5decd_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/f83e12d8a6b461ead8df42e33db5decd_L.jpg",
+   "https://media.e-auksion.uz/i/5a506aaffe896a155b8d5ac9082c64ce_L.jpg",
+   "https://media.e-auksion.uz/i/0bf8e7b8c739bad97e828158d078c0ed_L.jpg",
+   "https://media.e-auksion.uz/i/12b308574d9ea5b2536f48d141993c30_L.jpg",
+   "https://media.e-auksion.uz/i/270be4ac3b0d87dcd5b89b8038b13734_L.jpg",
+   "https://media.e-auksion.uz/i/bc105b918e096044e1bba49ebfdb2f70_L.jpg"
+  ],
+  "fav": 30,
+  "order_end": "04.01.2027 09:00"
  },
  {
   "id": 27393619,
