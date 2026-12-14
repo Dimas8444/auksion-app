@@ -414,7 +414,7 @@ function drawDesc(L,d,box){var f=d.flows||[],x=L.x,ok=f.filter(function(b){retur
  box.innerHTML=h;L.first=false;
  clearInterval(L.tick);if(!ended&&!ok.length&&d.left>0)L.tick=setInterval(function(){var e=document.getElementById("lvt");if(!e||LIVE!==L){clearInterval(L.tick);return}
   e.textContent=hms(L.left-(Date.now()-L.at))},1000)}
-function pc(d){return d.orders!=null?d.orders:d.players}
+function pc(d){return d.players}   // 14.12: пользователь — «иштирокчи» = сколько зашли в торги (user_gamer_cnt), не заявки
 function drawLive(L,d){var box=document.getElementById("live");if(!box||!d||!d.ok)return;
  if((d.flows||[]).some(function(b){return !b.u}))return drawDesc(L,d,box);
  var f=d.flows||[],x=L.x,ended=d.left!=null&&d.left<=0,done=ended&&f.length>0,wait=!f.length&&!ended;L.done=ended;
