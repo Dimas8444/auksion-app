@@ -16624,6 +16624,38 @@
   "test": false
  },
  {
+  "term": "бор",
+  "id": 27542825,
+  "lot_number": "27542825",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Ижарага, 23 м², 60 ой",
+  "info": [
+   "Ижара"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Самарқанд вилояти",
+  "address": "Самарқанд вилояти, Самарқанд şаҳри, Мустақиллик МФЙ, Хусайн Бойқаро кўчаси, 8-уй",
+  "price_orig": 7139223.0,
+  "price_final": 7139223.0,
+  "date": "29.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/33b8357296ec7d6bce821e65c6febb57_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/33b8357296ec7d6bce821e65c6febb57_L.jpg",
+   "https://media.e-auksion.uz/i/c6b325817709e9e3b441d0c1eea94446_L.jpg",
+   "https://media.e-auksion.uz/i/f87e403f696bb379d008798c4a21e12f_L.jpg",
+   "https://media.e-auksion.uz/i/4a4781bb37e9a54f94871d3ae489e1ad_L.jpg",
+   "https://media.e-auksion.uz/i/2fd4fb10c7a2b782848f0277a224d675_L.jpg",
+   "https://media.e-auksion.uz/i/b9693305e83ae096469b3515b42319d2_L.jpg"
+  ],
+  "fav": 10,
+  "order_end": "29.12.2026 09:00",
+  "test": false
+ },
+ {
   "id": 27303784,
   "lot_number": "27303784",
   "cat": "mulk",
@@ -22813,6 +22845,36 @@
   "test": false
  },
  {
+  "term": "120 ой",
+  "id": 27576506,
+  "lot_number": "27576506",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "yakka"
+  ],
+  "title": "Ер участкаси, 4 сотих",
+  "info": [
+   "Якка тартибда уй-жой қуриш учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Сирдарё вилояти",
+  "address": "Сирдарё вилояти, Сардоба тумани, Пахтакор МФЙ",
+  "price_orig": 23673199.0,
+  "price_final": 23673199.0,
+  "date": "29.12.2026",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/2598068505db3e4e7576d1603e105f28_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/2598068505db3e4e7576d1603e105f28_L.jpeg",
+   "https://media.e-auksion.uz/i/bd0f062cb80fa2f7085e4c516a988456_L.jpeg"
+  ],
+  "fav": 16,
+  "order_end": "29.12.2026 09:00",
+  "test": false
+ },
+ {
   "term": "60 ой",
   "id": 27540231,
   "lot_number": "27540231",
@@ -28311,6 +28373,93 @@
   "order_end": "04.01.2027 09:00"
  },
  {
+  "id": 27369887,
+  "lot_number": "27369887",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "HYUNDAI HD270",
+  "year": "2009",
+  "mileage": "",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 85434823.5,
+  "price_final": 85434823.5,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/396a46ee588c5802cd80e396beef72a0_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/396a46ee588c5802cd80e396beef72a0_L.jpg",
+   "https://media.e-auksion.uz/i/e764b9d3548ef9fd7e0f6b08ae2e51f1_L.jpg",
+   "https://media.e-auksion.uz/i/bd980c569346190c67d2c59143076423_L.jpg",
+   "https://media.e-auksion.uz/i/d00119c79678e5359a2fd3c12e34046b_L.jpg",
+   "https://media.e-auksion.uz/i/92ede380bc8b883984a63675cf10552b_L.jpg",
+   "https://media.e-auksion.uz/i/dba500ee336a01234df462323eeb14e4_L.jpg",
+   "https://media.e-auksion.uz/i/533597cda40c9a6cee896d3e9dc66f5d_L.jpg",
+   "https://media.e-auksion.uz/i/2fc5903b5d163a1e3aeec7d05a74ed3d_L.jpg",
+   "https://media.e-auksion.uz/i/ef50ffb72a5639d57a02275eb3613411_L.jpg"
+  ],
+  "fav": 11,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27369891,
+  "lot_number": "27369891",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "HYUNDAI H1  ",
+  "year": "2009",
+  "mileage": "",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 85434823.5,
+  "price_final": 85434823.5,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/41388787f6a18e30cc99b8345c697e19_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/41388787f6a18e30cc99b8345c697e19_L.jpg",
+   "https://media.e-auksion.uz/i/61bd9e6985b40199468429dbe2a6aa83_L.jpg",
+   "https://media.e-auksion.uz/i/a57fd3457222d5ddf4d3a6d4ca9d6c5d_L.jpg",
+   "https://media.e-auksion.uz/i/5d8d91665f49fd8bfc4da769847c33cb_L.jpg",
+   "https://media.e-auksion.uz/i/693179a455bdd64c6efacd40816335a4_L.jpg",
+   "https://media.e-auksion.uz/i/e9b5695bb44999f863f0bfb1496d811d_L.jpg",
+   "https://media.e-auksion.uz/i/2eaaa723c47d59ca25c6314ff71cde6a_L.jpg",
+   "https://media.e-auksion.uz/i/e97c194a024974f08ac4af29ee6d0b44_L.jpg",
+   "https://media.e-auksion.uz/i/19bdf284094590934a856a1b19e14f1c_L.jpg",
+   "https://media.e-auksion.uz/i/8fb948eaf552a603cb82524b5ed1c980_L.jpg"
+  ],
+  "fav": 11,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27393620,
+  "lot_number": "27393620",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "HYUNDAI HD270   ",
+  "year": "2009",
+  "mileage": "",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 92006733.0,
+  "price_final": 92006733.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/cd45f02aba00404e8b239280df6b9e7a_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/cd45f02aba00404e8b239280df6b9e7a_L.jpg",
+   "https://media.e-auksion.uz/i/d2a55e12cdaf0a17735fc9763b06391a_L.jpg",
+   "https://media.e-auksion.uz/i/44888259e690a069f9bd2f30ac103d4a_L.jpg",
+   "https://media.e-auksion.uz/i/2a6767a3672676403285b27117c45e62_L.jpg",
+   "https://media.e-auksion.uz/i/51da2169c1e59f844c478add115a6046_L.jpg",
+   "https://media.e-auksion.uz/i/50e790775989f515ce2c16f99cd52b79_L.jpg",
+   "https://media.e-auksion.uz/i/dc14cae690d2ea09f26bb5353e008a69_L.jpg",
+   "https://media.e-auksion.uz/i/a1007e392f139de2b74c2c6fa4b58701_L.jpg"
+  ],
+  "fav": 11,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
   "id": 27393663,
   "lot_number": "27393663",
   "cat": "yuk",
@@ -28365,6 +28514,36 @@
    "https://media.e-auksion.uz/i/563a4e4c8433229a15ae166026e186e5_L.jpg",
    "https://media.e-auksion.uz/i/62c29e0204b6faf7da303d45aa6fd555_L.jpg",
    "https://media.e-auksion.uz/i/89e6450073448eff334ed2eb2156c2a4_L.jpg"
+  ],
+  "fav": 10,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27369870,
+  "lot_number": "27369870",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "HYUNDAI HD270 ",
+  "year": "2009",
+  "mileage": "",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 85434823.5,
+  "price_final": 85434823.5,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/605642ecc9fe617e38ae86c805ba5749_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/605642ecc9fe617e38ae86c805ba5749_L.jpg",
+   "https://media.e-auksion.uz/i/e8ca9c02c6998f3c10ea11ca25dd79ef_L.jpg",
+   "https://media.e-auksion.uz/i/08c14e430a08c8bf272a1635b97f5842_L.jpg",
+   "https://media.e-auksion.uz/i/106849268bff6ac1c1951b5fac968185_L.jpg",
+   "https://media.e-auksion.uz/i/df57202d426eed0ac72497f12464d584_L.jpg",
+   "https://media.e-auksion.uz/i/b5aa4955b613cf001f3e789216feedd8_L.jpg",
+   "https://media.e-auksion.uz/i/c4915b4ded3cf6a1a5079b55e1245082_L.jpg",
+   "https://media.e-auksion.uz/i/18b373e1339c663bce959b643d54a4cc_L.jpg",
+   "https://media.e-auksion.uz/i/5759b5f688596e173dfcc5b7bf98bbd5_L.jpg",
+   "https://media.e-auksion.uz/i/c0a4f2aa079b3ede50fc3ab18e34b8ad_L.jpg"
   ],
   "fav": 10,
   "order_end": "04.01.2027 09:00"
