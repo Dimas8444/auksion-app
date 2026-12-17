@@ -36,7 +36,7 @@ a{color:inherit}
 .second{background:none;color:var(--ink);border:2px solid var(--btn);padding:13px;margin-top:12px}
 ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 li+li{border-top:1px solid var(--line)}
-li>a{display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none}
+li>a,.row{display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none}
 li>a:hover{background:var(--goldbg)}
 li b{display:block}li small{color:var(--mute);font-size:15px}
 .ic{width:32px;height:32px;flex:none;border-radius:8px}.t{flex:1;min-width:0}
@@ -45,7 +45,7 @@ li .h{color:var(--gold);white-space:nowrap;align-self:center;font-size:15px}
 footer{color:var(--mute);font-size:15px;padding-top:32px;padding-bottom:40px}
 [lang]:not(html){display:none}
 html[lang=uz] [lang=uz],html[lang=ru] [lang=ru],html[lang=en] [lang=en]{display:inline}
-@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start;gap:14px}.hero img{width:104px;height:104px}h1{font-size:30px}li>a{flex-wrap:wrap;row-gap:0}.t{flex:1 1 calc(100% - 46px)}li .h{margin-left:46px;white-space:normal;overflow-wrap:anywhere}}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start;gap:14px}.hero img{width:104px;height:104px}h1{font-size:30px}li>a,.row{flex-wrap:wrap;row-gap:0}.t{flex:1 1 calc(100% - 46px)}li .h{margin-left:46px;white-space:normal;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -54,6 +54,7 @@ html[lang=uz] [lang=uz],html[lang=ru] [lang=ru],html[lang=en] [lang=en]{display:
 <symbol id="i-tg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2AA1DE"/><path fill="#fff" d="M5.2 11.7 17.3 7c.6-.2 1.1.1.9 1l-2 9.6c-.1.7-.6.8-1.1.5l-3.1-2.3-1.5 1.5c-.2.2-.3.3-.6.3l.2-3.2 5.8-5.2c.3-.2-.1-.4-.4-.2l-7.1 4.5-3.100-1c-.7-.2-.7-.7-.1-.8z"/></symbol>
 <symbol id="i-ig" viewBox="0 0 24 24"><rect width="24" height="24" rx="6.500" fill="url(#ig)"/><rect x="5" y="5" width="14" height="14" rx="4.200" fill="none" stroke="#fff" stroke-width="1.800"/><circle cx="12" cy="12" r="3.300" fill="none" stroke="#fff" stroke-width="1.800"/><circle cx="16.100" cy="7.900" r="1.100" fill="#fff"/></symbol>
 <symbol id="i-yt" viewBox="0 0 24 24"><rect y="3.500" width="24" height="17" rx="5" fill="#F00"/><path fill="#fff" d="M9.700 8.300v7.400l6.300-3.700z"/></symbol>
+<symbol id="i-cl" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#B9812B"/><circle cx="12" cy="12" r="6.500" fill="none" stroke="#fff" stroke-width="1.800"/><path d="M12 8.200V12l2.600 1.600" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/></symbol>
 <symbol id="i-ph" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1F7A4D"/><path fill="#fff" d="M9 6.200 10.600 9.300 9.300 10.600c.8 1.700 2.200 3.200 4 4.100l1.400-1.300 3.100 1.600c.3.200.4.500.3.800-.4 1.500-1.500 2.400-2.900 2.300C10.600 17.700 6.300 13.400 6 8.900 5.900 7.500 6.800 6.400 8.200 5.900c.3-.1.700 0 .8.300z"/></symbol>
 </defs></svg>
 <div class="top" role="group" aria-label="Тил / Язык / Language">
@@ -86,7 +87,8 @@ html[lang=uz] [lang=uz],html[lang=ru] [lang=ru],html[lang=en] [lang=en]{display:
 
 <h2><span lang="uz">Боғланиш</span><span lang="ru">Контакты</span><span lang="en">Contact</span></h2>
 <ul>
-<li><a href="tel:+998888288222"><svg class="ic" aria-hidden="true"><use href="#i-ph"/></svg><span class="t"><b><span lang="uz">Брокер</span><span lang="ru">Брокер</span><span lang="en">Broker</span></b><small><span lang="uz">Душанба–шанба, 09:00–18:00</span><span lang="ru">Понедельник–суббота, 09:00–18:00</span><span lang="en">Monday–Saturday, 09:00–18:00</span></small></span><span class="h">+998 88 828 82 22</span></a></li>
+<li><div class="row"><svg class="ic" aria-hidden="true"><use href="#i-cl"/></svg><span class="t"><b><span lang="uz">Иш вақти</span><span lang="ru">Время работы</span><span lang="en">Working hours</span></b><small><span lang="uz">Душанба–шанба. Якшанба — дам олиш куни</span><span lang="ru">Понедельник–суббота. Воскресенье — выходной</span><span lang="en">Monday–Saturday. Closed on Sunday</span></small></span><span class="h">09:00–18:00</span></div></li>
+<li><a href="tel:+998888288222"><svg class="ic" aria-hidden="true"><use href="#i-ph"/></svg><span class="t"><b><span lang="uz">Брокер</span><span lang="ru">Брокер</span><span lang="en">Broker</span></b></span><span class="h">+998 88 828 82 22</span></a></li>
 <li><a href="tel:+998945788222"><svg class="ic" aria-hidden="true"><use href="#i-ph"/></svg><span class="t"><b><span lang="uz">Реклама</span><span lang="ru">Реклама</span><span lang="en">Advertising</span></b></span><span class="h">+998 94 578 82 22</span></a></li>
 <li><a href="https://t.me/auksion_admin"><svg class="ic" aria-hidden="true"><use href="#i-tg"/></svg><span class="t"><b><span lang="uz">Админ</span><span lang="ru">Админ</span><span lang="en">Admin</span></b><small>Telegram</small></span><span class="h">@auksion_admin</span></a></li>
 </ul>
