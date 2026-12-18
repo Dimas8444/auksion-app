@@ -280,7 +280,7 @@ function lat2cyr(t){t=String(t||"").replace(/[ʻʼ‘’`´]/g,"'");var o="",i,c
   o+=up?cyr.toUpperCase():cyr;if(two)i++}
  return o.replace(/(а|А)укс(?=ион)/g,"$1укц")}
 function offTag(x){var o=x.off;if(!o)return "";var st=o.s==31;
- return '<div class="offb'+(st?' stop':'')+'">'+(st?'⏸ Савдо вақтинча тўхтатилган':'❌ Лот бекор қилинган')+(o.r?'<small>Асос: '+esc(lat2cyr(o.r))+'</small><small class="lat">'+esc(o.r)+'</small>':'')+'</div>'}
+ return '<div class="offb'+(st?' stop':'')+'">'+(st?'⏸ Савдо вақтинча тўхтатилган':'❌ Лот бекор қилинган')+(o.r?'<small>Асос: '+esc(lat2cyr(o.r))+'</small>':'')+'</div>'}
 function card(x){
   var d=x.price_orig>x.price_final?Math.round((1-x.price_final/x.price_orig)*100):0;
   var mil=x.mileage?(/^\d+$/.test(String(x.mileage))?fmtn(x.mileage)+" км":x.mileage):"";
