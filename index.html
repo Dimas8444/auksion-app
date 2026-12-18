@@ -98,6 +98,8 @@ h1{font:700 22px/1.2 "PT Serif",Georgia,serif;margin:18px 0 4px}
 .offb{border-radius:8px;padding:9px 12px;background:rgba(229,72,77,.13);color:#d4343a;font-weight:700;font-size:16px;line-height:1.3}
 .offb.stop{background:rgba(245,158,11,.15);color:#b86e00}
 .offb small{display:block;font-weight:400;font-size:13.5px;color:var(--ink);margin-top:4px;opacity:.85;line-height:1.35;overflow-wrap:anywhere}
+.offb small.lat{font-size:12.5px;opacity:.6;margin-top:6px}
+.lot .offb small.lat{display:none}
 .lot .offb small{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .lot.off .gal,.dcard.off .gal{opacity:.55;filter:grayscale(.7)}
 .go.chan{margin-top:-2px}   /* «Каналдаги постни очиш» — полноценная кнопка (решение пользователя 30.10) */
@@ -264,8 +266,21 @@ function render(){
 var PAGE=30,ITEMS=[],SHOWN=0;
 // рассрочка (18.11): «60 ой» → значок «📆 Бўлиб тўлаш: 60 ой», «бор» → «📆 Бўлиб тўлаш бор»
 function termTag(x){var t=String(x.term||"").replace(/[<>&"]/g,"");return t?'<span class="term">📆 Бўлиб тўлаш'+(t==="бор"?" бор":": "+t)+'</span>':""}
+// 18.12: основание снятия с сайта (латиница) — ещё и кириллицей (пользователь: «пиши на кириллице тоже»)
+var L2C={a:"а",b:"б",d:"д",f:"ф",g:"г",h:"ҳ",i:"и",j:"ж",k:"к",l:"л",m:"м",n:"н",o:"о",p:"п",q:"қ",r:"р",s:"с",t:"т",u:"у",v:"в",x:"х",y:"й",z:"з",c:"ц",w:"в"};
+function lat2cyr(t){t=String(t||"").replace(/[ʻʼ‘’`´]/g,"'");var o="",i,c,lc,nx,pr,up,cyr,two,V="aeiouAEIOU";
+ for(i=0;i<t.length;i++){c=t[i];lc=c.toLowerCase();nx=(t[i+1]||"").toLowerCase();pr=t[i-1]||"";up=c!==lc;cyr=null;two=false;
+  if((lc==="o"||lc==="g")&&t[i+1]==="'"){cyr=lc==="o"?"ў":"ғ";two=true}
+  else if(lc==="s"&&nx==="h"){cyr="ш";two=true}else if(lc==="c"&&nx==="h"){cyr="ч";two=true}
+  else if(lc==="y"&&"oaue".indexOf(nx)>=0&&nx){cyr={o:"ё",a:"я",u:"ю",e:"е"}[nx];two=true}
+  else if(lc==="e"){cyr=(!/[A-Za-z']/.test(pr)||V.indexOf(pr)>=0)?"э":"е"}
+  else if(c==="'"&&/[A-Za-z]/.test(pr)){cyr="ъ"}
+  else if(L2C[lc]){cyr=L2C[lc]}
+  if(cyr===null){o+=c;continue}
+  o+=up?cyr.toUpperCase():cyr;if(two)i++}
+ return o.replace(/(а|А)укс(?=ион)/g,"$1укц")}
 function offTag(x){var o=x.off;if(!o)return "";var st=o.s==31;
- return '<div class="offb'+(st?' stop':'')+'">'+(st?'⏸ Савдо вақтинча тўхтатилган':'❌ Лот бекор қилинган')+(o.r?'<small>Асос: '+esc(o.r)+'</small>':'')+'</div>'}
+ return '<div class="offb'+(st?' stop':'')+'">'+(st?'⏸ Савдо вақтинча тўхтатилган':'❌ Лот бекор қилинган')+(o.r?'<small>Асос: '+esc(lat2cyr(o.r))+'</small><small class="lat">'+esc(o.r)+'</small>':'')+'</div>'}
 function card(x){
   var d=x.price_orig>x.price_final?Math.round((1-x.price_final/x.price_orig)*100):0;
   var mil=x.mileage?(/^\d+$/.test(String(x.mileage))?fmtn(x.mileage)+" км":x.mileage):"";
