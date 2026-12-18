@@ -24177,36 +24177,6 @@
   "test": false
  },
  {
-  "term": "36 ой",
-  "id": 27537383,
-  "lot_number": "27537383",
-  "cat": "mulk",
-  "sub": "yer",
-  "tags": [
-   "kop"
-  ],
-  "title": "Ер участкаси, 95,55 сотих",
-  "info": [
-   "Кўп қаватли уй-жой қуриш учун"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Самарқанд вилояти",
-  "address": "Самарқанд вилояти, Самарқанд şаҳри, Ширин МФЙ",
-  "price_orig": 10263866000.0,
-  "price_final": 10263866000.0,
-  "date": "28.12.2026",
-  "post_url": "https://t.me/kuchmasmulk_uz/5721",
-  "photo": "https://media.e-auksion.uz/i/6539d1257b64acdf0282f25b2500e610_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/6539d1257b64acdf0282f25b2500e610_L.jpeg",
-   "https://media.e-auksion.uz/i/953081aba26796dc09b4be80785df6e4_L.jpeg"
-  ],
-  "fav": 20,
-  "order_end": "28.12.2026 09:00",
-  "test": false
- },
- {
   "term": "бор",
   "id": 27537480,
   "lot_number": "27537480",
@@ -24422,6 +24392,40 @@
   "fav": 10,
   "order_end": "11.01.2027 09:00",
   "test": false
+ },
+ {
+  "term": "36 ой",
+  "id": 27537383,
+  "lot_number": "27537383",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "kop"
+  ],
+  "title": "Ер участкаси, 95,55 сотих",
+  "info": [
+   "Кўп қаватли уй-жой қуриш учун"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Самарқанд вилояти",
+  "address": "Самарқанд вилояти, Самарқанд şаҳри, Ширин МФЙ",
+  "price_orig": 10263866000.0,
+  "price_final": 10263866000.0,
+  "date": "28.12.2026",
+  "post_url": "https://t.me/kuchmasmulk_uz/5721",
+  "photo": "https://media.e-auksion.uz/i/6539d1257b64acdf0282f25b2500e610_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/6539d1257b64acdf0282f25b2500e610_L.jpeg",
+   "https://media.e-auksion.uz/i/953081aba26796dc09b4be80785df6e4_L.jpeg"
+  ],
+  "fav": 20,
+  "order_end": "28.12.2026 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "Davlat aktivlarini boşqariş agentligining Samarqand viloyati hududiy boşqarmasining 2026-yil 18-dekabrdagi 4909-01/08-sonli xatiga asosan auksion savdolaridan olindi."
+  }
  },
  {
   "id": 27686839,
