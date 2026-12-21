@@ -20666,7 +20666,7 @@
   "test": false
  },
  {
-  "term": "60 ой",
+  "term": "бор",
   "id": 27537480,
   "lot_number": "27537480",
   "cat": "mulk",
@@ -20973,7 +20973,7 @@
   "test": false
  },
  {
-  "term": "60 ой",
+  "term": "бор",
   "id": 27682992,
   "lot_number": "27682992",
   "cat": "mulk",
@@ -23879,35 +23879,6 @@
   "order_end": "24.12.2026 09:00"
  },
  {
-  "id": 27543213,
-  "lot_number": "27543213",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "LABO",
-  "year": "2024",
-  "mileage": "",
-  "region": "Андижон вилояти",
-  "price_orig": 68019000.0,
-  "price_final": 54415200.0,
-  "date": "24.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/c7d5554ef114703999c8ea8a886f8de2_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/c7d5554ef114703999c8ea8a886f8de2_L.jpeg",
-   "https://media.e-auksion.uz/i/ee671920cb5344cedd181624ebf6985f_L.jpeg",
-   "https://media.e-auksion.uz/i/ace4bf3329ebc653ebc6ca49e308c335_L.jpeg",
-   "https://media.e-auksion.uz/i/8e29a655d3114b4fd584a401dfb85e62_L.jpeg",
-   "https://media.e-auksion.uz/i/68bbfbbe242f6293f636cde8c3e87375_L.jpeg",
-   "https://media.e-auksion.uz/i/74773bd33d335d92d25fa1ad5bb0199a_L.jpeg",
-   "https://media.e-auksion.uz/i/e735135db439af0f7be9105507a55c0b_L.jpeg",
-   "https://media.e-auksion.uz/i/d26c05db7b92644ebcd03c2a454f8b3f_L.jpeg",
-   "https://media.e-auksion.uz/i/ba064ca457ad6649b5ae4bd67700483b_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "24.12.2026 09:00"
- },
- {
   "id": 27543482,
   "lot_number": "27543482",
   "cat": "yuk",
@@ -23958,6 +23929,35 @@
    "https://media.e-auksion.uz/i/9722666d64963d1368db648abe357cf5_L.jpeg",
    "https://media.e-auksion.uz/i/8af628321f66aed3438cb1eb9deb1e49_L.jpeg",
    "https://media.e-auksion.uz/i/3d891b91e67df02b3940e8807b8b69da_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "24.12.2026 09:00"
+ },
+ {
+  "id": 27543213,
+  "lot_number": "27543213",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "LABO",
+  "year": "2024",
+  "mileage": "",
+  "region": "Андижон вилояти",
+  "price_orig": 68019000.0,
+  "price_final": 54415200.0,
+  "date": "24.12.2026",
+  "post_url": "https://t.me/gruzovoeavto/26716",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/c7d5554ef114703999c8ea8a886f8de2_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/c7d5554ef114703999c8ea8a886f8de2_L.jpeg",
+   "https://media.e-auksion.uz/i/ee671920cb5344cedd181624ebf6985f_L.jpeg",
+   "https://media.e-auksion.uz/i/ace4bf3329ebc653ebc6ca49e308c335_L.jpeg",
+   "https://media.e-auksion.uz/i/8e29a655d3114b4fd584a401dfb85e62_L.jpeg",
+   "https://media.e-auksion.uz/i/68bbfbbe242f6293f636cde8c3e87375_L.jpeg",
+   "https://media.e-auksion.uz/i/74773bd33d335d92d25fa1ad5bb0199a_L.jpeg",
+   "https://media.e-auksion.uz/i/e735135db439af0f7be9105507a55c0b_L.jpeg",
+   "https://media.e-auksion.uz/i/d26c05db7b92644ebcd03c2a454f8b3f_L.jpeg",
+   "https://media.e-auksion.uz/i/ba064ca457ad6649b5ae4bd67700483b_L.jpeg"
   ],
   "fav": 10,
   "order_end": "24.12.2026 09:00"
