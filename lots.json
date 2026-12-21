@@ -7145,36 +7145,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27303823,
-  "lot_number": "27303823",
-  "cat": "avto",
-  "sub": null,
-  "title": "Lacetti",
-  "year": "2022",
-  "mileage": "103017",
-  "region": "Наманган вилояти",
-  "price_orig": 110158000.0,
-  "price_final": 77110600.0,
-  "date": "04.01.2027",
-  "post_url": "https://t.me/avto_auksion_uz/157568",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/683b5f83bbe4d655b6a014829d44cf13_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/683b5f83bbe4d655b6a014829d44cf13_L.jpeg",
-   "https://media.e-auksion.uz/i/0192110c5461f9a531962445e878a506_L.jpeg",
-   "https://media.e-auksion.uz/i/8fadc508a1f3ff3b2ed5541cb90624b0_L.jpeg",
-   "https://media.e-auksion.uz/i/b44b22d3ba0b57629f3df0c53c7668bc_L.jpeg",
-   "https://media.e-auksion.uz/i/72ddeaee4da7508e2d54ea5b42dd29e7_L.jpeg",
-   "https://media.e-auksion.uz/i/34b5a3c7f87e04b9375b16206fc1bf6a_L.jpeg",
-   "https://media.e-auksion.uz/i/468ef420c289dc2c5ad2220f2658e580_L.jpeg",
-   "https://media.e-auksion.uz/i/a997ff6f696f7df36ee932804deba862_L.jpeg",
-   "https://media.e-auksion.uz/i/e883016067894fe7650036305a1a5eae_L.jpeg",
-   "https://media.e-auksion.uz/i/12aeb711c3290677e260b8890fbc498f_L.jpeg"
-  ],
-  "fav": 315,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27270357,
   "lot_number": "27270357",
   "cat": "avto",
@@ -10323,36 +10293,6 @@
   "order_end": "11.01.2027 09:00"
  },
  {
-  "id": 27468855,
-  "lot_number": "27468855",
-  "cat": "avto",
-  "sub": null,
-  "title": "GM UZ TRACKER TRKMT LT MT",
-  "year": "2019",
-  "mileage": "205705",
-  "region": "Наманган вилояти",
-  "price_orig": 98125000.0,
-  "price_final": 98125000.0,
-  "date": "11.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/eeece133a0e8b7b73c9ed6ea83066a6e_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/eeece133a0e8b7b73c9ed6ea83066a6e_L.jpeg",
-   "https://media.e-auksion.uz/i/b565ad527caed89e8d34d11f454cedd1_L.jpeg",
-   "https://media.e-auksion.uz/i/01c44207676db1eff3a9771fdae9b1f5_L.jpeg",
-   "https://media.e-auksion.uz/i/2bf9aa1e5d33c7b0971fc92a9af72408_L.jpeg",
-   "https://media.e-auksion.uz/i/623fa06b5f50aa4c306381cc5d721d45_L.jpeg",
-   "https://media.e-auksion.uz/i/c78b961f839da285a9dc0bbb7e92f3b1_L.jpeg",
-   "https://media.e-auksion.uz/i/15ca4480140f696c0ac440ced0ecf8d7_L.jpeg",
-   "https://media.e-auksion.uz/i/17e4dbbb14c83acccdfd4827a5a6a8cf_L.jpeg",
-   "https://media.e-auksion.uz/i/69c9facb27bc7580b359e874436c5043_L.jpeg",
-   "https://media.e-auksion.uz/i/0a038d061a0246a17ac82fcad4274d52_L.jpeg"
-  ],
-  "fav": 12,
-  "order_end": "11.01.2027 09:00"
- },
- {
   "id": 27537507,
   "lot_number": "27537507",
   "cat": "avto",
@@ -12052,6 +11992,40 @@
   }
  },
  {
+  "id": 27303823,
+  "lot_number": "27303823",
+  "cat": "avto",
+  "sub": null,
+  "title": "Lacetti",
+  "year": "2022",
+  "mileage": "103017",
+  "region": "Наманган вилояти",
+  "price_orig": 110158000.0,
+  "price_final": 77110600.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/157568",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/683b5f83bbe4d655b6a014829d44cf13_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/683b5f83bbe4d655b6a014829d44cf13_L.jpeg",
+   "https://media.e-auksion.uz/i/0192110c5461f9a531962445e878a506_L.jpeg",
+   "https://media.e-auksion.uz/i/8fadc508a1f3ff3b2ed5541cb90624b0_L.jpeg",
+   "https://media.e-auksion.uz/i/b44b22d3ba0b57629f3df0c53c7668bc_L.jpeg",
+   "https://media.e-auksion.uz/i/72ddeaee4da7508e2d54ea5b42dd29e7_L.jpeg",
+   "https://media.e-auksion.uz/i/34b5a3c7f87e04b9375b16206fc1bf6a_L.jpeg",
+   "https://media.e-auksion.uz/i/468ef420c289dc2c5ad2220f2658e580_L.jpeg",
+   "https://media.e-auksion.uz/i/a997ff6f696f7df36ee932804deba862_L.jpeg",
+   "https://media.e-auksion.uz/i/e883016067894fe7650036305a1a5eae_L.jpeg",
+   "https://media.e-auksion.uz/i/12aeb711c3290677e260b8890fbc498f_L.jpeg"
+  ],
+  "fav": 315,
+  "order_end": "04.01.2027 09:00",
+  "off": {
+   "s": 30,
+   "r": "MIB Kosonsoy tuman bo'limining 18.12.2026 yildagi 1044-26-sonli aloqa xatiga asosan."
+  }
+ },
+ {
   "id": 27303816,
   "lot_number": "27303816",
   "cat": "avto",
@@ -12145,6 +12119,40 @@
   "off": {
    "s": 30,
    "r": "MIB Toshkent viloyat boshqarmasining 12.12.2026-yildagi 7-7971917/26-sonli aloqa xatiga asosan"
+  }
+ },
+ {
+  "id": 27468855,
+  "lot_number": "27468855",
+  "cat": "avto",
+  "sub": null,
+  "title": "GM UZ TRACKER TRKMT LT MT",
+  "year": "2019",
+  "mileage": "205705",
+  "region": "Наманган вилояти",
+  "price_orig": 98125000.0,
+  "price_final": 98125000.0,
+  "date": "11.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/eeece133a0e8b7b73c9ed6ea83066a6e_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/eeece133a0e8b7b73c9ed6ea83066a6e_L.jpeg",
+   "https://media.e-auksion.uz/i/b565ad527caed89e8d34d11f454cedd1_L.jpeg",
+   "https://media.e-auksion.uz/i/01c44207676db1eff3a9771fdae9b1f5_L.jpeg",
+   "https://media.e-auksion.uz/i/2bf9aa1e5d33c7b0971fc92a9af72408_L.jpeg",
+   "https://media.e-auksion.uz/i/623fa06b5f50aa4c306381cc5d721d45_L.jpeg",
+   "https://media.e-auksion.uz/i/c78b961f839da285a9dc0bbb7e92f3b1_L.jpeg",
+   "https://media.e-auksion.uz/i/15ca4480140f696c0ac440ced0ecf8d7_L.jpeg",
+   "https://media.e-auksion.uz/i/17e4dbbb14c83acccdfd4827a5a6a8cf_L.jpeg",
+   "https://media.e-auksion.uz/i/69c9facb27bc7580b359e874436c5043_L.jpeg",
+   "https://media.e-auksion.uz/i/0a038d061a0246a17ac82fcad4274d52_L.jpeg"
+  ],
+  "fav": 12,
+  "order_end": "11.01.2027 09:00",
+  "off": {
+   "s": 30,
+   "r": "MIB Namangan viloyat boshqarmasining 19.12.2026 yildagi 10.6-865/1-26-sonli aloqa xatiga asosan."
   }
  },
  {
@@ -19062,39 +19070,6 @@
   "test": false
  },
  {
-  "id": 27614267,
-  "lot_number": "27614267",
-  "cat": "mulk",
-  "sub": "turar",
-  "tags": [],
-  "title": "2 хонали квартира, 107,8 м²",
-  "info": [
-   "Кўп қаватли турар-жойлар"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "address": "Тоşкент ş., Олмазор тумани, Сағбон, 30 берк кўчаси, 12 уй, 63 квартира",
-  "price_orig": 612020000.0,
-  "price_final": 612020000.0,
-  "date": "15.01.2027",
-  "post_url": "https://t.me/kuchmasmulk_uz/5732",
-  "photo": "https://media.e-auksion.uz/i/925480fa02623a8ea60a2efb234efcfc_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/925480fa02623a8ea60a2efb234efcfc_L.jpeg",
-   "https://media.e-auksion.uz/i/9e02a6f770654424f9cea60430d8ed2c_L.jpeg",
-   "https://media.e-auksion.uz/i/055a84de9ae9ead2ae4d13b2dead0547_L.jpeg",
-   "https://media.e-auksion.uz/i/3d52703945ed613ec50a0bced41486dc_L.jpeg",
-   "https://media.e-auksion.uz/i/2ef9d7ced6993492a0d33ddc8f225189_L.jpeg",
-   "https://media.e-auksion.uz/i/f6392a177da3f77217b1bf1b5b23277f_L.jpeg",
-   "https://media.e-auksion.uz/i/f5a5831f4f03f5191b011f38604f4dcb_L.jpeg",
-   "https://media.e-auksion.uz/i/3028cd11cee149d336a128b28ff788a2_L.jpeg"
-  ],
-  "fav": 22,
-  "order_end": "15.01.2027 09:00",
-  "test": false
- },
- {
   "id": 27614253,
   "lot_number": "27614253",
   "cat": "mulk",
@@ -20034,6 +20009,43 @@
   "off": {
    "s": 30,
    "r": "MIB Samarqand viloyat boshqarmasining 17.12.2026 yildagi 14012624492301-sonli aloqa xatiga asosan."
+  }
+ },
+ {
+  "id": 27614267,
+  "lot_number": "27614267",
+  "cat": "mulk",
+  "sub": "turar",
+  "tags": [],
+  "title": "2 хонали квартира, 107,8 м²",
+  "info": [
+   "Кўп қаватли турар-жойлар"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "address": "Тоşкент ş., Олмазор тумани, Сағбон, 30 берк кўчаси, 12 уй, 63 квартира",
+  "price_orig": 612020000.0,
+  "price_final": 612020000.0,
+  "date": "15.01.2027",
+  "post_url": "https://t.me/kuchmasmulk_uz/5732",
+  "photo": "https://media.e-auksion.uz/i/925480fa02623a8ea60a2efb234efcfc_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/925480fa02623a8ea60a2efb234efcfc_L.jpeg",
+   "https://media.e-auksion.uz/i/9e02a6f770654424f9cea60430d8ed2c_L.jpeg",
+   "https://media.e-auksion.uz/i/055a84de9ae9ead2ae4d13b2dead0547_L.jpeg",
+   "https://media.e-auksion.uz/i/3d52703945ed613ec50a0bced41486dc_L.jpeg",
+   "https://media.e-auksion.uz/i/2ef9d7ced6993492a0d33ddc8f225189_L.jpeg",
+   "https://media.e-auksion.uz/i/f6392a177da3f77217b1bf1b5b23277f_L.jpeg",
+   "https://media.e-auksion.uz/i/f5a5831f4f03f5191b011f38604f4dcb_L.jpeg",
+   "https://media.e-auksion.uz/i/3028cd11cee149d336a128b28ff788a2_L.jpeg"
+  ],
+  "fav": 22,
+  "order_end": "15.01.2027 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "MIB Toshkent shahar boshqarmasining 19.12.2026 yildagi 10002500086201-sonli aloqa xatiga asosan."
   }
  },
  {
