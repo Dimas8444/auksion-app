@@ -11636,31 +11636,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27712213,
-  "lot_number": "27712213",
-  "cat": "avto",
-  "sub": null,
-  "title": "Matiz",
-  "year": "2009",
-  "mileage": "409890",
-  "region": "Фарғона вилояти",
-  "price_orig": 8706000.0,
-  "price_final": 8706000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/8f9623ce9586a474b2d29d79be3ed189_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/8f9623ce9586a474b2d29d79be3ed189_L.jpg",
-   "https://media.e-auksion.uz/i/a8ce89e72aebf664706eeb87478baec8_L.jpg",
-   "https://media.e-auksion.uz/i/9051bcbb2082bba5c4befdeef7489c54_L.jpg",
-   "https://media.e-auksion.uz/i/5618672e2f60d0b210872e9190e4e847_L.jpg",
-   "https://media.e-auksion.uz/i/414a3a7fb9f4b5ab66dfc597110ca3ce_L.jpg"
-  ],
-  "fav": 28,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27711158,
   "lot_number": "27711158",
   "cat": "avto",
@@ -11681,6 +11656,31 @@
    "https://media.e-auksion.uz/i/88761d388174cecbd173fb62980a5497_L.jpg",
    "https://media.e-auksion.uz/i/8fe6bd1ca698c9d63968ad29f6bab95e_L.jpg",
    "https://media.e-auksion.uz/i/224644dddb409da40eddfd294abf2d81_L.jpg"
+  ],
+  "fav": 28,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27712213,
+  "lot_number": "27712213",
+  "cat": "avto",
+  "sub": null,
+  "title": "Matiz",
+  "year": "2009",
+  "mileage": "409890",
+  "region": "Фарғона вилояти",
+  "price_orig": 8706000.0,
+  "price_final": 8706000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158016",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/8f9623ce9586a474b2d29d79be3ed189_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/8f9623ce9586a474b2d29d79be3ed189_L.jpg",
+   "https://media.e-auksion.uz/i/a8ce89e72aebf664706eeb87478baec8_L.jpg",
+   "https://media.e-auksion.uz/i/9051bcbb2082bba5c4befdeef7489c54_L.jpg",
+   "https://media.e-auksion.uz/i/5618672e2f60d0b210872e9190e4e847_L.jpg",
+   "https://media.e-auksion.uz/i/414a3a7fb9f4b5ab66dfc597110ca3ce_L.jpg"
   ],
   "fav": 28,
   "order_end": "04.01.2027 09:00"
