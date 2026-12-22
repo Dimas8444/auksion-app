@@ -5769,32 +5769,6 @@
   "order_end": "28.12.2026 09:00"
  },
  {
-  "id": 27171913,
-  "lot_number": "27171913",
-  "cat": "avto",
-  "sub": null,
-  "title": "Chevrolet Menlo LS PLUS",
-  "year": "2022",
-  "mileage": "122877",
-  "region": "Бухоро вилояти",
-  "price_orig": 170353000.0,
-  "price_final": 170353000.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/90dcfa5ec63c80ce34284f2bd8e4fd3e_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/90dcfa5ec63c80ce34284f2bd8e4fd3e_L.jpg",
-   "https://media.e-auksion.uz/i/5a9def2784595c9b71078385c672e047_L.jpg",
-   "https://media.e-auksion.uz/i/25bb40e70b1f061aafe6c4bc17fc5dac_L.jpg",
-   "https://media.e-auksion.uz/i/aa2cef3362cd35b548e84ee355f759e0_L.jpg",
-   "https://media.e-auksion.uz/i/4e39b0ae18a410078a9ad055ee92ebb6_L.jpg",
-   "https://media.e-auksion.uz/i/ea83c82c165f475256380097ac181924_L.jpg"
-  ],
-  "fav": 20,
-  "order_end": "28.12.2026 09:00"
- },
- {
   "id": 27206071,
   "lot_number": "27206071",
   "cat": "avto",
@@ -5850,6 +5824,32 @@
    "https://media.e-auksion.uz/i/f8a66ccc9f9d97e5ff87ad2eaf513b08_L.jpeg",
    "https://media.e-auksion.uz/i/0dbb431e84cc0a2c3092e9303a7bf185_L.jpeg",
    "https://media.e-auksion.uz/i/ce9d15503262e1be27fc7cb68cb1b57b_L.jpeg"
+  ],
+  "fav": 20,
+  "order_end": "28.12.2026 09:00"
+ },
+ {
+  "id": 27171913,
+  "lot_number": "27171913",
+  "cat": "avto",
+  "sub": null,
+  "title": "Chevrolet Menlo LS PLUS",
+  "year": "2022",
+  "mileage": "122877",
+  "region": "Бухоро вилояти",
+  "price_orig": 170353000.0,
+  "price_final": 170353000.0,
+  "date": "28.12.2026",
+  "post_url": "https://t.me/avto_auksion_uz/158011",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/90dcfa5ec63c80ce34284f2bd8e4fd3e_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/90dcfa5ec63c80ce34284f2bd8e4fd3e_L.jpg",
+   "https://media.e-auksion.uz/i/5a9def2784595c9b71078385c672e047_L.jpg",
+   "https://media.e-auksion.uz/i/25bb40e70b1f061aafe6c4bc17fc5dac_L.jpg",
+   "https://media.e-auksion.uz/i/aa2cef3362cd35b548e84ee355f759e0_L.jpg",
+   "https://media.e-auksion.uz/i/4e39b0ae18a410078a9ad055ee92ebb6_L.jpg",
+   "https://media.e-auksion.uz/i/ea83c82c165f475256380097ac181924_L.jpg"
   ],
   "fav": 20,
   "order_end": "28.12.2026 09:00"
