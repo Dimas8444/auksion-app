@@ -9673,32 +9673,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27645045,
-  "lot_number": "27645045",
-  "cat": "avto",
-  "sub": null,
-  "title": "Lacetti",
-  "year": "2019",
-  "mileage": "237668",
-  "region": "Наманган вилояти",
-  "price_orig": 57556288.0,
-  "price_final": 57556288.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/55d2d6f54b4df4d74bfae685b4c9f81e_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/55d2d6f54b4df4d74bfae685b4c9f81e_L.jpg",
-   "https://media.e-auksion.uz/i/4add8d5e6c1454b303245fede89daf60_L.jpg",
-   "https://media.e-auksion.uz/i/1d69987f82999df01c92e74fb0cc5b70_L.jpg",
-   "https://media.e-auksion.uz/i/86a2107a9f3612ab3892bb72b83bca32_L.jpg",
-   "https://media.e-auksion.uz/i/6a579e15d41187e86995af2b12e6e0d5_L.jpg",
-   "https://media.e-auksion.uz/i/98f78294a96198cdaee6bb3256f1203f_L.jpg"
-  ],
-  "fav": 20,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27724859,
   "lot_number": "27724859",
   "cat": "avto",
@@ -9874,6 +9848,32 @@
    "https://media.e-auksion.uz/i/cf1f383624f3e0a119aa3d756b260904_L.jpeg",
    "https://media.e-auksion.uz/i/ec632cda9b604d32f666fdc7fac87d60_L.jpeg",
    "https://media.e-auksion.uz/i/7197adedffa68b46fc9d3e6318bbd199_L.jpeg"
+  ],
+  "fav": 20,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27645045,
+  "lot_number": "27645045",
+  "cat": "avto",
+  "sub": null,
+  "title": "Lacetti",
+  "year": "2019",
+  "mileage": "237668",
+  "region": "Наманган вилояти",
+  "price_orig": 57556288.0,
+  "price_final": 57556288.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158083",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/55d2d6f54b4df4d74bfae685b4c9f81e_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/55d2d6f54b4df4d74bfae685b4c9f81e_L.jpg",
+   "https://media.e-auksion.uz/i/4add8d5e6c1454b303245fede89daf60_L.jpg",
+   "https://media.e-auksion.uz/i/1d69987f82999df01c92e74fb0cc5b70_L.jpg",
+   "https://media.e-auksion.uz/i/86a2107a9f3612ab3892bb72b83bca32_L.jpg",
+   "https://media.e-auksion.uz/i/6a579e15d41187e86995af2b12e6e0d5_L.jpg",
+   "https://media.e-auksion.uz/i/98f78294a96198cdaee6bb3256f1203f_L.jpg"
   ],
   "fav": 20,
   "order_end": "04.01.2027 09:00"
