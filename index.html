@@ -201,7 +201,7 @@ function plates(){if(PLATES||!DET)return PLATES;PLATES={};Object.keys(DET).forEa
 function found(){var raw=Q.trim(),n=norm(raw);if(!n)return [];
  var qp=/\d/.test(raw)?plateKey(raw):"",P=qp.length>=3?plates():null;if(qp.length>=3&&!DET)loadDet();
  // результаты поиска — топ: сначала самые популярные (по избранному), решение пользователя 30.10
- return (ALL||LOTS).filter(function(x){return openNow(x)&&( (/^\d{5,}$/.test(raw)?String(x.lot_number||"").indexOf(raw)>=0:norm(x.title).indexOf(n)>=0)
+ return (ALL||LOTS).filter(function(x){return openNow(x)&&( (/^\d{5,}$/.test(raw)?String(x.lot_number||"").indexOf(raw)>=0:norm(x.title).indexOf(n)>=0||(n.length>=4&&(x.ktype||"").split("|").some(function(k){return norm(k).indexOf(n)>=0})))
   ||(P&&P[x.id]&&P[x.id].indexOf(qp)>=0) )})
   .sort(function(a,b){return (b.fav||0)-(a.fav||0)})}
 function loadAll(){if(ALL||ALLWAIT)return;ALLWAIT=true;fetch("search.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){ALL=j;render()}).catch(function(){ALL=LOTS;render()})}
