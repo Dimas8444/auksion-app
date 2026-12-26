@@ -4957,36 +4957,6 @@
   "order_end": "28.12.2026 09:00"
  },
  {
-  "id": 27205618,
-  "lot_number": "27205618",
-  "cat": "avto",
-  "sub": null,
-  "title": "DAMAS",
-  "year": "2018",
-  "mileage": "226622",
-  "region": "Сурхондарё вилояти",
-  "price_orig": 37267000.0,
-  "price_final": 37267000.0,
-  "date": "28.12.2026",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/c4b79dc769cec995b9913598b58318e6_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/c4b79dc769cec995b9913598b58318e6_L.jpeg",
-   "https://media.e-auksion.uz/i/f6a7ee7a03e90ee20bf328d0bed89c00_L.jpeg",
-   "https://media.e-auksion.uz/i/03396866a9be09fb317cbcbb8180cc24_L.jpeg",
-   "https://media.e-auksion.uz/i/bcf59f29ed5df427de255ab258f3df9f_L.jpeg",
-   "https://media.e-auksion.uz/i/b1c53aa1b937152d1001290fed5e1f81_L.jpeg",
-   "https://media.e-auksion.uz/i/c9cbe47fc9a7137105780a7f07870e90_L.jpeg",
-   "https://media.e-auksion.uz/i/bcfdc1407260e537de548eb2887c03d9_L.jpeg",
-   "https://media.e-auksion.uz/i/839aa78aeed0d075ca0d74665dd4903f_L.jpeg",
-   "https://media.e-auksion.uz/i/cafdaf89746d55c8fd7dd8bfe70883f1_L.jpeg",
-   "https://media.e-auksion.uz/i/ec8c23dd002f13ada4210f32408dbac1_L.jpeg"
-  ],
-  "fav": 6,
-  "order_end": "28.12.2026 09:00"
- },
- {
   "id": 27230260,
   "lot_number": "27230260",
   "cat": "avto",
@@ -20299,36 +20269,6 @@
   "order_end": "18.01.2027 09:00"
  },
  {
-  "id": 27686742,
-  "lot_number": "27686742",
-  "cat": "avto",
-  "sub": null,
-  "title": "DAMAS 2 GBA SPG",
-  "year": "2019",
-  "mileage": "298435",
-  "region": "Тошкент вилояти",
-  "price_orig": 31200000.0,
-  "price_final": 31200000.0,
-  "date": "18.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/a6a61960bb1d3d6206960238d65b6cbf_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/a6a61960bb1d3d6206960238d65b6cbf_L.jpeg",
-   "https://media.e-auksion.uz/i/bd8e8ebbd26d428a4ad68a3edaec9bfa_L.jpeg",
-   "https://media.e-auksion.uz/i/d09dbdf6f95fda74bf78f0346116deeb_L.jpeg",
-   "https://media.e-auksion.uz/i/c581c6b051246d510c4dc2a3771053c8_L.jpeg",
-   "https://media.e-auksion.uz/i/24c64fc90e39b9abb4ad8d1cfb3ac712_L.jpeg",
-   "https://media.e-auksion.uz/i/4d769d94f9160436966978f9517e5b96_L.jpeg",
-   "https://media.e-auksion.uz/i/cc418519c0a33fada5df6a401cf2456e_L.jpeg",
-   "https://media.e-auksion.uz/i/55c3fb4ab07f44c5e0c5fb379c4938ba_L.jpeg",
-   "https://media.e-auksion.uz/i/607ddf5ba822ec8ac96fb2bd1318bacc_L.jpeg",
-   "https://media.e-auksion.uz/i/365603b9d94f9f454bec690c93d129b8_L.jpeg"
-  ],
-  "fav": 7,
-  "order_end": "18.01.2027 09:00"
- },
- {
   "id": 27686807,
   "lot_number": "27686807",
   "cat": "avto",
@@ -22626,6 +22566,40 @@
   }
  },
  {
+  "id": 27205618,
+  "lot_number": "27205618",
+  "cat": "avto",
+  "sub": null,
+  "title": "DAMAS",
+  "year": "2018",
+  "mileage": "226622",
+  "region": "Сурхондарё вилояти",
+  "price_orig": 37267000.0,
+  "price_final": 37267000.0,
+  "date": "28.12.2026",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/c4b79dc769cec995b9913598b58318e6_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/c4b79dc769cec995b9913598b58318e6_L.jpeg",
+   "https://media.e-auksion.uz/i/f6a7ee7a03e90ee20bf328d0bed89c00_L.jpeg",
+   "https://media.e-auksion.uz/i/03396866a9be09fb317cbcbb8180cc24_L.jpeg",
+   "https://media.e-auksion.uz/i/bcf59f29ed5df427de255ab258f3df9f_L.jpeg",
+   "https://media.e-auksion.uz/i/b1c53aa1b937152d1001290fed5e1f81_L.jpeg",
+   "https://media.e-auksion.uz/i/c9cbe47fc9a7137105780a7f07870e90_L.jpeg",
+   "https://media.e-auksion.uz/i/bcfdc1407260e537de548eb2887c03d9_L.jpeg",
+   "https://media.e-auksion.uz/i/839aa78aeed0d075ca0d74665dd4903f_L.jpeg",
+   "https://media.e-auksion.uz/i/cafdaf89746d55c8fd7dd8bfe70883f1_L.jpeg",
+   "https://media.e-auksion.uz/i/ec8c23dd002f13ada4210f32408dbac1_L.jpeg"
+  ],
+  "fav": 6,
+  "order_end": "28.12.2026 09:00",
+  "off": {
+   "s": 30,
+   "r": "MIB Muzrobod tuman bo'limining 25.12.2026 yildagi 10.6/21-26-721-sonli aloqa xatiga asosan."
+  }
+ },
+ {
   "id": 27230342,
   "lot_number": "27230342",
   "cat": "avto",
@@ -23726,6 +23700,40 @@
   }
  },
  {
+  "id": 27686742,
+  "lot_number": "27686742",
+  "cat": "avto",
+  "sub": null,
+  "title": "DAMAS 2 GBA SPG",
+  "year": "2019",
+  "mileage": "298435",
+  "region": "Тошкент вилояти",
+  "price_orig": 31200000.0,
+  "price_final": 31200000.0,
+  "date": "18.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/a6a61960bb1d3d6206960238d65b6cbf_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/a6a61960bb1d3d6206960238d65b6cbf_L.jpeg",
+   "https://media.e-auksion.uz/i/bd8e8ebbd26d428a4ad68a3edaec9bfa_L.jpeg",
+   "https://media.e-auksion.uz/i/d09dbdf6f95fda74bf78f0346116deeb_L.jpeg",
+   "https://media.e-auksion.uz/i/c581c6b051246d510c4dc2a3771053c8_L.jpeg",
+   "https://media.e-auksion.uz/i/24c64fc90e39b9abb4ad8d1cfb3ac712_L.jpeg",
+   "https://media.e-auksion.uz/i/4d769d94f9160436966978f9517e5b96_L.jpeg",
+   "https://media.e-auksion.uz/i/cc418519c0a33fada5df6a401cf2456e_L.jpeg",
+   "https://media.e-auksion.uz/i/55c3fb4ab07f44c5e0c5fb379c4938ba_L.jpeg",
+   "https://media.e-auksion.uz/i/607ddf5ba822ec8ac96fb2bd1318bacc_L.jpeg",
+   "https://media.e-auksion.uz/i/365603b9d94f9f454bec690c93d129b8_L.jpeg"
+  ],
+  "fav": 7,
+  "order_end": "18.01.2027 09:00",
+  "off": {
+   "s": 30,
+   "r": "MIB Chirchiq shahar bo'limining 25.12.2026 yildagi 795-sonli aloqa xatiga asosan."
+  }
+ },
+ {
   "id": 27647524,
   "lot_number": "27647524",
   "cat": "avto",
@@ -23826,38 +23834,6 @@
    "s": 30,
    "r": "MIB Karmana tuman bo'limining 25.12.2026 yildagi 2512/26-7114567-sonli aloqa xatiga asosan."
   }
- },
- {
-  "term": "бор",
-  "id": 27505412,
-  "lot_number": "27505412",
-  "cat": "mulk",
-  "sub": "noturar",
-  "tags": [],
-  "title": "Ижарага, 24 м², 60 ой",
-  "info": [
-   "Ижара"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Фарғона вилояти",
-  "address": "Фарğона вилояти, Фарğона şаҳри, Ўрмончилар МФЙ, Мустақиллик шоҳ кўчаси, 185-уй",
-  "price_orig": 14781000.0,
-  "price_final": 14781000.0,
-  "date": "28.12.2026",
-  "post_url": "https://t.me/kuchmasmulk_uz/5821",
-  "photo": "https://media.e-auksion.uz/i/d09d75e2b2936b51c45f8b348a60b07a_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d09d75e2b2936b51c45f8b348a60b07a_L.jpg",
-   "https://media.e-auksion.uz/i/3d8e046d8d3ffb034da5ca21e3ffc969_L.jpg",
-   "https://media.e-auksion.uz/i/4a0354e7a6fac34d6f937f2c32dd2ad1_L.jpg",
-   "https://media.e-auksion.uz/i/17580e9e79b5e6c935ef2ea6dd9429a4_L.jpg",
-   "https://media.e-auksion.uz/i/4318e130da53741e17228d0fbba5ef02_L.jpeg",
-   "https://media.e-auksion.uz/i/b102e3023c23e0d3fe805aa2f5992be3_L.png"
-  ],
-  "fav": 23,
-  "order_end": "28.12.2026 09:00",
-  "test": false
  },
  {
   "id": 27171797,
@@ -28357,38 +28333,6 @@
   "test": false
  },
  {
-  "id": 27423097,
-  "lot_number": "27423097",
-  "cat": "mulk",
-  "sub": "noturar",
-  "tags": [],
-  "title": "Савдо дўкони, 83 м²",
-  "info": [
-   "Нотурар-жой обьектлари"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Тошкент ш.",
-  "address": "Тошкент ш., Чилонзор тумани, 16-мавзе 17-уй 29-хонадон",
-  "price_orig": 550000000.0,
-  "price_final": 550000000.0,
-  "date": "07.01.2027",
-  "post_url": "https://t.me/kuchmasmulk_uz/5582",
-  "photo": "https://media.e-auksion.uz/i/6eb023b2077b516e503277fa0314be6c_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/6eb023b2077b516e503277fa0314be6c_L.jpeg",
-   "https://media.e-auksion.uz/i/b5f2bf7463f8248daa6969e0929590c8_L.jpeg",
-   "https://media.e-auksion.uz/i/7f67bf1412165ef06a144605f858c69a_L.jpeg",
-   "https://media.e-auksion.uz/i/2276166f3eb3556a30dd547692dd5bb8_L.jpeg",
-   "https://media.e-auksion.uz/i/8ba049832d103d9d073e6dfce972ab89_L.jpeg",
-   "https://media.e-auksion.uz/i/3660a7db41cdefb5d59a6e4f5d356b83_L.jpeg",
-   "https://media.e-auksion.uz/i/7ca0b1869f44550338d91f5e673dde5c_L.jpeg"
-  ],
-  "fav": 23,
-  "order_end": "07.01.2027 09:00",
-  "test": false
- },
- {
   "id": 27429470,
   "lot_number": "27429470",
   "cat": "mulk",
@@ -32483,6 +32427,42 @@
  },
  {
   "term": "бор",
+  "id": 27505412,
+  "lot_number": "27505412",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Ижарага, 24 м², 60 ой",
+  "info": [
+   "Ижара"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Фарғона вилояти",
+  "address": "Фарğона вилояти, Фарğона şаҳри, Ўрмончилар МФЙ, Мустақиллик шоҳ кўчаси, 185-уй",
+  "price_orig": 14781000.0,
+  "price_final": 14781000.0,
+  "date": "28.12.2026",
+  "post_url": "https://t.me/kuchmasmulk_uz/5821",
+  "photo": "https://media.e-auksion.uz/i/d09d75e2b2936b51c45f8b348a60b07a_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d09d75e2b2936b51c45f8b348a60b07a_L.jpg",
+   "https://media.e-auksion.uz/i/3d8e046d8d3ffb034da5ca21e3ffc969_L.jpg",
+   "https://media.e-auksion.uz/i/4a0354e7a6fac34d6f937f2c32dd2ad1_L.jpg",
+   "https://media.e-auksion.uz/i/17580e9e79b5e6c935ef2ea6dd9429a4_L.jpg",
+   "https://media.e-auksion.uz/i/4318e130da53741e17228d0fbba5ef02_L.jpeg",
+   "https://media.e-auksion.uz/i/b102e3023c23e0d3fe805aa2f5992be3_L.png"
+  ],
+  "fav": 23,
+  "order_end": "28.12.2026 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "Buyurtmachining 25.12.2026 yildagi 1319/01-02-sonli xati va elektron so'roviga asosan."
+  }
+ },
+ {
+  "term": "бор",
   "id": 27579792,
   "lot_number": "27579792",
   "cat": "mulk",
@@ -32632,6 +32612,42 @@
   "off": {
    "s": 31,
    "r": "MIB. Xorazm viloyat boshqarmasining 10.6-26-22002600033901-sonli yozma so‘rov xatiga asosan."
+  }
+ },
+ {
+  "id": 27423097,
+  "lot_number": "27423097",
+  "cat": "mulk",
+  "sub": "noturar",
+  "tags": [],
+  "title": "Савдо дўкони, 83 м²",
+  "info": [
+   "Нотурар-жой обьектлари"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "address": "Тошкент ш., Чилонзор тумани, 16-мавзе 17-уй 29-хонадон",
+  "price_orig": 550000000.0,
+  "price_final": 550000000.0,
+  "date": "07.01.2027",
+  "post_url": "https://t.me/kuchmasmulk_uz/5582",
+  "photo": "https://media.e-auksion.uz/i/6eb023b2077b516e503277fa0314be6c_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/6eb023b2077b516e503277fa0314be6c_L.jpeg",
+   "https://media.e-auksion.uz/i/b5f2bf7463f8248daa6969e0929590c8_L.jpeg",
+   "https://media.e-auksion.uz/i/7f67bf1412165ef06a144605f858c69a_L.jpeg",
+   "https://media.e-auksion.uz/i/2276166f3eb3556a30dd547692dd5bb8_L.jpeg",
+   "https://media.e-auksion.uz/i/8ba049832d103d9d073e6dfce972ab89_L.jpeg",
+   "https://media.e-auksion.uz/i/3660a7db41cdefb5d59a6e4f5d356b83_L.jpeg",
+   "https://media.e-auksion.uz/i/7ca0b1869f44550338d91f5e673dde5c_L.jpeg"
+  ],
+  "fav": 23,
+  "order_end": "07.01.2027 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "MIB Toshkent shahar boshqarmasining 25.12.2026 yildagi 7-8377512/26-sonli aloqa xatiga asosan."
   }
  },
  {
@@ -34956,41 +34972,6 @@
   "test": false
  },
  {
-  "id": 27270296,
-  "lot_number": "27270296",
-  "cat": "mulk",
-  "sub": "turar",
-  "tags": [],
-  "title": "Ҳовли, 5 хона, 4 сотих",
-  "info": [
-   "Турар-жой участкаси (ҳовли)"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "address": "Тоşкент вилояти, Янгийöл şаҳри, Мезон МФЙ, Адолат кучаси, 25В-уй",
-  "price_orig": 826144410.0,
-  "price_final": 826144410.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "photo": "https://media.e-auksion.uz/i/1fe5cc16f594e0fd8ad565c9996c9d56_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/1fe5cc16f594e0fd8ad565c9996c9d56_L.jpeg",
-   "https://media.e-auksion.uz/i/ca51e60f2053ef296c68b8031a1a0ff2_L.jpeg",
-   "https://media.e-auksion.uz/i/d4c9c5e91de6a282ac33b228ae486262_L.jpeg",
-   "https://media.e-auksion.uz/i/b17ddcb0aaf5ce57ccd47b657e05e48f_L.jpeg",
-   "https://media.e-auksion.uz/i/b06d19f8e14c6b8e0870d57c81a1aa01_L.jpeg",
-   "https://media.e-auksion.uz/i/9eb7ec18f382e19d28344d9bafefa7ac_L.jpeg",
-   "https://media.e-auksion.uz/i/cc83f21897fe78b0f01d6f5249b97485_L.jpeg",
-   "https://media.e-auksion.uz/i/2bab55b1ca0c1a11c10b57c69e92882c_L.jpeg",
-   "https://media.e-auksion.uz/i/5b9b3b7f580add6392ac1925be882dd5_L.jpeg",
-   "https://media.e-auksion.uz/i/85d152b0f880ed10ce299b0b0785e76d_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "04.01.2027 09:00",
-  "test": false
- },
- {
   "id": 27369736,
   "lot_number": "27369736",
   "cat": "mulk",
@@ -36135,41 +36116,6 @@
    "https://media.e-auksion.uz/i/774dd35da4b2fa909d5ab5f7eb50fce4_L.jpeg"
   ],
   "fav": 34,
-  "order_end": "07.01.2027 09:00",
-  "test": false
- },
- {
-  "id": 27431504,
-  "lot_number": "27431504",
-  "cat": "mulk",
-  "sub": "turar",
-  "tags": [],
-  "title": "Ҳовли, 9 хона, 4 сотих",
-  "info": [
-   "Турар-жой участкаси (ҳовли)"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Хоразм вилояти",
-  "address": "Хоразм вилояти, Хива şаҳри, Гулшан 2 маҳалласи, Кухна Хива кўчаси, 3-уй",
-  "price_orig": 351000000.0,
-  "price_final": 351000000.0,
-  "date": "07.01.2027",
-  "post_url": "https://t.me/kuchmasmulk_uz/5665",
-  "photo": "https://media.e-auksion.uz/i/dda747222ae141322bfcba73ad157857_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/dda747222ae141322bfcba73ad157857_L.jpeg",
-   "https://media.e-auksion.uz/i/10e3ae6908a28d10e6742ac7833125d0_L.jpeg",
-   "https://media.e-auksion.uz/i/6859ef094930259c664d6aafd7034303_L.jpeg",
-   "https://media.e-auksion.uz/i/b0c8ac03f1843b07d2ad5b303704eb38_L.jpeg",
-   "https://media.e-auksion.uz/i/588f6fe5c603435087fabc4c8384e85c_L.jpeg",
-   "https://media.e-auksion.uz/i/145b39fd79cb2b20c9164998c1f0dd65_L.jpeg",
-   "https://media.e-auksion.uz/i/27476106c7f77a640ee65088f274683c_L.jpeg",
-   "https://media.e-auksion.uz/i/45b3073b7cb5d839c122af166044d91c_L.jpeg",
-   "https://media.e-auksion.uz/i/30842a93c23724e63dc3db96172e62b6_L.jpeg",
-   "https://media.e-auksion.uz/i/c6eb029254cc93f4c9edbccf0352261d_L.jpeg"
-  ],
-  "fav": 24,
   "order_end": "07.01.2027 09:00",
   "test": false
  },
@@ -40889,41 +40835,6 @@
   "test": false
  },
  {
-  "id": 27823498,
-  "lot_number": "27823498",
-  "cat": "mulk",
-  "sub": "turar",
-  "tags": [],
-  "title": "Ҳовли, 11 хона, 8 сотих",
-  "info": [
-   "Турар-жой участкаси (ҳовли)"
-  ],
-  "year": "",
-  "mileage": "",
-  "region": "Фарғона вилояти",
-  "address": "Фарğона вилояти, Фарğона şаҳри, Ўрташўра МФЙ, Мукаммаллик кўчаси, 117-уй",
-  "price_orig": 375000000.0,
-  "price_final": 375000000.0,
-  "date": "25.01.2027",
-  "post_url": null,
-  "photo": "https://media.e-auksion.uz/i/f69da86f990472fe581cd6814ce04485_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/f69da86f990472fe581cd6814ce04485_L.jpeg",
-   "https://media.e-auksion.uz/i/519d62befad04f11f9d9fb4cde4ece3e_L.jpeg",
-   "https://media.e-auksion.uz/i/b313af1ae9b5897aa8407b19b14a0526_L.jpeg",
-   "https://media.e-auksion.uz/i/f9a6273de0da13f726d7761456d23b9c_L.jpeg",
-   "https://media.e-auksion.uz/i/68d12fc2231f2b729469fa7aab5b0c0b_L.jpeg",
-   "https://media.e-auksion.uz/i/43439031f5fb7655c5089dcce4575d2b_L.jpeg",
-   "https://media.e-auksion.uz/i/84cc45891a7110266bc8ff33990b3946_L.jpeg",
-   "https://media.e-auksion.uz/i/9ec73da626835b79d3f18826f549df30_L.jpeg",
-   "https://media.e-auksion.uz/i/ff90e998b18e6836083911dc5180e063_L.jpeg",
-   "https://media.e-auksion.uz/i/a83dee0eb7e509f0d68bf7c949c5b5dc_L.jpeg"
-  ],
-  "fav": 5,
-  "order_end": "25.01.2027 09:00",
-  "test": false
- },
- {
   "id": 27823526,
   "lot_number": "27823526",
   "cat": "mulk",
@@ -41460,6 +41371,45 @@
   }
  },
  {
+  "id": 27270296,
+  "lot_number": "27270296",
+  "cat": "mulk",
+  "sub": "turar",
+  "tags": [],
+  "title": "Ҳовли, 5 хона, 4 сотих",
+  "info": [
+   "Турар-жой участкаси (ҳовли)"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "address": "Тоşкент вилояти, Янгийöл şаҳри, Мезон МФЙ, Адолат кучаси, 25В-уй",
+  "price_orig": 826144410.0,
+  "price_final": 826144410.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/1fe5cc16f594e0fd8ad565c9996c9d56_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/1fe5cc16f594e0fd8ad565c9996c9d56_L.jpeg",
+   "https://media.e-auksion.uz/i/ca51e60f2053ef296c68b8031a1a0ff2_L.jpeg",
+   "https://media.e-auksion.uz/i/d4c9c5e91de6a282ac33b228ae486262_L.jpeg",
+   "https://media.e-auksion.uz/i/b17ddcb0aaf5ce57ccd47b657e05e48f_L.jpeg",
+   "https://media.e-auksion.uz/i/b06d19f8e14c6b8e0870d57c81a1aa01_L.jpeg",
+   "https://media.e-auksion.uz/i/9eb7ec18f382e19d28344d9bafefa7ac_L.jpeg",
+   "https://media.e-auksion.uz/i/cc83f21897fe78b0f01d6f5249b97485_L.jpeg",
+   "https://media.e-auksion.uz/i/2bab55b1ca0c1a11c10b57c69e92882c_L.jpeg",
+   "https://media.e-auksion.uz/i/5b9b3b7f580add6392ac1925be882dd5_L.jpeg",
+   "https://media.e-auksion.uz/i/85d152b0f880ed10ce299b0b0785e76d_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "04.01.2027 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "MIB Toshkent viloyat boshqarmasining 25.12.2026 yildagi 11152620062901-sonli aloqa xatiga asosan."
+  }
+ },
+ {
   "id": 27270280,
   "lot_number": "27270280",
   "cat": "mulk",
@@ -41572,6 +41522,45 @@
   "off": {
    "s": 30,
    "r": "MIB Farg'ona viloyat boshqarmasining 22.12.2026-yildagi 10.6-150926049524-5/26-sonli aloqa xatiga asosan"
+  }
+ },
+ {
+  "id": 27431504,
+  "lot_number": "27431504",
+  "cat": "mulk",
+  "sub": "turar",
+  "tags": [],
+  "title": "Ҳовли, 9 хона, 4 сотих",
+  "info": [
+   "Турар-жой участкаси (ҳовли)"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Хоразм вилояти",
+  "address": "Хоразм вилояти, Хива şаҳри, Гулшан 2 маҳалласи, Кухна Хива кўчаси, 3-уй",
+  "price_orig": 351000000.0,
+  "price_final": 351000000.0,
+  "date": "07.01.2027",
+  "post_url": "https://t.me/kuchmasmulk_uz/5665",
+  "photo": "https://media.e-auksion.uz/i/dda747222ae141322bfcba73ad157857_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/dda747222ae141322bfcba73ad157857_L.jpeg",
+   "https://media.e-auksion.uz/i/10e3ae6908a28d10e6742ac7833125d0_L.jpeg",
+   "https://media.e-auksion.uz/i/6859ef094930259c664d6aafd7034303_L.jpeg",
+   "https://media.e-auksion.uz/i/b0c8ac03f1843b07d2ad5b303704eb38_L.jpeg",
+   "https://media.e-auksion.uz/i/588f6fe5c603435087fabc4c8384e85c_L.jpeg",
+   "https://media.e-auksion.uz/i/145b39fd79cb2b20c9164998c1f0dd65_L.jpeg",
+   "https://media.e-auksion.uz/i/27476106c7f77a640ee65088f274683c_L.jpeg",
+   "https://media.e-auksion.uz/i/45b3073b7cb5d839c122af166044d91c_L.jpeg",
+   "https://media.e-auksion.uz/i/30842a93c23724e63dc3db96172e62b6_L.jpeg",
+   "https://media.e-auksion.uz/i/c6eb029254cc93f4c9edbccf0352261d_L.jpeg"
+  ],
+  "fav": 24,
+  "order_end": "07.01.2027 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "MIB Xorazm viloyat boshqarmasining 25.12.2026 yildagi 23232601882401-sonli aloqa xatiga asosan."
   }
  },
  {
@@ -41988,6 +41977,45 @@
   "off": {
    "s": 30,
    "r": "MIB Toshkent shahar boshqarmasining 22.12.2026 yildagi 7-8257845/26-sonli aloqa xatiga asosan."
+  }
+ },
+ {
+  "id": 27823498,
+  "lot_number": "27823498",
+  "cat": "mulk",
+  "sub": "turar",
+  "tags": [],
+  "title": "Ҳовли, 11 хона, 8 сотих",
+  "info": [
+   "Турар-жой участкаси (ҳовли)"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Фарғона вилояти",
+  "address": "Фарğона вилояти, Фарğона şаҳри, Ўрташўра МФЙ, Мукаммаллик кўчаси, 117-уй",
+  "price_orig": 375000000.0,
+  "price_final": 375000000.0,
+  "date": "25.01.2027",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/f69da86f990472fe581cd6814ce04485_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/f69da86f990472fe581cd6814ce04485_L.jpeg",
+   "https://media.e-auksion.uz/i/519d62befad04f11f9d9fb4cde4ece3e_L.jpeg",
+   "https://media.e-auksion.uz/i/b313af1ae9b5897aa8407b19b14a0526_L.jpeg",
+   "https://media.e-auksion.uz/i/f9a6273de0da13f726d7761456d23b9c_L.jpeg",
+   "https://media.e-auksion.uz/i/68d12fc2231f2b729469fa7aab5b0c0b_L.jpeg",
+   "https://media.e-auksion.uz/i/43439031f5fb7655c5089dcce4575d2b_L.jpeg",
+   "https://media.e-auksion.uz/i/84cc45891a7110266bc8ff33990b3946_L.jpeg",
+   "https://media.e-auksion.uz/i/9ec73da626835b79d3f18826f549df30_L.jpeg",
+   "https://media.e-auksion.uz/i/ff90e998b18e6836083911dc5180e063_L.jpeg",
+   "https://media.e-auksion.uz/i/a83dee0eb7e509f0d68bf7c949c5b5dc_L.jpeg"
+  ],
+  "fav": 5,
+  "order_end": "25.01.2027 09:00",
+  "test": false,
+  "off": {
+   "s": 30,
+   "r": "MIB Farg'ona viloyat boshqarmasining 25.12.2026 yildagi 10.6-2512/26-sonli aloqa xatiga asosan."
   }
  },
  {
