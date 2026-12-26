@@ -20579,31 +20579,6 @@
   "order_end": "21.01.2027 09:00"
  },
  {
-  "id": 27741616,
-  "lot_number": "27741616",
-  "cat": "avto",
-  "sub": null,
-  "title": "Chevrolet Lacetti",
-  "year": "2021",
-  "mileage": "133552",
-  "region": "Тошкент вилояти",
-  "price_orig": 85484000.0,
-  "price_final": 85484000.0,
-  "date": "21.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/d80e1b02ed72fd0e076e6b75dc27d58c_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d80e1b02ed72fd0e076e6b75dc27d58c_L.jpg",
-   "https://media.e-auksion.uz/i/6a297e01aadeb5693e7766fb88c71d4c_L.jpg",
-   "https://media.e-auksion.uz/i/88ea7a16a0d1c97ddcb6248f6c98f365_L.jpg",
-   "https://media.e-auksion.uz/i/08153ac6025325a3bac588de91d51f35_L.jpg",
-   "https://media.e-auksion.uz/i/8df411b1a9210caddb9135cfd0874358_L.jpg"
-  ],
-  "fav": 87,
-  "order_end": "21.01.2027 09:00"
- },
- {
   "id": 27750995,
   "lot_number": "27750995",
   "cat": "avto",
@@ -20626,6 +20601,31 @@
    "https://media.e-auksion.uz/i/2ce75b65af867608f015091aca8f9d84_L.jpeg",
    "https://media.e-auksion.uz/i/632b0fcb76d7d114551264228c6978a2_L.jpeg",
    "https://media.e-auksion.uz/i/f195eb420f498a91d73b08734663e686_L.jpeg"
+  ],
+  "fav": 87,
+  "order_end": "21.01.2027 09:00"
+ },
+ {
+  "id": 27741616,
+  "lot_number": "27741616",
+  "cat": "avto",
+  "sub": null,
+  "title": "Chevrolet Lacetti",
+  "year": "2021",
+  "mileage": "133552",
+  "region": "Тошкент вилояти",
+  "price_orig": 85484000.0,
+  "price_final": 85484000.0,
+  "date": "21.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158170",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/d80e1b02ed72fd0e076e6b75dc27d58c_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d80e1b02ed72fd0e076e6b75dc27d58c_L.jpg",
+   "https://media.e-auksion.uz/i/6a297e01aadeb5693e7766fb88c71d4c_L.jpg",
+   "https://media.e-auksion.uz/i/88ea7a16a0d1c97ddcb6248f6c98f365_L.jpg",
+   "https://media.e-auksion.uz/i/08153ac6025325a3bac588de91d51f35_L.jpg",
+   "https://media.e-auksion.uz/i/8df411b1a9210caddb9135cfd0874358_L.jpg"
   ],
   "fav": 87,
   "order_end": "21.01.2027 09:00"
