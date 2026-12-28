@@ -37304,6 +37304,42 @@
   "test": false
  },
  {
+  "term": "60 ой",
+  "id": 27857089,
+  "lot_number": "27857089",
+  "cat": "mulk",
+  "sub": "yer",
+  "tags": [
+   "yakka",
+   "ijara"
+  ],
+  "title": "Ер участкаси, 6,86 сотих",
+  "info": [
+   "Ҳудудлар учун мастер-режа асосидаги ерлар"
+  ],
+  "year": "",
+  "mileage": "",
+  "region": "Қашқадарё вилояти",
+  "address": "Қаşқадарё вилояти, Şаҳрисабз тумани, Ҳисорак МФЙ",
+  "price_orig": 52184447.28,
+  "price_final": 52184447.28,
+  "date": "12.01.2027",
+  "post_url": null,
+  "photo": "https://media.e-auksion.uz/i/bb06654f3057faa9f08bf3f9138ee7ee_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/bb06654f3057faa9f08bf3f9138ee7ee_L.jpeg",
+   "https://media.e-auksion.uz/i/bf0b698582f33662e7aacf4285fce875_L.jpeg",
+   "https://media.e-auksion.uz/i/3bf7294fb170271c2c611d972af8ecaa_L.jpeg",
+   "https://media.e-auksion.uz/i/d0467c7aacd73034f1e53cdec844fd30_L.jpeg",
+   "https://media.e-auksion.uz/i/a629e0f747c699f3354c494676728d2a_L.jpeg",
+   "https://media.e-auksion.uz/i/19041b4f6d4ad63a50de3cc20c29140a_L.jpeg",
+   "https://media.e-auksion.uz/i/e351e9988f6591ad7a0099bb429e2a0b_L.jpeg"
+  ],
+  "fav": 5,
+  "order_end": "12.01.2027 09:00",
+  "test": false
+ },
+ {
   "id": 27750204,
   "lot_number": "27750204",
   "cat": "yuk",
@@ -38938,6 +38974,30 @@
   "fav": 5,
   "order_end": "04.01.2027 09:00",
   "ktype": "Frontal yuklagich|Погрузчик|Юклагич"
+ },
+ {
+  "id": 27752155,
+  "lot_number": "27752155",
+  "cat": "yuk",
+  "sub": "maxsus",
+  "title": "Экскаватор XE260 C",
+  "year": "2014",
+  "mileage": "",
+  "region": "Самарқанд вилояти",
+  "price_orig": 258756000.0,
+  "price_final": 258756000.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/b1bc83965272a6fd20f0115977a6bc27_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/b1bc83965272a6fd20f0115977a6bc27_L.jpg",
+   "https://media.e-auksion.uz/i/fd2b8b50f6e2cd5a8b4d207237f211bb_L.jpg",
+   "https://media.e-auksion.uz/i/4c300eb901d2ad185b3ad90ba8eb8938_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "04.01.2027 09:00",
+  "ktype": "Ekskavator|Экскаватор"
  },
  {
   "id": 27647591,
