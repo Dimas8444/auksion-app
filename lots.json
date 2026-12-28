@@ -3750,36 +3750,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27724544,
-  "lot_number": "27724544",
-  "cat": "avto",
-  "sub": null,
-  "title": "COBALT",
-  "year": "2014",
-  "mileage": "293103",
-  "region": "Самарқанд вилояти",
-  "price_orig": 62500000.0,
-  "price_final": 50000000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/2fb40a273df76dd4f18017800c827eb0_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/2fb40a273df76dd4f18017800c827eb0_L.jpeg",
-   "https://media.e-auksion.uz/i/5ce3698cc1e193b903b3833485a52104_L.jpeg",
-   "https://media.e-auksion.uz/i/c3552d3ab96225e29fbaa8ff55fde783_L.jpeg",
-   "https://media.e-auksion.uz/i/7a2fbc9267389c439a8fda62fad2c9ac_L.jpeg",
-   "https://media.e-auksion.uz/i/5038ba6c7a712167edf22376c2bd06ad_L.jpeg",
-   "https://media.e-auksion.uz/i/7dee527c1187cbbb6ee94144cc08a06a_L.jpeg",
-   "https://media.e-auksion.uz/i/ba4df1e4c1ea388a2534defeb17ab82a_L.jpeg",
-   "https://media.e-auksion.uz/i/4dca122557f6c11191e4914f820ef12a_L.jpeg",
-   "https://media.e-auksion.uz/i/7439885f72b158c4dde7f86d4654512b_L.jpeg",
-   "https://media.e-auksion.uz/i/3bece6bcf629505cb6c68e03f4c43293_L.jpeg"
-  ],
-  "fav": 21,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27270325,
   "lot_number": "27270325",
   "cat": "avto",
@@ -3861,6 +3831,36 @@
    "https://media.e-auksion.uz/i/c1269d73de50017886d3259a64b83f98_L.jpg",
    "https://media.e-auksion.uz/i/78446d2e9cbe656f9fb0c759f0d43c6e_L.jpg",
    "https://media.e-auksion.uz/i/04598a340ba7feaaf6c26d414111cf87_L.jpg"
+  ],
+  "fav": 21,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27724544,
+  "lot_number": "27724544",
+  "cat": "avto",
+  "sub": null,
+  "title": "COBALT",
+  "year": "2014",
+  "mileage": "293103",
+  "region": "Самарқанд вилояти",
+  "price_orig": 62500000.0,
+  "price_final": 50000000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158177",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/2fb40a273df76dd4f18017800c827eb0_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/2fb40a273df76dd4f18017800c827eb0_L.jpeg",
+   "https://media.e-auksion.uz/i/5ce3698cc1e193b903b3833485a52104_L.jpeg",
+   "https://media.e-auksion.uz/i/c3552d3ab96225e29fbaa8ff55fde783_L.jpeg",
+   "https://media.e-auksion.uz/i/7a2fbc9267389c439a8fda62fad2c9ac_L.jpeg",
+   "https://media.e-auksion.uz/i/5038ba6c7a712167edf22376c2bd06ad_L.jpeg",
+   "https://media.e-auksion.uz/i/7dee527c1187cbbb6ee94144cc08a06a_L.jpeg",
+   "https://media.e-auksion.uz/i/ba4df1e4c1ea388a2534defeb17ab82a_L.jpeg",
+   "https://media.e-auksion.uz/i/4dca122557f6c11191e4914f820ef12a_L.jpeg",
+   "https://media.e-auksion.uz/i/7439885f72b158c4dde7f86d4654512b_L.jpeg",
+   "https://media.e-auksion.uz/i/3bece6bcf629505cb6c68e03f4c43293_L.jpeg"
   ],
   "fav": 21,
   "order_end": "04.01.2027 09:00"
