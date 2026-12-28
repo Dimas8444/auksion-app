@@ -9833,6 +9833,34 @@
   "order_end": "05.01.2027 09:00"
  },
  {
+  "id": 27897469,
+  "lot_number": "27897469",
+  "cat": "avto",
+  "sub": null,
+  "title": "MALIBU 2 TURBO",
+  "year": "2019",
+  "mileage": "175892",
+  "region": "Наманган вилояти",
+  "price_orig": 168500000.0,
+  "price_final": 168500000.0,
+  "date": "05.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/98a5079ba657b4bd5e198032e9d30c91_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/98a5079ba657b4bd5e198032e9d30c91_L.jpg",
+   "https://media.e-auksion.uz/i/9616071927772810b4650420b7028230_L.jpg",
+   "https://media.e-auksion.uz/i/74474b3dc60a924e5c7e85da4187b4c7_L.jpg",
+   "https://media.e-auksion.uz/i/8c2cf30d72d52ce7e91db2510458b9f3_L.jpg",
+   "https://media.e-auksion.uz/i/6ff408ab78c8cc55a407873668a5bdb9_L.jpg",
+   "https://media.e-auksion.uz/i/966362089b2ec9d245fd5dbf72cbd7ff_L.jpg",
+   "https://media.e-auksion.uz/i/12ee18ad03f56c8c2eeebd30fd7ee021_L.jpg",
+   "https://media.e-auksion.uz/i/7345e8c199dca83d53d98378f1e6c831_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "05.01.2027 09:00"
+ },
+ {
   "id": 27789231,
   "lot_number": "27789231",
   "cat": "avto",
@@ -52133,6 +52161,30 @@
   "fav": 5,
   "order_end": "05.01.2027 09:00",
   "ktype": "Камаз|КАМАЗ541150"
+ },
+ {
+  "id": 27857698,
+  "lot_number": "27857698",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "MAN TGA 26.400 BL",
+  "year": "2010",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 188102000.0,
+  "price_final": 188102000.0,
+  "date": "05.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/4b33bba5ba413ebafc137b2b09960709_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/4b33bba5ba413ebafc137b2b09960709_L.jpg",
+   "https://media.e-auksion.uz/i/3faeb9635e7c9f200df5d8e108a3b958_L.jpg",
+   "https://media.e-auksion.uz/i/a2e8180aa7bbc2c2c96db4e5ccb33fab_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "05.01.2027 09:00",
+  "ktype": "MAN|TGA"
  },
  {
   "id": 27786038,
