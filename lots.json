@@ -2177,31 +2177,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27750842,
-  "lot_number": "27750842",
-  "cat": "avto",
-  "sub": null,
-  "title": "CHEVROLET LACETTI gm uz",
-  "year": "2015",
-  "mileage": "999953",
-  "region": "Сирдарё вилояти",
-  "price_orig": 57365000.0,
-  "price_final": 57365000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/bb541f149aec783fb901d8a7ca369712_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/bb541f149aec783fb901d8a7ca369712_L.jpg",
-   "https://media.e-auksion.uz/i/3813e67df897193fed404a0810cf9c99_L.jpg",
-   "https://media.e-auksion.uz/i/b82f12e8731e741595eff96e11361822_L.jpg",
-   "https://media.e-auksion.uz/i/5cf6bc34bacd1bed7d3396b15f5523c4_L.jpg",
-   "https://media.e-auksion.uz/i/7056c868688197ecf7afdce68adbab06_L.jpg"
-  ],
-  "fav": 22,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27645050,
   "lot_number": "27645050",
   "cat": "avto",
@@ -2227,6 +2202,31 @@
    "https://media.e-auksion.uz/i/3233dac721490e30260eaabcbb217592_L.jpg",
    "https://media.e-auksion.uz/i/e09ec56b059029b8a13ac0128155c084_L.jpg",
    "https://media.e-auksion.uz/i/627f7606ff33f6ca52e2700f74cb3714_L.jpg"
+  ],
+  "fav": 22,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27750842,
+  "lot_number": "27750842",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET LACETTI gm uz",
+  "year": "2015",
+  "mileage": "999953",
+  "region": "Сирдарё вилояти",
+  "price_orig": 57365000.0,
+  "price_final": 57365000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158214",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/bb541f149aec783fb901d8a7ca369712_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/bb541f149aec783fb901d8a7ca369712_L.jpg",
+   "https://media.e-auksion.uz/i/3813e67df897193fed404a0810cf9c99_L.jpg",
+   "https://media.e-auksion.uz/i/b82f12e8731e741595eff96e11361822_L.jpg",
+   "https://media.e-auksion.uz/i/5cf6bc34bacd1bed7d3396b15f5523c4_L.jpg",
+   "https://media.e-auksion.uz/i/7056c868688197ecf7afdce68adbab06_L.jpg"
   ],
   "fav": 22,
   "order_end": "04.01.2027 09:00"
