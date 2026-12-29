@@ -15412,32 +15412,6 @@
   "order_end": "25.01.2027 09:00"
  },
  {
-  "id": 27857173,
-  "lot_number": "27857173",
-  "cat": "avto",
-  "sub": null,
-  "title": "LADA21214 121 40",
-  "year": "2013",
-  "mileage": "",
-  "region": "Жиззах вилояти",
-  "price_orig": 15601600.0,
-  "price_final": 15601600.0,
-  "date": "25.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/c6c87aa1473e4a8cabcc9782377df3cf_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/c6c87aa1473e4a8cabcc9782377df3cf_L.jpg",
-   "https://media.e-auksion.uz/i/76dce88716f43bb56653b08968ead546_L.jpg",
-   "https://media.e-auksion.uz/i/9b2f9e55edaa9dc69de92266f403e6f2_L.jpg",
-   "https://media.e-auksion.uz/i/4d39f0445fae8dbbf0c3ad6827aed296_L.jpg",
-   "https://media.e-auksion.uz/i/7ba3204f1b4533b1d0e89370d2625f53_L.jpg",
-   "https://media.e-auksion.uz/i/e5eda634fd4bd72fdb37291b90636735_L.jpg"
-  ],
-  "fav": 37,
-  "order_end": "25.01.2027 09:00"
- },
- {
   "id": 27882982,
   "lot_number": "27882982",
   "cat": "avto",
@@ -15462,6 +15436,32 @@
    "https://media.e-auksion.uz/i/02749e3c3b739e30088f8db7ca4b5d3f_L.jpeg",
    "https://media.e-auksion.uz/i/99c7473457c05fd6ec41849c1c449b5d_L.jpeg",
    "https://media.e-auksion.uz/i/29f74c398b0a62ab9c6266679eb53c2a_L.jpeg"
+  ],
+  "fav": 37,
+  "order_end": "25.01.2027 09:00"
+ },
+ {
+  "id": 27857173,
+  "lot_number": "27857173",
+  "cat": "avto",
+  "sub": null,
+  "title": "LADA21214 121 40",
+  "year": "2013",
+  "mileage": "",
+  "region": "Жиззах вилояти",
+  "price_orig": 15601600.0,
+  "price_final": 15601600.0,
+  "date": "25.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158228",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/c6c87aa1473e4a8cabcc9782377df3cf_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/c6c87aa1473e4a8cabcc9782377df3cf_L.jpg",
+   "https://media.e-auksion.uz/i/76dce88716f43bb56653b08968ead546_L.jpg",
+   "https://media.e-auksion.uz/i/9b2f9e55edaa9dc69de92266f403e6f2_L.jpg",
+   "https://media.e-auksion.uz/i/4d39f0445fae8dbbf0c3ad6827aed296_L.jpg",
+   "https://media.e-auksion.uz/i/7ba3204f1b4533b1d0e89370d2625f53_L.jpg",
+   "https://media.e-auksion.uz/i/e5eda634fd4bd72fdb37291b90636735_L.jpg"
   ],
   "fav": 37,
   "order_end": "25.01.2027 09:00"
