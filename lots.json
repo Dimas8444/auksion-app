@@ -11861,6 +11861,36 @@
   "order_end": "07.01.2027 09:00"
  },
  {
+  "id": 27917550,
+  "lot_number": "27917550",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET DAMAS",
+  "year": "2022",
+  "mileage": "104831",
+  "region": "Тошкент вилояти",
+  "price_orig": 39547000.0,
+  "price_final": 25705550.0,
+  "date": "07.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/079c567e1daaab668c98d04814a02610_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/079c567e1daaab668c98d04814a02610_L.jpeg",
+   "https://media.e-auksion.uz/i/79bf4da3d04a51e61f141369d2ed157b_L.jpeg",
+   "https://media.e-auksion.uz/i/4d6a17121eb432e47b1ad0c1e1bdcbe1_L.jpeg",
+   "https://media.e-auksion.uz/i/56ac4eb34451c7480735e7a010219e65_L.jpeg",
+   "https://media.e-auksion.uz/i/999f6b0a03de6accd9a991c47984b7a8_L.jpeg",
+   "https://media.e-auksion.uz/i/0fe56cf615ad8800ef70949a88202b58_L.jpeg",
+   "https://media.e-auksion.uz/i/1bc6e15611149c4cfb3cd04280c9f8a9_L.jpeg",
+   "https://media.e-auksion.uz/i/2cd2a276adfcc62682c88c3d7c172470_L.jpeg",
+   "https://media.e-auksion.uz/i/fe827bf11fcfd8da1679e3b31babcd72_L.jpeg",
+   "https://media.e-auksion.uz/i/08a1d6056c2bf979c62204abe38baaa1_L.jpeg"
+  ],
+  "fav": 5,
+  "order_end": "07.01.2027 09:00"
+ },
+ {
   "id": 27856505,
   "lot_number": "27856505",
   "cat": "avto",
@@ -52662,6 +52692,34 @@
   "fav": 6,
   "order_end": "05.01.2027 09:00",
   "ktype": "MAN|TGA"
+ },
+ {
+  "id": 27923786,
+  "lot_number": "27923786",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "SINOTRUK HOWO",
+  "year": "2020",
+  "mileage": "232567",
+  "region": "Фарғона вилояти",
+  "price_orig": 260000000.0,
+  "price_final": 260000000.0,
+  "date": "05.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/7097728e806edabae150113863f23499_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/7097728e806edabae150113863f23499_L.jpg",
+   "https://media.e-auksion.uz/i/035f707754c035f77f4bf8d52243583c_L.jpg",
+   "https://media.e-auksion.uz/i/10c4e72e1d71242560955feafe90b3e5_L.jpeg",
+   "https://media.e-auksion.uz/i/2d029aafc6790f82b7ada4bf5ca33a85_L.jpeg",
+   "https://media.e-auksion.uz/i/9a7c1e4d3b041652e0118365d730a357_L.jpeg",
+   "https://media.e-auksion.uz/i/96784af79aec455386e5882ded409c3e_L.jpeg",
+   "https://media.e-auksion.uz/i/19fc53785113f356f017544eb791d579_L.jpeg"
+  ],
+  "fav": 6,
+  "order_end": "05.01.2027 09:00",
+  "ktype": "Howo|SINOTRUK HOWO"
  },
  {
   "id": 27857735,
