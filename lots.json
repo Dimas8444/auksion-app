@@ -1989,36 +1989,6 @@
   "order_end": "04.01.2027 09:00"
  },
  {
-  "id": 27724554,
-  "lot_number": "27724554",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI",
-  "year": "2016",
-  "mileage": "424626",
-  "region": "Наманган вилояти",
-  "price_orig": 63000000.0,
-  "price_final": 50400000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/fd863a86106d994edc97222ec9e2211a_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/fd863a86106d994edc97222ec9e2211a_L.jpeg",
-   "https://media.e-auksion.uz/i/4b62e4350e66d65baefebe4105782021_L.jpeg",
-   "https://media.e-auksion.uz/i/4e28b748270f2bb9cab2bd7f77f3d664_L.jpeg",
-   "https://media.e-auksion.uz/i/92d6f575aaab253f52a34aedf14adfca_L.jpeg",
-   "https://media.e-auksion.uz/i/7322c8a7048a22810785f9b13e9d2002_L.jpeg",
-   "https://media.e-auksion.uz/i/fd3d6220406772e66a8357fa80390379_L.jpeg",
-   "https://media.e-auksion.uz/i/5d348fc50d508f5bd9d40d9aa8424107_L.jpeg",
-   "https://media.e-auksion.uz/i/26eee763225bbba5a111d00576b15af5_L.jpeg",
-   "https://media.e-auksion.uz/i/43660d416483ff954c050dbde6a3018b_L.jpeg",
-   "https://media.e-auksion.uz/i/d81188e678cb0153fab39d6d88ae6cb9_L.jpeg"
-  ],
-  "fav": 20,
-  "order_end": "04.01.2027 09:00"
- },
- {
   "id": 27393734,
   "lot_number": "27393734",
   "cat": "avto",
@@ -2070,6 +2040,36 @@
    "https://media.e-auksion.uz/i/06f2faa85ade05e413fb241808825b53_L.jpeg",
    "https://media.e-auksion.uz/i/26c7699ed474f3627cc6dad09417395c_L.jpeg",
    "https://media.e-auksion.uz/i/eb78724cbefb8d8510f1ed8571cb59c0_L.jpeg"
+  ],
+  "fav": 20,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27724554,
+  "lot_number": "27724554",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI",
+  "year": "2016",
+  "mileage": "424626",
+  "region": "Наманган вилояти",
+  "price_orig": 63000000.0,
+  "price_final": 50400000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158243",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/fd863a86106d994edc97222ec9e2211a_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/fd863a86106d994edc97222ec9e2211a_L.jpeg",
+   "https://media.e-auksion.uz/i/4b62e4350e66d65baefebe4105782021_L.jpeg",
+   "https://media.e-auksion.uz/i/4e28b748270f2bb9cab2bd7f77f3d664_L.jpeg",
+   "https://media.e-auksion.uz/i/92d6f575aaab253f52a34aedf14adfca_L.jpeg",
+   "https://media.e-auksion.uz/i/7322c8a7048a22810785f9b13e9d2002_L.jpeg",
+   "https://media.e-auksion.uz/i/fd3d6220406772e66a8357fa80390379_L.jpeg",
+   "https://media.e-auksion.uz/i/5d348fc50d508f5bd9d40d9aa8424107_L.jpeg",
+   "https://media.e-auksion.uz/i/26eee763225bbba5a111d00576b15af5_L.jpeg",
+   "https://media.e-auksion.uz/i/43660d416483ff954c050dbde6a3018b_L.jpeg",
+   "https://media.e-auksion.uz/i/d81188e678cb0153fab39d6d88ae6cb9_L.jpeg"
   ],
   "fav": 20,
   "order_end": "04.01.2027 09:00"
@@ -6796,6 +6796,30 @@
    "https://media.e-auksion.uz/i/8b6fcc7d01b4b3a99bf6327762ee0dab_L.jpg",
    "https://media.e-auksion.uz/i/8ad626fc2165382c09d8b16a29c1fe83_L.jpg",
    "https://media.e-auksion.uz/i/d52787e1796cbb2f76861579d5a92b89_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
+  "id": 27786742,
+  "lot_number": "27786742",
+  "cat": "avto",
+  "sub": null,
+  "title": "NEXIA",
+  "year": "2010",
+  "mileage": "",
+  "region": "Сирдарё вилояти",
+  "price_orig": 35223998.0,
+  "price_final": 35223998.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/025e7cb99da440898808bfff581b0878_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/025e7cb99da440898808bfff581b0878_L.jpg",
+   "https://media.e-auksion.uz/i/c80be97a80771914a288197507a84cc7_L.jpg",
+   "https://media.e-auksion.uz/i/b93021c564ee1f86186d44ac499f4896_L.jpg",
+   "https://media.e-auksion.uz/i/4a6c98cd0ee2b479a15841c4f7c3e933_L.jpg"
   ],
   "fav": 5,
   "order_end": "04.01.2027 09:00"
