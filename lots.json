@@ -6734,6 +6734,36 @@
   "order_end": "04.01.2027 09:00"
  },
  {
+  "id": 27724537,
+  "lot_number": "27724537",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET COBALT",
+  "year": "2023",
+  "mileage": "",
+  "region": "Сурхондарё вилояти",
+  "price_orig": 101565750.0,
+  "price_final": 81252600.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/c2ed46da03236e56bca1c003654fc734_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/c2ed46da03236e56bca1c003654fc734_L.jpeg",
+   "https://media.e-auksion.uz/i/c53c5e94053dfcdae37b3d49e9a9bcfe_L.jpeg",
+   "https://media.e-auksion.uz/i/203603d6c3375d69619070bc2a3e74fc_L.jpeg",
+   "https://media.e-auksion.uz/i/c5eb4d18020f1f451e56edd6f8b72266_L.jpeg",
+   "https://media.e-auksion.uz/i/bca146c3d14cd8093cf4ec1a6f1cca6b_L.jpeg",
+   "https://media.e-auksion.uz/i/d2c01b2a64dce26bade9c232eb9d0cee_L.jpeg",
+   "https://media.e-auksion.uz/i/d23f3cfe986f9d3a0a534a33fca27f8a_L.jpeg",
+   "https://media.e-auksion.uz/i/958a4ec761a6e9fbe5da491970fabae8_L.jpeg",
+   "https://media.e-auksion.uz/i/cc99ead8d45d00edd9c9d899e54639a1_L.jpeg",
+   "https://media.e-auksion.uz/i/047cca885e830d69641c111860da24b7_L.jpeg"
+  ],
+  "fav": 5,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
   "id": 27303822,
   "lot_number": "27303822",
   "cat": "avto",
@@ -43263,6 +43293,31 @@
   "ktype": "Краз|Краз 250"
  },
  {
+  "id": 27924104,
+  "lot_number": "27924104",
+  "cat": "yuk",
+  "sub": "maxsus",
+  "title": "DAYMLER BENS",
+  "year": "1975",
+  "mileage": "",
+  "region": "Тошкент ш.",
+  "price_orig": 31909000.0,
+  "price_final": 31909000.0,
+  "date": "07.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/8a53206ec006d935102920502f9a8f25_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/8a53206ec006d935102920502f9a8f25_L.jpg",
+   "https://media.e-auksion.uz/i/d956aa8685bd185e654605557eda8b27_L.jpg",
+   "https://media.e-auksion.uz/i/60604745fc50b223d5d5bd1ced86d267_L.jpg",
+   "https://media.e-auksion.uz/i/be05bb55fb86b82360a4f0c6ec9838a4_L.jpg"
+  ],
+  "fav": 6,
+  "order_end": "07.01.2027 09:00",
+  "ktype": "MERCEDES BENZ|фургон"
+ },
+ {
   "id": 27917533,
   "lot_number": "27917533",
   "cat": "yuk",
@@ -50381,6 +50436,33 @@
   "ktype": "ГАЗ|330232-288"
  },
  {
+  "id": 27958774,
+  "lot_number": "27958774",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "MAN TGS 33 360 ",
+  "year": "2012",
+  "mileage": "",
+  "region": "Қашқадарё вилояти",
+  "price_orig": 563751085.0,
+  "price_final": 563751085.0,
+  "date": "13.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/df137f8ecfcead10aa76cde7817d31ed_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/df137f8ecfcead10aa76cde7817d31ed_L.jpg",
+   "https://media.e-auksion.uz/i/15df8dfc42449e28a113d307f5dc20e5_L.jpg",
+   "https://media.e-auksion.uz/i/039f42f193b114a10edfd0c1d8ee3e80_L.jpg",
+   "https://media.e-auksion.uz/i/d04229d0019712a63bca5bbd6b5f1c49_L.jpg",
+   "https://media.e-auksion.uz/i/745ca33010c5ded19aead9c2d4c546b4_L.jpg",
+   "https://media.e-auksion.uz/i/8689a8146a721cf4ef3d0eade2f7d411_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "13.01.2027 09:00",
+  "ktype": "MAN|MAN TGS-33.360"
+ },
+ {
   "id": 27543500,
   "lot_number": "27543500",
   "cat": "yuk",
@@ -50483,6 +50565,34 @@
   "fav": 9,
   "order_end": "14.01.2027 09:00",
   "ktype": "ЗИЛ|131"
+ },
+ {
+  "id": 27958938,
+  "lot_number": "27958938",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "HOWO CNHTC ZZ3252 Samosval",
+  "year": "2014",
+  "mileage": "113474",
+  "region": "Тошкент ш.",
+  "price_orig": 313519054.0,
+  "price_final": 313519054.0,
+  "date": "14.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/9ee756500954c7c7a733764ae24b8a24_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/9ee756500954c7c7a733764ae24b8a24_L.jpg",
+   "https://media.e-auksion.uz/i/a35fa1d662d02aff0bd8726837c7805d_L.jpg",
+   "https://media.e-auksion.uz/i/45b4505cafcb3caf3e305fbd3ff306c1_L.jpg",
+   "https://media.e-auksion.uz/i/431a8faef8cf0aebea815ec866afaff8_L.jpg",
+   "https://media.e-auksion.uz/i/589b91442c03c6d7041e0931eab1062e_L.jpg",
+   "https://media.e-auksion.uz/i/dc06e3515191910722b6a37c0d3ed315_L.jpg",
+   "https://media.e-auksion.uz/i/7f10d1666bcb86a0d9b22d6ca6a8a544_L.jpg"
+  ],
+  "fav": 7,
+  "order_end": "14.01.2027 09:00",
+  "ktype": "Howo|HOWO ZZ3257N3848C1|Самосвал"
  },
  {
   "id": 27647505,
