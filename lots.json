@@ -7178,35 +7178,6 @@
   "order_end": "05.01.2027 09:00"
  },
  {
-  "id": 27883189,
-  "lot_number": "27883189",
-  "cat": "avto",
-  "sub": null,
-  "title": "Monza",
-  "year": "2023",
-  "mileage": "",
-  "region": "Фарғона вилояти",
-  "price_orig": 150757200.0,
-  "price_final": 120605760.0,
-  "date": "05.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/62a883a735ff1381b02a760914aa96ed_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/62a883a735ff1381b02a760914aa96ed_L.jpeg",
-   "https://media.e-auksion.uz/i/a44c8f3b232ad78a4141e83e9e963cf9_L.jpeg",
-   "https://media.e-auksion.uz/i/6be209f02feae29914a7a5dc5dcef798_L.jpeg",
-   "https://media.e-auksion.uz/i/ca6bd2d55d560ddb208c4374bb8e7853_L.jpeg",
-   "https://media.e-auksion.uz/i/84a3dfdf300c765f635bbf00882548e1_L.jpeg",
-   "https://media.e-auksion.uz/i/728fbc7a8f01437cb5d4d24bdf39ed88_L.jpeg",
-   "https://media.e-auksion.uz/i/fd821f03ebd4418e0827c5510f93a46c_L.jpeg",
-   "https://media.e-auksion.uz/i/37299e892a7f698a6562482089c9b5e3_L.jpeg",
-   "https://media.e-auksion.uz/i/0e738ca41f4960f8859ebf5b0190ba96_L.jpeg"
-  ],
-  "fav": 23,
-  "order_end": "05.01.2027 09:00"
- },
- {
   "id": 27854280,
   "lot_number": "27854280",
   "cat": "avto",
@@ -7232,6 +7203,35 @@
    "https://media.e-auksion.uz/i/73ac7b3870b3e7da558a7e46150797c9_L.jpeg",
    "https://media.e-auksion.uz/i/2acff74edbf7ef33fdd03d97a908d4a1_L.jpeg",
    "https://media.e-auksion.uz/i/8d870149bed0be457da170ea44d9921b_L.jpeg"
+  ],
+  "fav": 23,
+  "order_end": "05.01.2027 09:00"
+ },
+ {
+  "id": 27883189,
+  "lot_number": "27883189",
+  "cat": "avto",
+  "sub": null,
+  "title": "Monza",
+  "year": "2023",
+  "mileage": "",
+  "region": "Фарғона вилояти",
+  "price_orig": 150757200.0,
+  "price_final": 120605760.0,
+  "date": "05.01.2027",
+  "post_url": "https://t.me/avto_auksion_uz/158245",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/62a883a735ff1381b02a760914aa96ed_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/62a883a735ff1381b02a760914aa96ed_L.jpeg",
+   "https://media.e-auksion.uz/i/a44c8f3b232ad78a4141e83e9e963cf9_L.jpeg",
+   "https://media.e-auksion.uz/i/6be209f02feae29914a7a5dc5dcef798_L.jpeg",
+   "https://media.e-auksion.uz/i/ca6bd2d55d560ddb208c4374bb8e7853_L.jpeg",
+   "https://media.e-auksion.uz/i/84a3dfdf300c765f635bbf00882548e1_L.jpeg",
+   "https://media.e-auksion.uz/i/728fbc7a8f01437cb5d4d24bdf39ed88_L.jpeg",
+   "https://media.e-auksion.uz/i/fd821f03ebd4418e0827c5510f93a46c_L.jpeg",
+   "https://media.e-auksion.uz/i/37299e892a7f698a6562482089c9b5e3_L.jpeg",
+   "https://media.e-auksion.uz/i/0e738ca41f4960f8859ebf5b0190ba96_L.jpeg"
   ],
   "fav": 23,
   "order_end": "05.01.2027 09:00"
