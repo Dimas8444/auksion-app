@@ -47951,35 +47951,6 @@
   "ktype": "КАМАЗ|KAMAZ 5410"
  },
  {
-  "id": 27854253,
-  "lot_number": "27854253",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "KAMAZ 5320",
-  "year": "1992",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 63668472.0,
-  "price_final": 31834236.0,
-  "date": "05.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/6af31a12d5b8f57dff36dd1ac3f92291_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/6af31a12d5b8f57dff36dd1ac3f92291_L.jpeg",
-   "https://media.e-auksion.uz/i/91966a1f222fecd4b2f2f5a5a4a1a074_L.jpeg",
-   "https://media.e-auksion.uz/i/2a9c3f2cc4f5d681263a2d94d9e112b3_L.jpeg",
-   "https://media.e-auksion.uz/i/e1ca73d477d042c0ffafe4b3d275829f_L.jpeg",
-   "https://media.e-auksion.uz/i/362d263b5d00fca3c0d0a174d397e702_L.jpeg",
-   "https://media.e-auksion.uz/i/57429b7517b4bab86354fa6ddbf16f9d_L.jpeg",
-   "https://media.e-auksion.uz/i/b46a1e00574df4f3f14e6fc1f0ea7a85_L.jpeg",
-   "https://media.e-auksion.uz/i/ffc28ef7a37aeebe81398480a82f0e75_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "05.01.2027 09:00",
-  "ktype": "КАМАЗ|5320"
- },
- {
   "id": 27857686,
   "lot_number": "27857686",
   "cat": "yuk",
@@ -48034,6 +48005,35 @@
   "fav": 10,
   "order_end": "05.01.2027 09:00",
   "ktype": "Howo|SINOTRUK HOWO"
+ },
+ {
+  "id": 27854253,
+  "lot_number": "27854253",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "KAMAZ 5320",
+  "year": "1992",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 63668472.0,
+  "price_final": 31834236.0,
+  "date": "05.01.2027",
+  "post_url": "https://t.me/gruzovoeavto/27021",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/6af31a12d5b8f57dff36dd1ac3f92291_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/6af31a12d5b8f57dff36dd1ac3f92291_L.jpeg",
+   "https://media.e-auksion.uz/i/91966a1f222fecd4b2f2f5a5a4a1a074_L.jpeg",
+   "https://media.e-auksion.uz/i/2a9c3f2cc4f5d681263a2d94d9e112b3_L.jpeg",
+   "https://media.e-auksion.uz/i/e1ca73d477d042c0ffafe4b3d275829f_L.jpeg",
+   "https://media.e-auksion.uz/i/362d263b5d00fca3c0d0a174d397e702_L.jpeg",
+   "https://media.e-auksion.uz/i/57429b7517b4bab86354fa6ddbf16f9d_L.jpeg",
+   "https://media.e-auksion.uz/i/b46a1e00574df4f3f14e6fc1f0ea7a85_L.jpeg",
+   "https://media.e-auksion.uz/i/ffc28ef7a37aeebe81398480a82f0e75_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "05.01.2027 09:00",
+  "ktype": "КАМАЗ|5320"
  },
  {
   "id": 27857745,
