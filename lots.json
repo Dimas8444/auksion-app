@@ -284,7 +284,7 @@
    "https://media.e-auksion.uz/i/020e532d77e666062eafa52ae4b236a6_L.jpeg",
    "https://media.e-auksion.uz/i/5a438845a44b8b8c1d9a6a48cfaa69e0_L.jpeg"
   ],
-  "fav": 136,
+  "fav": 135,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -762,7 +762,7 @@
    "https://media.e-auksion.uz/i/5618672e2f60d0b210872e9190e4e847_L.jpg",
    "https://media.e-auksion.uz/i/414a3a7fb9f4b5ab66dfc597110ca3ce_L.jpg"
   ],
-  "fav": 57,
+  "fav": 58,
   "order_end": "04.01.2027 09:00"
  },
  {
@@ -2937,6 +2937,33 @@
   "order_end": "04.01.2027 09:00"
  },
  {
+  "id": 27736723,
+  "lot_number": "27736723",
+  "cat": "avto",
+  "sub": null,
+  "title": "LACETTI BDC",
+  "year": "2022",
+  "mileage": "193283",
+  "region": "Қорақалпоғистон Республикаси",
+  "price_orig": 63000000.0,
+  "price_final": 63000000.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/993039d0f1cdb14f9e38688077ebc56c_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/993039d0f1cdb14f9e38688077ebc56c_L.jpg",
+   "https://media.e-auksion.uz/i/059187dbcaf3a4d8f0426f0370df5192_L.jpg",
+   "https://media.e-auksion.uz/i/2ea35dceace639446465082f6805813d_L.jpg",
+   "https://media.e-auksion.uz/i/0cecc8973035701ffba6e2b41ae104e0_L.jpg",
+   "https://media.e-auksion.uz/i/689a36118f8be8e7596e01a7c8750c63_L.jpg",
+   "https://media.e-auksion.uz/i/0a86a4c36b935b2cae421cb98d7a10da_L.jpg",
+   "https://media.e-auksion.uz/i/1a77f4e0b799077c874ebb8aec8901b3_L.jpg"
+  ],
+  "fav": 12,
+  "order_end": "04.01.2027 09:00"
+ },
+ {
   "id": 27750183,
   "lot_number": "27750183",
   "cat": "avto",
@@ -3166,33 +3193,6 @@
   "fav": 11,
   "order_end": "04.01.2027 09:00",
   "term": "48 ой"
- },
- {
-  "id": 27736723,
-  "lot_number": "27736723",
-  "cat": "avto",
-  "sub": null,
-  "title": "LACETTI BDC",
-  "year": "2022",
-  "mileage": "193283",
-  "region": "Қорақалпоғистон Республикаси",
-  "price_orig": 63000000.0,
-  "price_final": 63000000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/993039d0f1cdb14f9e38688077ebc56c_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/993039d0f1cdb14f9e38688077ebc56c_L.jpg",
-   "https://media.e-auksion.uz/i/059187dbcaf3a4d8f0426f0370df5192_L.jpg",
-   "https://media.e-auksion.uz/i/2ea35dceace639446465082f6805813d_L.jpg",
-   "https://media.e-auksion.uz/i/0cecc8973035701ffba6e2b41ae104e0_L.jpg",
-   "https://media.e-auksion.uz/i/689a36118f8be8e7596e01a7c8750c63_L.jpg",
-   "https://media.e-auksion.uz/i/0a86a4c36b935b2cae421cb98d7a10da_L.jpg",
-   "https://media.e-auksion.uz/i/1a77f4e0b799077c874ebb8aec8901b3_L.jpg"
-  ],
-  "fav": 11,
-  "order_end": "04.01.2027 09:00"
  },
  {
   "id": 27786583,
@@ -44895,7 +44895,7 @@
    "https://media.e-auksion.uz/i/2543a39f55ef7f2fca183be2ddef4ec1_L.jpg",
    "https://media.e-auksion.uz/i/da6b06f7cbc08f6439b1858f23d69c06_L.jpg"
   ],
-  "fav": 47,
+  "fav": 48,
   "order_end": "04.01.2027 09:00",
   "ktype": "Автокран|XG530CPCD30|Кран"
  },
@@ -45915,7 +45915,7 @@
    "https://media.e-auksion.uz/i/84a28f704e41193fee199edd91ff68dd_L.jpg",
    "https://media.e-auksion.uz/i/d88a10e2b771296300c73ed1c41100b0_L.jpg"
   ],
-  "fav": 32,
+  "fav": 33,
   "order_end": "07.01.2027 09:00",
   "ktype": "КАМАЗ|53212"
  },
@@ -47464,7 +47464,7 @@
    "https://media.e-auksion.uz/i/cba9498a7c61c15bb76fe70a7005d686_L.jpeg",
    "https://media.e-auksion.uz/i/4a6127e3150969e0dc01ae507fc03479_L.jpeg"
   ],
-  "fav": 45,
+  "fav": 46,
   "order_end": "28.01.2027 09:00",
   "ktype": "Howo|HOWO ZZ5317GJBN3667N1"
  },
@@ -48178,7 +48178,7 @@
    "https://media.e-auksion.uz/i/eb3a3a8623cbd4f6c27e7538e93dec23_L.jpg",
    "https://media.e-auksion.uz/i/785264c9b47fcee335c3370e2ddb19f2_L.jpg"
   ],
-  "fav": 86,
+  "fav": 84,
   "order_end": "04.01.2027 09:00",
   "ktype": "UzAuto Trailer|UAT-SCTU-334.21"
  },
@@ -48357,31 +48357,6 @@
   "ktype": "Hyundai|H1"
  },
  {
-  "id": 27647604,
-  "lot_number": "27647604",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "DAMAS VAN",
-  "year": "2013",
-  "mileage": "",
-  "region": "Сирдарё вилояти",
-  "price_orig": 12770000.0,
-  "price_final": 12770000.0,
-  "date": "04.01.2027",
-  "post_url": "https://t.me/gruzovoeavto/26730",
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/0cb5d3f87d70545a77acc2e6f4c08c4b_L.jpg",
-  "photos": [
-   "https://media.e-auksion.uz/i/0cb5d3f87d70545a77acc2e6f4c08c4b_L.jpg",
-   "https://media.e-auksion.uz/i/a2cadc57d49e866439924a5df2ac959c_L.jpg",
-   "https://media.e-auksion.uz/i/6d54ea6fc37e425b01e85cd96f7738b1_L.jpg",
-   "https://media.e-auksion.uz/i/a1ae2fb8bf9dd1eb5fc5762ee0d17492_L.jpg"
-  ],
-  "fav": 59,
-  "order_end": "04.01.2027 09:00",
-  "ktype": "Chevrolet|Damas"
- },
- {
   "id": 27682128,
   "lot_number": "27682128",
   "cat": "yuk",
@@ -48405,9 +48380,34 @@
    "https://media.e-auksion.uz/i/c1b5c763c3d56618fb3a3ded3b26ff63_L.jpg",
    "https://media.e-auksion.uz/i/2c5c82d7779deb29900ad91d9429a404_L.jpg"
   ],
-  "fav": 58,
+  "fav": 59,
   "order_end": "04.01.2027 09:00",
   "ktype": "Камаз|6520230166 63 6x4"
+ },
+ {
+  "id": 27647604,
+  "lot_number": "27647604",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "DAMAS VAN",
+  "year": "2013",
+  "mileage": "",
+  "region": "Сирдарё вилояти",
+  "price_orig": 12770000.0,
+  "price_final": 12770000.0,
+  "date": "04.01.2027",
+  "post_url": "https://t.me/gruzovoeavto/26730",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/0cb5d3f87d70545a77acc2e6f4c08c4b_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/0cb5d3f87d70545a77acc2e6f4c08c4b_L.jpg",
+   "https://media.e-auksion.uz/i/a2cadc57d49e866439924a5df2ac959c_L.jpg",
+   "https://media.e-auksion.uz/i/6d54ea6fc37e425b01e85cd96f7738b1_L.jpg",
+   "https://media.e-auksion.uz/i/a1ae2fb8bf9dd1eb5fc5762ee0d17492_L.jpg"
+  ],
+  "fav": 59,
+  "order_end": "04.01.2027 09:00",
+  "ktype": "Chevrolet|Damas"
  },
  {
   "id": 27335978,
@@ -49796,6 +49796,37 @@
   "ktype": "Hyundai|H1"
  },
  {
+  "id": 27393663,
+  "lot_number": "27393663",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "LIFAN LF 5021XXY",
+  "year": "2016",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 60000000.0,
+  "price_final": 60000000.0,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/d91698a1d8e530cd24b5ba6b03b3b06d_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/d91698a1d8e530cd24b5ba6b03b3b06d_L.jpeg",
+   "https://media.e-auksion.uz/i/e6d6eb1dca9a2a2996f9c9711839539e_L.jpeg",
+   "https://media.e-auksion.uz/i/84f1ad15ba9ccb380ea9be4783c75f2f_L.jpeg",
+   "https://media.e-auksion.uz/i/1ce011ce8934eb7b9f57ac40b51b83d6_L.jpeg",
+   "https://media.e-auksion.uz/i/41e97637a99993f06209a4bd75eb3241_L.jpeg",
+   "https://media.e-auksion.uz/i/a12d120a9dc7c7025c50f5c102621ba9_L.jpeg",
+   "https://media.e-auksion.uz/i/ebc0368507b52d63700b9dbb27a865d9_L.jpeg",
+   "https://media.e-auksion.uz/i/9e8c330cf73e591db2bd8c94c96a74d1_L.jpeg",
+   "https://media.e-auksion.uz/i/91f5918747390bf54c9b3feff33d37de_L.jpeg",
+   "https://media.e-auksion.uz/i/3ddcb45ef2dffb91ce1d1e6b2cc49857_L.jpeg"
+  ],
+  "fav": 14,
+  "order_end": "04.01.2027 09:00",
+  "ktype": "Lifan|LIFAN LF 1025"
+ },
+ {
   "id": 27270332,
   "lot_number": "27270332",
   "cat": "yuk",
@@ -49943,37 +49974,6 @@
   "fav": 14,
   "order_end": "04.01.2027 09:00",
   "ktype": "Chevrolet|Damas"
- },
- {
-  "id": 27393663,
-  "lot_number": "27393663",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "LIFAN LF 5021XXY",
-  "year": "2016",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 60000000.0,
-  "price_final": 60000000.0,
-  "date": "04.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/d91698a1d8e530cd24b5ba6b03b3b06d_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/d91698a1d8e530cd24b5ba6b03b3b06d_L.jpeg",
-   "https://media.e-auksion.uz/i/e6d6eb1dca9a2a2996f9c9711839539e_L.jpeg",
-   "https://media.e-auksion.uz/i/84f1ad15ba9ccb380ea9be4783c75f2f_L.jpeg",
-   "https://media.e-auksion.uz/i/1ce011ce8934eb7b9f57ac40b51b83d6_L.jpeg",
-   "https://media.e-auksion.uz/i/41e97637a99993f06209a4bd75eb3241_L.jpeg",
-   "https://media.e-auksion.uz/i/a12d120a9dc7c7025c50f5c102621ba9_L.jpeg",
-   "https://media.e-auksion.uz/i/ebc0368507b52d63700b9dbb27a865d9_L.jpeg",
-   "https://media.e-auksion.uz/i/9e8c330cf73e591db2bd8c94c96a74d1_L.jpeg",
-   "https://media.e-auksion.uz/i/91f5918747390bf54c9b3feff33d37de_L.jpeg",
-   "https://media.e-auksion.uz/i/3ddcb45ef2dffb91ce1d1e6b2cc49857_L.jpeg"
-  ],
-  "fav": 13,
-  "order_end": "04.01.2027 09:00",
-  "ktype": "Lifan|LIFAN LF 1025"
  },
  {
   "id": 27369870,
@@ -52101,7 +52101,7 @@
    "https://media.e-auksion.uz/i/754f4e8a6d1f21e11692718cf39097a3_L.jpg",
    "https://media.e-auksion.uz/i/2e4e5cb2e0566914a8177156765cde6f_L.jpg"
   ],
-  "fav": 136,
+  "fav": 137,
   "order_end": "06.01.2027 09:00",
   "ktype": "ЗИЛ|431412"
  },
@@ -52130,7 +52130,7 @@
    "https://media.e-auksion.uz/i/4f9e11560db0b3cbc3a6d3487b022cd7_L.jpg",
    "https://media.e-auksion.uz/i/a85cce0dd991c428dc7fc40f5a1e3aac_L.jpg"
   ],
-  "fav": 132,
+  "fav": 133,
   "order_end": "06.01.2027 09:00"
  },
  {
@@ -52159,7 +52159,7 @@
    "https://media.e-auksion.uz/i/f0a94e7230c7ff1c48f9157f4aae3920_L.jpg",
    "https://media.e-auksion.uz/i/b33e28c19296a93d4fe5178e8fcb036a_L.jpg"
   ],
-  "fav": 104,
+  "fav": 105,
   "order_end": "06.01.2027 09:00",
   "ktype": "DONGFENG"
  },
@@ -52723,7 +52723,7 @@
    "https://media.e-auksion.uz/i/c49d0cb8b6ad04cf043245ef5ad4624b_L.jpeg",
    "https://media.e-auksion.uz/i/6cc9902c2e66a3012411ee919a607684_L.jpeg"
   ],
-  "fav": 38,
+  "fav": 39,
   "order_end": "08.01.2027 09:00",
   "ktype": "Камаз|6520"
  },
@@ -52784,6 +52784,37 @@
   "ktype": "ISUZU|ISUZU NPR 82L"
  },
  {
+  "id": 27946289,
+  "lot_number": "27946289",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "MAN / CLA 18280 4x2 BBS CS 23U",
+  "year": "2016",
+  "mileage": "",
+  "region": "Тошкент вилояти",
+  "price_orig": 178970000.0,
+  "price_final": 178970000.0,
+  "date": "08.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/6ea1dc469875f84a11abad1ba7825938_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/6ea1dc469875f84a11abad1ba7825938_L.jpeg",
+   "https://media.e-auksion.uz/i/bafe0b896ee06a3f1f7142bb1f0ccd69_L.jpeg",
+   "https://media.e-auksion.uz/i/69aeb5a4749acc3031ec086bfe7eb859_L.jpeg",
+   "https://media.e-auksion.uz/i/952ccfd0e7a779c4921fa3b5075f4bb2_L.jpeg",
+   "https://media.e-auksion.uz/i/df709b9e3a1e663ba78c99ded8589c61_L.jpeg",
+   "https://media.e-auksion.uz/i/288e42f154190949431ce2e1c0304f54_L.jpeg",
+   "https://media.e-auksion.uz/i/3f0c35f1890c99ef11636c312bcc3b07_L.jpeg",
+   "https://media.e-auksion.uz/i/19a14ae6e1f75a4f5f4920b19f72dfa5_L.jpeg",
+   "https://media.e-auksion.uz/i/07c45e2001cc60b834ebb0126ff9a660_L.jpeg",
+   "https://media.e-auksion.uz/i/062c4cac134438c1edd0b1258bf6d415_L.jpeg"
+  ],
+  "fav": 22,
+  "order_end": "08.01.2027 09:00",
+  "ktype": "MAN|CLA 16.220"
+ },
+ {
   "id": 27856957,
   "lot_number": "27856957",
   "cat": "yuk",
@@ -52813,37 +52844,6 @@
   "fav": 21,
   "order_end": "08.01.2027 09:00",
   "ktype": "ISUZU"
- },
- {
-  "id": 27946289,
-  "lot_number": "27946289",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "MAN / CLA 18280 4x2 BBS CS 23U",
-  "year": "2016",
-  "mileage": "",
-  "region": "Тошкент вилояти",
-  "price_orig": 178970000.0,
-  "price_final": 178970000.0,
-  "date": "08.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/6ea1dc469875f84a11abad1ba7825938_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/6ea1dc469875f84a11abad1ba7825938_L.jpeg",
-   "https://media.e-auksion.uz/i/bafe0b896ee06a3f1f7142bb1f0ccd69_L.jpeg",
-   "https://media.e-auksion.uz/i/69aeb5a4749acc3031ec086bfe7eb859_L.jpeg",
-   "https://media.e-auksion.uz/i/952ccfd0e7a779c4921fa3b5075f4bb2_L.jpeg",
-   "https://media.e-auksion.uz/i/df709b9e3a1e663ba78c99ded8589c61_L.jpeg",
-   "https://media.e-auksion.uz/i/288e42f154190949431ce2e1c0304f54_L.jpeg",
-   "https://media.e-auksion.uz/i/3f0c35f1890c99ef11636c312bcc3b07_L.jpeg",
-   "https://media.e-auksion.uz/i/19a14ae6e1f75a4f5f4920b19f72dfa5_L.jpeg",
-   "https://media.e-auksion.uz/i/07c45e2001cc60b834ebb0126ff9a660_L.jpeg",
-   "https://media.e-auksion.uz/i/062c4cac134438c1edd0b1258bf6d415_L.jpeg"
-  ],
-  "fav": 21,
-  "order_end": "08.01.2027 09:00",
-  "ktype": "MAN|CLA 16.220"
  },
  {
   "id": 27856899,
@@ -53074,7 +53074,7 @@
    "https://media.e-auksion.uz/i/a3212db41d50967c9735085f318de976_L.jpeg",
    "https://media.e-auksion.uz/i/8c5566aadc8c5bfd9126fd375b6484d5_L.jpeg"
   ],
-  "fav": 59,
+  "fav": 60,
   "order_end": "11.01.2027 09:00",
   "ktype": "MAN|MAN TGS 41.400 8х4 ВВ"
  },
@@ -53129,7 +53129,7 @@
    "https://media.e-auksion.uz/i/ac3f723fa982d8077b63f416ca75ae99_L.jpg",
    "https://media.e-auksion.uz/i/525a2c2f454759b5ed7ad8763801f839_L.jpg"
   ],
-  "fav": 38,
+  "fav": 37,
   "order_end": "11.01.2027 09:00",
   "ktype": "КАМАЗ|KAMAZ 55111"
  },
@@ -53420,7 +53420,7 @@
    "https://media.e-auksion.uz/i/89b48736337eaec29143034f88d47f63_L.jpg",
    "https://media.e-auksion.uz/i/37de05b4e26c1f9874d2267625988ee7_L.jpg"
   ],
-  "fav": 8,
+  "fav": 9,
   "order_end": "12.01.2027 09:00",
   "ktype": "Howo|HOWO ZZ3257N3848C1"
  },
@@ -55007,7 +55007,7 @@
    "https://media.e-auksion.uz/i/cc6070eab70745d8b5afafbf0acfbf5b_L.jpeg",
    "https://media.e-auksion.uz/i/152ba169c76722987b7323708916e07f_L.jpeg"
   ],
-  "fav": 47,
+  "fav": 48,
   "order_end": "29.01.2027 09:00",
   "ktype": "Howo|HOWO ZZ4257N3847C1C"
  },
