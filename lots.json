@@ -52314,35 +52314,6 @@
   "ktype": "ГАЗ|GAZ 2705"
  },
  {
-  "id": 27854346,
-  "lot_number": "27854346",
-  "cat": "yuk",
-  "sub": "yuk",
-  "title": "YUCHANG",
-  "year": "2019",
-  "mileage": "",
-  "region": "Хоразм вилояти",
-  "price_orig": 240000000.0,
-  "price_final": 192000000.0,
-  "date": "05.01.2027",
-  "post_url": null,
-  "test": false,
-  "photo": "https://media.e-auksion.uz/i/ed831802405e5df28c3ed44b8f510680_L.jpeg",
-  "photos": [
-   "https://media.e-auksion.uz/i/ed831802405e5df28c3ed44b8f510680_L.jpeg",
-   "https://media.e-auksion.uz/i/0146d3042d195d0d028c91af186a3082_L.jpeg",
-   "https://media.e-auksion.uz/i/96efa37bc920ac66cf3fb2b5eecb2a0b_L.jpeg",
-   "https://media.e-auksion.uz/i/63e58f24955605a59cabb4b501961cd6_L.jpeg",
-   "https://media.e-auksion.uz/i/acf203e3d3aee61721a58321bd057d91_L.jpeg",
-   "https://media.e-auksion.uz/i/2e5aab7592155ba5f3587099ace8adfc_L.jpeg",
-   "https://media.e-auksion.uz/i/db772ac66ae0b8729ec78fd5ce72a8ef_L.jpeg",
-   "https://media.e-auksion.uz/i/61e43dd670175b8ec70e24e02b560693_L.jpeg"
-  ],
-  "fav": 10,
-  "order_end": "05.01.2027 09:00",
-  "ktype": "YUCHANG|YCH9416TDPM"
- },
- {
   "id": 27854253,
   "lot_number": "27854253",
   "cat": "yuk",
@@ -52370,6 +52341,35 @@
   "fav": 10,
   "order_end": "05.01.2027 09:00",
   "ktype": "КАМАЗ|5320"
+ },
+ {
+  "id": 27854346,
+  "lot_number": "27854346",
+  "cat": "yuk",
+  "sub": "yuk",
+  "title": "YUCHANG",
+  "year": "2019",
+  "mileage": "",
+  "region": "Хоразм вилояти",
+  "price_orig": 240000000.0,
+  "price_final": 192000000.0,
+  "date": "05.01.2027",
+  "post_url": "https://t.me/gruzovoeavto/27055",
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/ed831802405e5df28c3ed44b8f510680_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/ed831802405e5df28c3ed44b8f510680_L.jpeg",
+   "https://media.e-auksion.uz/i/0146d3042d195d0d028c91af186a3082_L.jpeg",
+   "https://media.e-auksion.uz/i/96efa37bc920ac66cf3fb2b5eecb2a0b_L.jpeg",
+   "https://media.e-auksion.uz/i/63e58f24955605a59cabb4b501961cd6_L.jpeg",
+   "https://media.e-auksion.uz/i/acf203e3d3aee61721a58321bd057d91_L.jpeg",
+   "https://media.e-auksion.uz/i/2e5aab7592155ba5f3587099ace8adfc_L.jpeg",
+   "https://media.e-auksion.uz/i/db772ac66ae0b8729ec78fd5ce72a8ef_L.jpeg",
+   "https://media.e-auksion.uz/i/61e43dd670175b8ec70e24e02b560693_L.jpeg"
+  ],
+  "fav": 10,
+  "order_end": "05.01.2027 09:00",
+  "ktype": "YUCHANG|YCH9416TDPM"
  },
  {
   "id": 27857691,
