@@ -9246,6 +9246,36 @@
   "order_end": "05.01.2027 09:00"
  },
  {
+  "id": 27883205,
+  "lot_number": "27883205",
+  "cat": "avto",
+  "sub": null,
+  "title": "CHEVROLET COBALT",
+  "year": "2024",
+  "mileage": "79925",
+  "region": "Навоий вилояти",
+  "price_orig": 122100000.0,
+  "price_final": 97680000.0,
+  "date": "05.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/91fe9f2b921e96ce489b0ac135034a11_L.jpeg",
+  "photos": [
+   "https://media.e-auksion.uz/i/91fe9f2b921e96ce489b0ac135034a11_L.jpeg",
+   "https://media.e-auksion.uz/i/7ebacae37af4083249f2652210fa3c86_L.jpeg",
+   "https://media.e-auksion.uz/i/8350ca3f09a6a7c54bc5f2ea175fc80c_L.jpeg",
+   "https://media.e-auksion.uz/i/2a555e475ce11d189f565a29399594fd_L.jpeg",
+   "https://media.e-auksion.uz/i/6c8814a02b24b19462b25ee3fcc43ce9_L.jpeg",
+   "https://media.e-auksion.uz/i/f26acdad51bb87b5f60155a240ea9363_L.jpeg",
+   "https://media.e-auksion.uz/i/76e3a5519dccb619e34d4bcfdd19819f_L.jpeg",
+   "https://media.e-auksion.uz/i/fec95eb350b8cacb8a36345c9a0519c7_L.jpeg",
+   "https://media.e-auksion.uz/i/ed5fa3086612f56f27f418ecffd746db_L.jpeg",
+   "https://media.e-auksion.uz/i/b4ed325bb17c28d7e5c137dccc4d922a_L.jpeg"
+  ],
+  "fav": 5,
+  "order_end": "05.01.2027 09:00"
+ },
+ {
   "id": 27789231,
   "lot_number": "27789231",
   "cat": "avto",
@@ -45448,6 +45478,32 @@
   "fav": 5,
   "order_end": "04.01.2027 09:00",
   "ktype": "ГАЗ|Газ 53"
+ },
+ {
+  "id": 27789489,
+  "lot_number": "27789489",
+  "cat": "yuk",
+  "sub": "maxsus",
+  "title": "GAZ 5204",
+  "year": "1980",
+  "mileage": "",
+  "region": "Андижон вилояти",
+  "price_orig": 8941938.6,
+  "price_final": 8941938.6,
+  "date": "04.01.2027",
+  "post_url": null,
+  "test": false,
+  "photo": "https://media.e-auksion.uz/i/823d79605a457f58a5ac6d656bb4a9fd_L.jpg",
+  "photos": [
+   "https://media.e-auksion.uz/i/823d79605a457f58a5ac6d656bb4a9fd_L.jpg",
+   "https://media.e-auksion.uz/i/0ec81eed4e5fc8c87dd6eaba27679abc_L.jpg",
+   "https://media.e-auksion.uz/i/185d26687203158d821fb02f305dd31d_L.jpg",
+   "https://media.e-auksion.uz/i/2efa1c1a786b71480d5a7e3262185fc5_L.jpg",
+   "https://media.e-auksion.uz/i/24fb6a88cdf2d00a6e92f2dcd502bfc9_L.jpg"
+  ],
+  "fav": 5,
+  "order_end": "04.01.2027 09:00",
+  "ktype": "ГАЗ|Газ-5204"
  },
  {
   "id": 27732721,
